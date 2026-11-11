@@ -1,0 +1,31 @@
+{
+  "protocol": "wsn-stat-v2.1",
+  "tool": "Playwright",
+  "tested_method_seed_combinations": {
+    "methods": ["random", "square", "triangular", "vogel"],
+    "seeds": [0, 14, 42, 99],
+    "selection_count": 16
+  },
+  "graph_edge_count_checks": 14490,
+  "graph_edge_count_mismatches": 0,
+  "visual_grid_step_m": 1,
+  "visual_mask_reference_cases": 48,
+  "visual_mask_mismatches": 0,
+  "interaction_checks": [
+    "Her yöntemde seed 0,14,42,99 seçimi doğru Python kaydını açıyor",
+    "Düzenli yöntemlerde seed ile faz/yönelim ailesi varsayılan",
+    "Kare yalnız dönüş ailesinde uygun olmayan 7 açı seçilemiyor",
+    "Sabit dönüş ve faz/yönelim seçimleri çalışıyor",
+    "Özet kümesi değişince n=100 ile deterministik n ayrılıyor",
+    "Menzil değişince tek deney ve istatistikler güncelleniyor",
+    "Seed 42 ve rc=28 sıfırlama işlemi doğru",
+    "Sensör 1 için 6 minimum atlamalı alternatif ve tek seçili yol açıklanıyor",
+    "BFS katman 1'de seed42'nin 14 doğrudan komşusu görülüyor",
+    "Kopuk sensör 15 için sink yolu bulunmuyor",
+    "CSV, JSON ve PNG indirmeleri çalışıyor",
+    "Çevrimdışı durumda Vogel seed42 seçimi çalışıyor",
+    "390 piksel mobil görünümde yatay sayfa taşması yok"
+  ],
+  "application_page_errors": [],
+  "note": "file protokolü test aracında kapalı olduğu için yerel HTTP sunucusunda test edildi. Çevrimdışı etkileşimler ayrıca kontrol edildi. Veriler, kod ve grafikler HTML içine gömülüdür."
+}

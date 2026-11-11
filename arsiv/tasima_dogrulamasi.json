@@ -1,0 +1,1052 @@
+[
+  {
+    "old_path": "istatistiksel_calisma\\manifest.json",
+    "new_path": "proje\\manifest.json",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\protokol_v2_ilk.json",
+    "new_path": "proje\\protokol_v2_ilk.json",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\protokol.json",
+    "new_path": "proje\\protokol.json",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\README.md",
+    "new_path": "proje\\README.md",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\requirements.txt",
+    "new_path": "proje\\requirements.txt",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\SIMULASYONU_AC.cmd",
+    "new_path": "proje\\SIMULASYONU_AC.cmd",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\simulasyon_sablon.html",
+    "new_path": "proje\\arayuz\\simulasyon_sablon.html",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\simulasyon.html",
+    "new_path": "proje\\simulasyon.html",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\ui_ek.css",
+    "new_path": "proje\\arayuz\\ui_ek.css",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\ui.css",
+    "new_path": "proje\\arayuz\\ui.css",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\ui.js",
+    "new_path": "proje\\arayuz\\ui.js",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\dogrulama\\gorsel_maske_referansi.json",
+    "new_path": "proje\\dogrulama\\gorsel_maske_referansi.json",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\dogrulama\\masaustu.png",
+    "new_path": "proje\\dogrulama\\masaustu.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\dogrulama\\mobil.png",
+    "new_path": "proje\\dogrulama\\mobil.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\dogrulama\\pdf_onizleme.png",
+    "new_path": "proje\\dogrulama\\pdf_onizleme.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\dogrulama\\tarayici_sonucu.json",
+    "new_path": "proje\\dogrulama\\tarayici_sonucu.json",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\dogrulama\\test_sonucu.txt",
+    "new_path": "proje\\dogrulama\\test_sonucu.txt",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\gorseller\\faz_haritasi.png",
+    "new_path": "proje\\gorseller\\faz_haritasi.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\gorseller\\kapsama_dagilimlari.png",
+    "new_path": "proje\\gorseller\\kapsama_dagilimlari.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\gorseller\\menzil_karsilastirma.png",
+    "new_path": "proje\\gorseller\\menzil_karsilastirma.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\gorseller\\rastgele_dagilim.png",
+    "new_path": "proje\\gorseller\\rastgele_dagilim.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\gorseller\\seed_42_yerlesimleri.png",
+    "new_path": "proje\\gorseller\\seed_42_yerlesimleri.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\gorseller\\yonelim_faz.png",
+    "new_path": "proje\\gorseller\\yonelim_faz.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\kod\\cekirdek.py",
+    "new_path": "proje\\kod\\cekirdek.py",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\kod\\deney.py",
+    "new_path": "proje\\kod\\deney.py",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\kod\\gorseller.py",
+    "new_path": "proje\\kod\\gorseller.py",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\kod\\onceki_analiz.py",
+    "new_path": "proje\\kod\\onceki_analiz.py",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\kod\\rapor.py",
+    "new_path": "proje\\kod\\rapor.py",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\kod\\simulasyon_paketle.py",
+    "new_path": "proje\\kod\\simulasyon_paketle.py",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\kod\\teslim_kontrol.py",
+    "new_path": "proje\\kod\\teslim_kontrol.py",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\kod\\teslim_paketle.py",
+    "new_path": "proje\\kod\\teslim_paketle.py",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\kod\\test_deney.py",
+    "new_path": "proje\\kod\\test_deney.py",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\kod\\__pycache__\\cekirdek.cpython-312.pyc",
+    "new_path": "proje\\kod\\__pycache__\\cekirdek.cpython-312.pyc",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\kod\\__pycache__\\deney.cpython-312.pyc",
+    "new_path": "proje\\kod\\__pycache__\\deney.cpython-312.pyc",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\kod\\__pycache__\\onceki_analiz.cpython-312.pyc",
+    "new_path": "proje\\kod\\__pycache__\\onceki_analiz.cpython-312.pyc",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\kod\\__pycache__\\test_deney.cpython-312.pyc",
+    "new_path": "proje\\kod\\__pycache__\\test_deney.cpython-312.pyc",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\rapor\\istatistiksel_rapor.md",
+    "new_path": "proje\\rapor\\istatistiksel_rapor.md",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\rapor\\istatistiksel_rapor.pdf",
+    "new_path": "proje\\rapor\\istatistiksel_rapor.pdf",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\cozunurluk_kontrolu.csv",
+    "new_path": "proje\\veri\\cozunurluk_kontrolu.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\deneyler.json",
+    "new_path": "proje\\veri\\deneyler.json",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\gecerlilik.csv",
+    "new_path": "proje\\veri\\gecerlilik.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\ham_sonuclar.csv",
+    "new_path": "proje\\veri\\ham_sonuclar.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\istatistik_ozeti.csv",
+    "new_path": "proje\\veri\\istatistik_ozeti.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\seed_ornekleri.csv",
+    "new_path": "proje\\veri\\seed_ornekleri.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\tum_koordinatlar.csv",
+    "new_path": "proje\\veri\\tum_koordinatlar.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\seed_ornekleri\\random_seed_0_koordinatlar.csv",
+    "new_path": "proje\\veri\\seed_ornekleri\\random_seed_0_koordinatlar.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\seed_ornekleri\\random_seed_14_koordinatlar.csv",
+    "new_path": "proje\\veri\\seed_ornekleri\\random_seed_14_koordinatlar.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\seed_ornekleri\\random_seed_42_koordinatlar.csv",
+    "new_path": "proje\\veri\\seed_ornekleri\\random_seed_42_koordinatlar.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\seed_ornekleri\\random_seed_99_koordinatlar.csv",
+    "new_path": "proje\\veri\\seed_ornekleri\\random_seed_99_koordinatlar.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\seed_ornekleri\\square_seed_0_koordinatlar.csv",
+    "new_path": "proje\\veri\\seed_ornekleri\\square_seed_0_koordinatlar.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\seed_ornekleri\\square_seed_14_koordinatlar.csv",
+    "new_path": "proje\\veri\\seed_ornekleri\\square_seed_14_koordinatlar.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\seed_ornekleri\\square_seed_42_koordinatlar.csv",
+    "new_path": "proje\\veri\\seed_ornekleri\\square_seed_42_koordinatlar.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\seed_ornekleri\\square_seed_99_koordinatlar.csv",
+    "new_path": "proje\\veri\\seed_ornekleri\\square_seed_99_koordinatlar.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\seed_ornekleri\\triangular_seed_0_koordinatlar.csv",
+    "new_path": "proje\\veri\\seed_ornekleri\\triangular_seed_0_koordinatlar.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\seed_ornekleri\\triangular_seed_14_koordinatlar.csv",
+    "new_path": "proje\\veri\\seed_ornekleri\\triangular_seed_14_koordinatlar.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\seed_ornekleri\\triangular_seed_42_koordinatlar.csv",
+    "new_path": "proje\\veri\\seed_ornekleri\\triangular_seed_42_koordinatlar.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\seed_ornekleri\\triangular_seed_99_koordinatlar.csv",
+    "new_path": "proje\\veri\\seed_ornekleri\\triangular_seed_99_koordinatlar.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\seed_ornekleri\\vogel_seed_0_koordinatlar.csv",
+    "new_path": "proje\\veri\\seed_ornekleri\\vogel_seed_0_koordinatlar.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\seed_ornekleri\\vogel_seed_14_koordinatlar.csv",
+    "new_path": "proje\\veri\\seed_ornekleri\\vogel_seed_14_koordinatlar.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\seed_ornekleri\\vogel_seed_42_koordinatlar.csv",
+    "new_path": "proje\\veri\\seed_ornekleri\\vogel_seed_42_koordinatlar.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\seed_ornekleri\\vogel_seed_99_koordinatlar.csv",
+    "new_path": "proje\\veri\\seed_ornekleri\\vogel_seed_99_koordinatlar.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\manifest.json",
+    "new_path": "arsiv\\v1_dort_yerlesim\\manifest.json",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\README.md",
+    "new_path": "arsiv\\v1_dort_yerlesim\\README.md",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\requirements.txt",
+    "new_path": "arsiv\\v1_dort_yerlesim\\requirements.txt",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\SIMULASYONU_AC.cmd",
+    "new_path": "arsiv\\v1_dort_yerlesim\\SIMULASYONU_AC.cmd",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\simulasyon_sablon.html",
+    "new_path": "arsiv\\v1_dort_yerlesim\\simulasyon_sablon.html",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\simulasyon.html",
+    "new_path": "arsiv\\v1_dort_yerlesim\\simulasyon.html",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\dogrulama\\masaustu.png",
+    "new_path": "arsiv\\v1_dort_yerlesim\\dogrulama\\masaustu.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\dogrulama\\mobil.png",
+    "new_path": "arsiv\\v1_dort_yerlesim\\dogrulama\\mobil.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\dogrulama\\tarayici_sonucu.json",
+    "new_path": "arsiv\\v1_dort_yerlesim\\dogrulama\\tarayici_sonucu.json",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\dogrulama\\test_sonucu.txt",
+    "new_path": "arsiv\\v1_dort_yerlesim\\dogrulama\\test_sonucu.txt",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\gorseller\\dort_etkin_kapsama.png",
+    "new_path": "arsiv\\v1_dort_yerlesim\\gorseller\\dort_etkin_kapsama.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\gorseller\\dort_yerlesim.png",
+    "new_path": "arsiv\\v1_dort_yerlesim\\gorseller\\dort_yerlesim.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\gorseller\\karsilastirma.png",
+    "new_path": "arsiv\\v1_dort_yerlesim\\gorseller\\karsilastirma.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\gorseller\\random14.png",
+    "new_path": "arsiv\\v1_dort_yerlesim\\gorseller\\random14.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\gorseller\\random42.png",
+    "new_path": "arsiv\\v1_dort_yerlesim\\gorseller\\random42.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\gorseller\\square.png",
+    "new_path": "arsiv\\v1_dort_yerlesim\\gorseller\\square.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\gorseller\\triangular.png",
+    "new_path": "arsiv\\v1_dort_yerlesim\\gorseller\\triangular.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\gorseller\\vogel.png",
+    "new_path": "arsiv\\v1_dort_yerlesim\\gorseller\\vogel.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\kaynaklar\\caldin_ilgili_metin.txt",
+    "new_path": "arsiv\\v1_dort_yerlesim\\kaynaklar\\caldin_ilgili_metin.txt",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\kaynaklar\\caldin_metadata.json",
+    "new_path": "arsiv\\v1_dort_yerlesim\\kaynaklar\\caldin_metadata.json",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\kaynaklar\\KAYNAK_NOTU.md",
+    "new_path": "arsiv\\v1_dort_yerlesim\\kaynaklar\\KAYNAK_NOTU.md",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\kod\\cekirdek.py",
+    "new_path": "arsiv\\v1_dort_yerlesim\\kod\\cekirdek.py",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\kod\\manifest_uret.py",
+    "new_path": "arsiv\\v1_dort_yerlesim\\kod\\manifest_uret.py",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\kod\\onceki_analiz.py",
+    "new_path": "arsiv\\v1_dort_yerlesim\\kod\\onceki_analiz.py",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\kod\\rapor_uret.py",
+    "new_path": "arsiv\\v1_dort_yerlesim\\kod\\rapor_uret.py",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\kod\\simulasyon_paketle.py",
+    "new_path": "arsiv\\v1_dort_yerlesim\\kod\\simulasyon_paketle.py",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\kod\\teslim_paketle.py",
+    "new_path": "arsiv\\v1_dort_yerlesim\\kod\\teslim_paketle.py",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\kod\\test_yerlesimler.py",
+    "new_path": "arsiv\\v1_dort_yerlesim\\kod\\test_yerlesimler.py",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\kod\\uret.py",
+    "new_path": "arsiv\\v1_dort_yerlesim\\kod\\uret.py",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\kod\\__pycache__\\cekirdek.cpython-312.pyc",
+    "new_path": "arsiv\\v1_dort_yerlesim\\kod\\__pycache__\\cekirdek.cpython-312.pyc",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\kod\\__pycache__\\onceki_analiz.cpython-312.pyc",
+    "new_path": "arsiv\\v1_dort_yerlesim\\kod\\__pycache__\\onceki_analiz.cpython-312.pyc",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\kod\\__pycache__\\test_yerlesimler.cpython-312.pyc",
+    "new_path": "arsiv\\v1_dort_yerlesim\\kod\\__pycache__\\test_yerlesimler.cpython-312.pyc",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\rapor\\dort_yerlesim_raporu.md",
+    "new_path": "arsiv\\v1_dort_yerlesim\\rapor\\dort_yerlesim_raporu.md",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\rapor\\dort_yerlesim_raporu.pdf",
+    "new_path": "arsiv\\v1_dort_yerlesim\\rapor\\dort_yerlesim_raporu.pdf",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\veri\\karsilastirma.csv",
+    "new_path": "arsiv\\v1_dort_yerlesim\\veri\\karsilastirma.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\veri\\random14_kenarlar.csv",
+    "new_path": "arsiv\\v1_dort_yerlesim\\veri\\random14_kenarlar.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\veri\\random14_koordinatlar.csv",
+    "new_path": "arsiv\\v1_dort_yerlesim\\veri\\random14_koordinatlar.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\veri\\random42_kenarlar.csv",
+    "new_path": "arsiv\\v1_dort_yerlesim\\veri\\random42_kenarlar.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\veri\\random42_koordinatlar.csv",
+    "new_path": "arsiv\\v1_dort_yerlesim\\veri\\random42_koordinatlar.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\veri\\simulasyon_verisi.json",
+    "new_path": "arsiv\\v1_dort_yerlesim\\veri\\simulasyon_verisi.json",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\veri\\sonuclar.json",
+    "new_path": "arsiv\\v1_dort_yerlesim\\veri\\sonuclar.json",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\veri\\square_kenarlar.csv",
+    "new_path": "arsiv\\v1_dort_yerlesim\\veri\\square_kenarlar.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\veri\\square_koordinatlar.csv",
+    "new_path": "arsiv\\v1_dort_yerlesim\\veri\\square_koordinatlar.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\veri\\triangular_kenarlar.csv",
+    "new_path": "arsiv\\v1_dort_yerlesim\\veri\\triangular_kenarlar.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\veri\\triangular_koordinatlar.csv",
+    "new_path": "arsiv\\v1_dort_yerlesim\\veri\\triangular_koordinatlar.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\veri\\vogel_kenarlar.csv",
+    "new_path": "arsiv\\v1_dort_yerlesim\\veri\\vogel_kenarlar.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim\\veri\\vogel_koordinatlar.csv",
+    "new_path": "arsiv\\v1_dort_yerlesim\\veri\\vogel_koordinatlar.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\.gitattributes",
+    "new_path": "arsiv\\ilk_inceleme\\sensor_agi\\.gitattributes",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\.gitignore",
+    "new_path": "arsiv\\ilk_inceleme\\sensor_agi\\.gitignore",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\01_hocaya_rapor.md",
+    "new_path": "arsiv\\ilk_inceleme\\sensor_agi\\01_hocaya_rapor.md",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\01_hocaya_rapor.pdf",
+    "new_path": "arsiv\\ilk_inceleme\\sensor_agi\\01_hocaya_rapor.pdf",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\02_literatur_incelemesi.md",
+    "new_path": "arsiv\\ilk_inceleme\\sensor_agi\\02_literatur_incelemesi.md",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\02_literatur_incelemesi.pdf",
+    "new_path": "arsiv\\ilk_inceleme\\sensor_agi\\02_literatur_incelemesi.pdf",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\03_mimari_plan.md",
+    "new_path": "arsiv\\ilk_inceleme\\sensor_agi\\03_mimari_plan.md",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\03_mimari_plan.pdf",
+    "new_path": "arsiv\\ilk_inceleme\\sensor_agi\\03_mimari_plan.pdf",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\hocaya_mesaj_taslagi.txt",
+    "new_path": "arsiv\\ilk_inceleme\\sensor_agi\\hocaya_mesaj_taslagi.txt",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\README.md",
+    "new_path": "arsiv\\ilk_inceleme\\sensor_agi\\README.md",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\requirements.txt",
+    "new_path": "arsiv\\ilk_inceleme\\sensor_agi\\requirements.txt",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\gorseller\\seed_14.png",
+    "new_path": "arsiv\\ilk_inceleme\\sensor_agi\\gorseller\\seed_14.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\gorseller\\seed_42.png",
+    "new_path": "arsiv\\ilk_inceleme\\sensor_agi\\gorseller\\seed_42.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\kod\\analiz.py",
+    "new_path": "arsiv\\ilk_inceleme\\sensor_agi\\kod\\analiz.py",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\kod\\ek_dogrulama.py",
+    "new_path": "arsiv\\ilk_inceleme\\sensor_agi\\kod\\ek_dogrulama.py",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\kod\\test_analiz.py",
+    "new_path": "arsiv\\ilk_inceleme\\sensor_agi\\kod\\test_analiz.py",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\kod\\__pycache__\\analiz.cpython-312.pyc",
+    "new_path": "arsiv\\ilk_inceleme\\sensor_agi\\kod\\__pycache__\\analiz.cpython-312.pyc",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\kod\\__pycache__\\test_analiz.cpython-312.pyc",
+    "new_path": "arsiv\\ilk_inceleme\\sensor_agi\\kod\\__pycache__\\test_analiz.cpython-312.pyc",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\veri\\bin_seed_ozeti.json",
+    "new_path": "arsiv\\ilk_inceleme\\sensor_agi\\veri\\bin_seed_ozeti.json",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\veri\\eski_html_kontrolu.json",
+    "new_path": "arsiv\\ilk_inceleme\\sensor_agi\\veri\\eski_html_kontrolu.json",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\veri\\kaynak_dosya_envanteri.json",
+    "new_path": "arsiv\\ilk_inceleme\\sensor_agi\\veri\\kaynak_dosya_envanteri.json",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\veri\\seed_14_dugumler.csv",
+    "new_path": "arsiv\\ilk_inceleme\\sensor_agi\\veri\\seed_14_dugumler.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\veri\\seed_14_kenarlar.csv",
+    "new_path": "arsiv\\ilk_inceleme\\sensor_agi\\veri\\seed_14_kenarlar.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\veri\\seed_42_dugumler.csv",
+    "new_path": "arsiv\\ilk_inceleme\\sensor_agi\\veri\\seed_42_dugumler.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\veri\\seed_42_kenarlar.csv",
+    "new_path": "arsiv\\ilk_inceleme\\sensor_agi\\veri\\seed_42_kenarlar.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\veri\\sonuclar.json",
+    "new_path": "arsiv\\ilk_inceleme\\sensor_agi\\veri\\sonuclar.json",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\veri\\teslim_sha256.json",
+    "new_path": "arsiv\\ilk_inceleme\\sensor_agi\\veri\\teslim_sha256.json",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\veri\\test_sonucu.txt",
+    "new_path": "arsiv\\ilk_inceleme\\sensor_agi\\veri\\test_sonucu.txt",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\01_hocaya_rapor.png",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\01_hocaya_rapor.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\01_hocaya_rapor.txt",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\01_hocaya_rapor.txt",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\02_literatur_incelemesi.png",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\02_literatur_incelemesi.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\02_literatur_incelemesi.txt",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\02_literatur_incelemesi.txt",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\03_mimari_plan.png",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\03_mimari_plan.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\03_mimari_plan.txt",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\03_mimari_plan.txt",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\caldin_ilgili_metin.txt",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\caldin_ilgili_metin.txt",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\caldin_metadata.json",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\caldin_metadata.json",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\istatistik_hesaplama.log",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\istatistik_hesaplama.log",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\ptychography.txt",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\ptychography.txt",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\rapor_kontrol.png",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\rapor_kontrol.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\istatistik_pdf\\sayfa_1.png",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\istatistik_pdf\\sayfa_1.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\istatistik_pdf\\sayfa_10.png",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\istatistik_pdf\\sayfa_10.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\istatistik_pdf\\sayfa_11.png",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\istatistik_pdf\\sayfa_11.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\istatistik_pdf\\sayfa_12.png",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\istatistik_pdf\\sayfa_12.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\istatistik_pdf\\sayfa_13.png",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\istatistik_pdf\\sayfa_13.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\istatistik_pdf\\sayfa_2.png",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\istatistik_pdf\\sayfa_2.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\istatistik_pdf\\sayfa_3.png",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\istatistik_pdf\\sayfa_3.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\istatistik_pdf\\sayfa_4.png",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\istatistik_pdf\\sayfa_4.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\istatistik_pdf\\sayfa_5.png",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\istatistik_pdf\\sayfa_5.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\istatistik_pdf\\sayfa_6.png",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\istatistik_pdf\\sayfa_6.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\istatistik_pdf\\sayfa_7.png",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\istatistik_pdf\\sayfa_7.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\istatistik_pdf\\sayfa_8.png",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\istatistik_pdf\\sayfa_8.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\istatistik_pdf\\sayfa_9.png",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\istatistik_pdf\\sayfa_9.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\istatistik_pdf\\tum_sayfalar.png",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\istatistik_pdf\\tum_sayfalar.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\rapor_kontrol\\sayfa_1.png",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\rapor_kontrol\\sayfa_1.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\rapor_kontrol\\sayfa_10.png",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\rapor_kontrol\\sayfa_10.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\rapor_kontrol\\sayfa_11.png",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\rapor_kontrol\\sayfa_11.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\rapor_kontrol\\sayfa_12.png",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\rapor_kontrol\\sayfa_12.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\rapor_kontrol\\sayfa_13.png",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\rapor_kontrol\\sayfa_13.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\rapor_kontrol\\sayfa_14.png",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\rapor_kontrol\\sayfa_14.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\rapor_kontrol\\sayfa_2.png",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\rapor_kontrol\\sayfa_2.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\rapor_kontrol\\sayfa_3.png",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\rapor_kontrol\\sayfa_3.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\rapor_kontrol\\sayfa_4.png",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\rapor_kontrol\\sayfa_4.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\rapor_kontrol\\sayfa_5.png",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\rapor_kontrol\\sayfa_5.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\rapor_kontrol\\sayfa_6.png",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\rapor_kontrol\\sayfa_6.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\rapor_kontrol\\sayfa_7.png",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\rapor_kontrol\\sayfa_7.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\rapor_kontrol\\sayfa_8.png",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\rapor_kontrol\\sayfa_8.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_ciktilari\\rapor_kontrol\\sayfa_9.png",
+    "new_path": "arsiv\\gelistirme\\inceleme_ciktilari\\rapor_kontrol\\sayfa_9.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "makaleler\\alablani2019.pdf",
+    "new_path": "kaynaklar\\makaleler\\alablani2019.pdf",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "makaleler\\bai2008.pdf",
+    "new_path": "kaynaklar\\makaleler\\bai2008.pdf",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "makaleler\\biagioni2003.pdf",
+    "new_path": "kaynaklar\\makaleler\\biagioni2003.pdf",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "makaleler\\elloumi2018.pdf",
+    "new_path": "kaynaklar\\makaleler\\elloumi2018.pdf",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "makaleler\\farsi2019.pdf",
+    "new_path": "kaynaklar\\makaleler\\farsi2019.pdf",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "makaleler\\fellah2017.pdf",
+    "new_path": "kaynaklar\\makaleler\\fellah2017.pdf",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "makaleler\\hoyingcharoen2019.pdf",
+    "new_path": "kaynaklar\\makaleler\\hoyingcharoen2019.pdf",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "makaleler\\hung2009.pdf",
+    "new_path": "kaynaklar\\makaleler\\hung2009.pdf",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "makaleler\\kim2012.pdf",
+    "new_path": "kaynaklar\\makaleler\\kim2012.pdf",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "makaleler\\ziqiuyun2010.pdf",
+    "new_path": "kaynaklar\\makaleler\\ziqiuyun2010.pdf",
+    "sha256_verified": true
+  },
+  {
+    "old_path": ".playwright-mcp\\console-2026-11-10T12-19-15-948Z.log",
+    "new_path": "arsiv\\gelistirme\\tarayici\\console-2026-11-10T12-19-15-948Z.log",
+    "sha256_verified": true
+  },
+  {
+    "old_path": ".playwright-mcp\\istatistik-rc28.json",
+    "new_path": "arsiv\\gelistirme\\tarayici\\istatistik-rc28.json",
+    "sha256_verified": true
+  },
+  {
+    "old_path": ".playwright-mcp\\karsilastirma-rc28.json",
+    "new_path": "arsiv\\gelistirme\\tarayici\\karsilastirma-rc28.json",
+    "sha256_verified": true
+  },
+  {
+    "old_path": ".playwright-mcp\\page-2026-11-10T12-19-16-427Z.yml",
+    "new_path": "arsiv\\gelistirme\\tarayici\\page-2026-11-10T12-19-16-427Z.yml",
+    "sha256_verified": true
+  },
+  {
+    "old_path": ".playwright-mcp\\page-2026-11-10T12-22-11-265Z.yml",
+    "new_path": "arsiv\\gelistirme\\tarayici\\page-2026-11-10T12-22-11-265Z.yml",
+    "sha256_verified": true
+  },
+  {
+    "old_path": ".playwright-mcp\\page-2026-11-10T13-28-13-943Z.yml",
+    "new_path": "arsiv\\gelistirme\\tarayici\\page-2026-11-10T13-28-13-943Z.yml",
+    "sha256_verified": true
+  },
+  {
+    "old_path": ".playwright-mcp\\page-2026-11-10T13-39-53-130Z.yml",
+    "new_path": "arsiv\\gelistirme\\tarayici\\page-2026-11-10T13-39-53-130Z.yml",
+    "sha256_verified": true
+  },
+  {
+    "old_path": ".playwright-mcp\\page-2026-11-10T13-41-57-997Z.yml",
+    "new_path": "arsiv\\gelistirme\\tarayici\\page-2026-11-10T13-41-57-997Z.yml",
+    "sha256_verified": true
+  },
+  {
+    "old_path": ".playwright-mcp\\page-2026-11-10T13-43-23-133Z.yml",
+    "new_path": "arsiv\\gelistirme\\tarayici\\page-2026-11-10T13-43-23-133Z.yml",
+    "sha256_verified": true
+  },
+  {
+    "old_path": ".playwright-mcp\\page-2026-11-10T13-45-40-786Z.yml",
+    "new_path": "arsiv\\gelistirme\\tarayici\\page-2026-11-10T13-45-40-786Z.yml",
+    "sha256_verified": true
+  },
+  {
+    "old_path": ".playwright-mcp\\random-0014-rc28-coverage.png",
+    "new_path": "arsiv\\gelistirme\\tarayici\\random-0014-rc28-coverage.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": ".playwright-mcp\\random-0014-rc28-koordinatlar.csv",
+    "new_path": "arsiv\\gelistirme\\tarayici\\random-0014-rc28-koordinatlar.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": ".playwright-mcp\\random42-rc28-koordinatlar.csv",
+    "new_path": "arsiv\\gelistirme\\tarayici\\random42-rc28-koordinatlar.csv",
+    "sha256_verified": true
+  },
+  {
+    "old_path": ".playwright-mcp\\random42-rc28-network.png",
+    "new_path": "arsiv\\gelistirme\\tarayici\\random42-rc28-network.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "INCELEME_NOTLARI.md",
+    "new_path": "arsiv\\ilk_inceleme\\INCELEME_NOTLARI.md",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "Sensor_Agi_Dort_Yerlesim_Calisma_Raporu.pdf",
+    "new_path": "arsiv\\teslimler\\v1\\Sensor_Agi_Dort_Yerlesim_Calisma_Raporu.pdf",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "dort_yerlesim_teslim.zip",
+    "new_path": "arsiv\\teslimler\\v1\\dort_yerlesim_teslim.zip",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "Sensor_Agi_Istatistiksel_Teslim_v2_1.zip",
+    "new_path": "arsiv\\teslimler\\v2_1_onceki_yapi\\Sensor_Agi_Istatistiksel_Teslim_v2_1.zip",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "Sensor_Agi_Istatistiksel_Rapor_v2_1.pdf",
+    "new_path": "teslim\\Sensor_Agi_Istatistiksel_Rapor_v2_1.pdf",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "inceleme_dogrulama.py",
+    "new_path": "araclar\\inceleme_dogrulama.py",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "rapor_gorsel_kontrol.py",
+    "new_path": "araclar\\rapor_gorsel_kontrol.py",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistik_pdf_kontrol.py",
+    "new_path": "araclar\\istatistik_pdf_kontrol.py",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistik-masaustu.png",
+    "new_path": "arsiv\\gelistirme\\ekran_goruntuleri\\istatistik-masaustu.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistik-masaustu-son.png",
+    "new_path": "arsiv\\gelistirme\\ekran_goruntuleri\\istatistik-masaustu-son.png",
+    "sha256_verified": true
+  },
+  {
+    "old_path": "istatistik-mobil-son.png",
+    "new_path": "arsiv\\gelistirme\\ekran_goruntuleri\\istatistik-mobil-son.png",
+    "sha256_verified": true
+  }
+]

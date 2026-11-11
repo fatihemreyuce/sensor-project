@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-10",
+  "tool": "Playwright",
+  "desktop_viewport": [1440, 1080],
+  "mobile_viewport": [390, 844],
+  "checks_passed": [
+    "Dört yöntem seçimi ve Python tablosuyla eşleşen ana yüzdeler",
+    "Seed 14: geometrik 81.35, etkin 68.54",
+    "Kopuk sensör 15 için yol bulunmaması",
+    "Erişen sensör 3 için sink yolu",
+    "rc=0 için sıfır erişen sensör",
+    "Ana deneye dönüş: random42, rc=28",
+    "BFS katman 0, katman 1 ve tamamlanan animasyon",
+    "Koordinat CSV, karşılaştırma JSON ve harita PNG indirmeleri",
+    "Yerleşim, iletişim ve kapsama görünümleri",
+    "Ağ çevrimdışı durumundayken yöntem ve seed geçişi",
+    "390 piksel görünümde sayfa yatay taşması yok",
+    "Yerel sunucuda PDF bağlantısı HTTP 200"
+  ],
+  "application_page_errors": [],
+  "note": "file: protokolü test aracında kapalı olduğundan yerel HTTP sunucusunda test edildi; uygulamanın koordinat ve sonuç verileri HTML içine gömülüdür. Çevrimdışı etkileşimler ayrıca kontrol edildi."
+}

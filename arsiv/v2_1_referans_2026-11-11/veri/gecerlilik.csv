@@ -1,0 +1,109 @@
+﻿method,family,angle_deg,accepted,attempt_count,reason
+square,rotation_only,0,True,1,
+square,phase_orientation,0,True,25,
+square,rotation_only,5,True,1,
+square,phase_orientation,5,True,25,
+square,rotation_only,10,True,1,
+square,phase_orientation,10,True,25,
+square,rotation_only,15,True,1,
+square,phase_orientation,15,True,25,
+square,rotation_only,20,True,1,
+square,phase_orientation,20,True,25,
+square,rotation_only,25,True,1,
+square,phase_orientation,25,True,25,
+square,rotation_only,30,False,1,Rijit dönüşte en az bir sensör alan dışında.
+square,phase_orientation,30,False,25,Dönen yamanın sınırlayıcı kutusu kareye sığmıyor.
+square,rotation_only,35,False,1,Rijit dönüşte en az bir sensör alan dışında.
+square,phase_orientation,35,False,25,Dönen yamanın sınırlayıcı kutusu kareye sığmıyor.
+square,rotation_only,40,False,1,Rijit dönüşte en az bir sensör alan dışında.
+square,phase_orientation,40,False,25,Dönen yamanın sınırlayıcı kutusu kareye sığmıyor.
+square,rotation_only,45,False,1,Rijit dönüşte en az bir sensör alan dışında.
+square,phase_orientation,45,False,25,Dönen yamanın sınırlayıcı kutusu kareye sığmıyor.
+square,rotation_only,50,False,1,Rijit dönüşte en az bir sensör alan dışında.
+square,phase_orientation,50,False,25,Dönen yamanın sınırlayıcı kutusu kareye sığmıyor.
+square,rotation_only,55,False,1,Rijit dönüşte en az bir sensör alan dışında.
+square,phase_orientation,55,False,25,Dönen yamanın sınırlayıcı kutusu kareye sığmıyor.
+square,rotation_only,60,False,1,Rijit dönüşte en az bir sensör alan dışında.
+square,phase_orientation,60,False,25,Dönen yamanın sınırlayıcı kutusu kareye sığmıyor.
+square,rotation_only,65,True,1,
+square,phase_orientation,65,True,25,
+square,rotation_only,70,True,1,
+square,phase_orientation,70,True,25,
+square,rotation_only,75,True,1,
+square,phase_orientation,75,True,25,
+square,rotation_only,80,True,1,
+square,phase_orientation,80,True,25,
+square,rotation_only,85,True,1,
+square,phase_orientation,85,True,25,
+triangular,rotation_only,0,True,1,
+triangular,phase_orientation,0,True,25,
+triangular,rotation_only,5,True,1,
+triangular,phase_orientation,5,True,25,
+triangular,rotation_only,10,False,1,Rijit dönüşte en az bir sensör alan dışında.
+triangular,phase_orientation,10,True,25,
+triangular,rotation_only,15,False,1,Rijit dönüşte en az bir sensör alan dışında.
+triangular,phase_orientation,15,True,25,
+triangular,rotation_only,20,False,1,Rijit dönüşte en az bir sensör alan dışında.
+triangular,phase_orientation,20,True,25,
+triangular,rotation_only,25,False,1,Rijit dönüşte en az bir sensör alan dışında.
+triangular,phase_orientation,25,True,25,
+triangular,rotation_only,30,False,1,Rijit dönüşte en az bir sensör alan dışında.
+triangular,phase_orientation,30,True,25,
+triangular,rotation_only,35,False,1,Rijit dönüşte en az bir sensör alan dışında.
+triangular,phase_orientation,35,True,25,
+triangular,rotation_only,40,False,1,Rijit dönüşte en az bir sensör alan dışında.
+triangular,phase_orientation,40,True,25,
+triangular,rotation_only,45,False,1,Rijit dönüşte en az bir sensör alan dışında.
+triangular,phase_orientation,45,True,25,
+triangular,rotation_only,50,False,1,Rijit dönüşte en az bir sensör alan dışında.
+triangular,phase_orientation,50,True,25,
+triangular,rotation_only,55,False,1,Rijit dönüşte en az bir sensör alan dışında.
+triangular,phase_orientation,55,True,25,
+triangular,rotation_only,60,False,1,Rijit dönüşte en az bir sensör alan dışında.
+triangular,phase_orientation,60,True,25,
+triangular,rotation_only,65,False,1,Rijit dönüşte en az bir sensör alan dışında.
+triangular,phase_orientation,65,True,25,
+triangular,rotation_only,70,False,1,Rijit dönüşte en az bir sensör alan dışında.
+triangular,phase_orientation,70,True,25,
+triangular,rotation_only,75,False,1,Rijit dönüşte en az bir sensör alan dışında.
+triangular,phase_orientation,75,True,25,
+triangular,rotation_only,80,False,1,Rijit dönüşte en az bir sensör alan dışında.
+triangular,phase_orientation,80,True,25,
+triangular,rotation_only,85,True,1,
+triangular,phase_orientation,85,True,25,
+vogel,rotation_only,0,True,1,
+vogel,phase_orientation,0,True,25,
+vogel,rotation_only,5,True,1,
+vogel,phase_orientation,5,True,25,
+vogel,rotation_only,10,True,1,
+vogel,phase_orientation,10,True,25,
+vogel,rotation_only,15,True,1,
+vogel,phase_orientation,15,True,25,
+vogel,rotation_only,20,True,1,
+vogel,phase_orientation,20,True,25,
+vogel,rotation_only,25,True,1,
+vogel,phase_orientation,25,True,25,
+vogel,rotation_only,30,True,1,
+vogel,phase_orientation,30,True,25,
+vogel,rotation_only,35,True,1,
+vogel,phase_orientation,35,True,25,
+vogel,rotation_only,40,True,1,
+vogel,phase_orientation,40,True,25,
+vogel,rotation_only,45,True,1,
+vogel,phase_orientation,45,True,25,
+vogel,rotation_only,50,True,1,
+vogel,phase_orientation,50,True,25,
+vogel,rotation_only,55,True,1,
+vogel,phase_orientation,55,True,25,
+vogel,rotation_only,60,True,1,
+vogel,phase_orientation,60,True,25,
+vogel,rotation_only,65,True,1,
+vogel,phase_orientation,65,True,25,
+vogel,rotation_only,70,True,1,
+vogel,phase_orientation,70,True,25,
+vogel,rotation_only,75,True,1,
+vogel,phase_orientation,75,True,25,
+vogel,rotation_only,80,True,1,
+vogel,phase_orientation,80,True,25,
+vogel,rotation_only,85,True,1,
+vogel,phase_orientation,85,True,25,

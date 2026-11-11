@@ -1,0 +1,826 @@
+{
+  "protocol": {
+    "schema_version": 2,
+    "protocol_id": "wsn-stat-v2.1",
+    "scope_amendment": "User requested reproducible seed examples for all four methods after the first deterministic sweep. Original v2 protocol is preserved separately. This amendment was fixed before computing the additional seeded transformations.",
+    "primary_comparison": "100 seeds (0..99) per method. Random seeds generate coordinates. Regular-method seeds sample orientation and translation phase while preserving the base geometry.",
+    "regular_seed_sampling": {
+      "orientation_seed_sequence_tag": 1001,
+      "phase_seed_sequence_tag": 1002,
+      "orientation_proposal_deg": [
+        0,
+        90
+      ],
+      "phase_distribution": "independent uniform u_x,u_y in [0,1)",
+      "orientation_acceptance": "Rejection sample angle until rotated bounding box fits the square. Log every proposed angle. No scaling, cropping or sensor removal.",
+      "maximum_proposals": 10000,
+      "pairing_note": "Same seed gives common angle proposals and common phase fractions across regular methods. Rejection may select different angles. Same phase fractions do not imply same metre displacement. Random-coordinate seeds have a different meaning."
+    },
+    "fixed_before_execution": true,
+    "sensor_count": 50,
+    "area_m": [
+      100,
+      100
+    ],
+    "sink_m": [
+      50,
+      50
+    ],
+    "sensing_radius_m": 12,
+    "baseline_rc_m": 28,
+    "communication_radii_m": [
+      8,
+      12,
+      16,
+      20,
+      24,
+      28,
+      32,
+      35,
+      40
+    ],
+    "random_seeds": {
+      "first": 0,
+      "last_inclusive": 99
+    },
+    "rng": "numpy.default_rng / PCG64; one uniform((0,0),(100,100),(50,2)) call",
+    "orientation_angles_deg": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50,
+      55,
+      60,
+      65,
+      70,
+      75,
+      80,
+      85
+    ],
+    "orientation_center_m": [
+      50,
+      50
+    ],
+    "orientation_domain_reason": "Square area and centered sink make rotations by 90 degrees equivalent for scalar metrics. The half-open 0..90 degree domain avoids quarter-turn repetitions.",
+    "translation_phase_fractions": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "translation_rule": "For rotated q, t_x=-min(q_x)+u_x*(100-(max(q_x)-min(q_x))); same for y. Uniformly sample available translation interval; no wrapping, cropping, scaling or sensor replacement.",
+    "families": [
+      "random",
+      "seeded_transform",
+      "reference",
+      "rotation_only",
+      "phase_orientation"
+    ],
+    "out_of_bounds_policy": "Reject and record. Rotation-only never translates. Phase-orientation is rejected if rotated bounding box cannot fit in the square.",
+    "numerical_boundary_snap_tolerance_m": 1e-10,
+    "deduplicate_coordinate_decimal_places": 9,
+    "deduplication": "Sort sensor coordinates, round to 9 decimal places and hash within each method. Keep all attempted/accepted records; count each unique point set once in combined deterministic summaries. Identity permutations do not create new layouts.",
+    "statistical_grid_step_m": 0.5,
+    "historical_grid_step_m": 1,
+    "visual_grid_step_m": 1,
+    "numerical_audit_seeds": [
+      0,
+      14,
+      42,
+      99
+    ],
+    "numerical_audit_fine_step_m": 0.1,
+    "standard_deviation_ddof": 1,
+    "quantiles": [
+      0.05,
+      0.5,
+      0.95
+    ],
+    "quantile_method": "linear",
+    "random_mean_interval": "Approximate 95% Student-t interval for simulation ensemble mean only; no confidence interval for deterministic phase grids.",
+    "primary_metrics": [
+      "geometric_pct",
+      "effective_pct",
+      "reachable_pct",
+      "gap_pp",
+      "edge_count"
+    ],
+    "excluded_models": [
+      "packet_loss",
+      "signal_attenuation",
+      "energy",
+      "physical_delay",
+      "obstacles",
+      "node_failure"
+    ],
+    "bfs_semantics": "One minimum-hop path selected by ascending neighbor IDs; neither all shortest paths nor all possible paths are enumerated. Count of minimum-hop alternatives is computed separately."
+  },
+  "protocol_sha256": "188c64d9fa22001f68a178de615b5d1ae46c8a96e1bfd3eb95dcbc31c7851517",
+  "selected_case": {
+    "id": "random_0014",
+    "method": "random",
+    "family": "random",
+    "angle_deg": 0,
+    "shift_m": [
+      0,
+      0
+    ],
+    "phase_fraction": null,
+    "seed": 14,
+    "orientation_proposals_deg": null,
+    "name": "Seed 14",
+    "points": [
+      [
+        83.09833188891115,
+        36.09466668342566
+      ],
+      [
+        70.27393055820549,
+        86.01187866525945
+      ],
+      [
+        64.13174807881646,
+        54.83632088133139
+      ],
+      [
+        76.23134225311932,
+        71.63143826400405
+      ],
+      [
+        46.716875391085196,
+        57.245893818264705
+      ],
+      [
+        74.63223600913118,
+        6.3563919139196905
+      ],
+      [
+        64.6876042708874,
+        73.60571428957442
+      ],
+      [
+        39.87588451279414,
+        50.718253032212345
+      ],
+      [
+        22.8720627763624,
+        65.01941808471886
+      ],
+      [
+        97.12842642006733,
+        29.87130847246813
+      ],
+      [
+        46.28307892844335,
+        89.16139000238108
+      ],
+      [
+        55.140087729750384,
+        42.14647401126298
+      ],
+      [
+        66.82907458007324,
+        3.0820231403132725
+      ],
+      [
+        15.379641788591291,
+        87.13233843507496
+      ],
+      [
+        15.823984409841952,
+        2.946683882092549
+      ],
+      [
+        92.6395537302339,
+        75.27850570897252
+      ],
+      [
+        97.74307284513867,
+        75.97189519884036
+      ],
+      [
+        92.2808375888759,
+        34.44134446915801
+      ],
+      [
+        75.46326212128582,
+        16.440838099209277
+      ],
+      [
+        82.3890111667126,
+        73.23120281686404
+      ],
+      [
+        19.133196801197837,
+        18.396720518427813
+      ],
+      [
+        16.870381610230666,
+        81.88733824372007
+      ],
+      [
+        66.43253697797495,
+        28.081760154361113
+      ],
+      [
+        65.4422669468805,
+        68.60216196502422
+      ],
+      [
+        68.88824214249193,
+        99.5966872982665
+      ],
+      [
+        84.49636959941323,
+        42.99854645718363
+      ],
+      [
+        4.706780419635681,
+        22.85952516147657
+      ],
+      [
+        7.480665770514139,
+        78.44507121186743
+      ],
+      [
+        79.3331992100423,
+        21.42672478461399
+      ],
+      [
+        94.84711055139606,
+        32.3091117663703
+      ],
+      [
+        46.59160677931732,
+        58.095001795976565
+      ],
+      [
+        99.79741577789906,
+        89.68777338638635
+      ],
+      [
+        14.431559434524765,
+        89.34891643106165
+      ],
+      [
+        20.31909126809499,
+        80.29993573408467
+      ],
+      [
+        67.14715896177749,
+        15.15926346624431
+      ],
+      [
+        5.356301632057436,
+        92.9429583911057
+      ],
+      [
+        0.48929763385251457,
+        14.765862303663024
+      ],
+      [
+        97.44904292693192,
+        69.69802274993602
+      ],
+      [
+        56.41765789829313,
+        45.365380447205496
+      ],
+      [
+        57.225725366148595,
+        46.27537325035382
+      ],
+      [
+        6.608400806557335,
+        23.045599122270165
+      ],
+      [
+        31.39259032252002,
+        49.61946230005639
+      ],
+      [
+        39.34945443576805,
+        72.16498989723806
+      ],
+      [
+        80.32961565137803,
+        76.84827016122367
+      ],
+      [
+        46.088009931141386,
+        39.24227033791393
+      ],
+      [
+        2.320026471250858,
+        35.34809794113163
+      ],
+      [
+        78.70573637125622,
+        34.942294758739244
+      ],
+      [
+        28.58411055756892,
+        16.296713151606713
+      ],
+      [
+        63.31373954105736,
+        50.073986688760584
+      ],
+      [
+        4.6075339940626066,
+        24.182023376971173
+      ]
+    ],
+    "coordinate_hash": "5e1103bf59f8ca39ec1eab425fc8dbd8afc913a22b021904e066c72edd15b419",
+    "duplicate_of": null,
+    "state": {
+      "edge_count": 234,
+      "sensor_edges": 220,
+      "sink_edges": 14,
+      "reachable": 42,
+      "reachable_pct": 84,
+      "fully_connected": false,
+      "component_count": 2,
+      "component_sizes": [
+        43,
+        8
+      ],
+      "geometric_pct": 81.38499999999999,
+      "effective_pct": 68.55250000000001,
+      "gap_pp": 12.8325,
+      "max_hops": 3,
+      "mean_hops": 1.9047619047619047,
+      "hops": [
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        2,
+        3,
+        2,
+        1,
+        2,
+        3,
+        -1,
+        3,
+        3,
+        2,
+        2,
+        2,
+        -1,
+        2,
+        1,
+        1,
+        2,
+        2,
+        -1,
+        3,
+        2,
+        3,
+        1,
+        3,
+        3,
+        2,
+        2,
+        3,
+        -1,
+        3,
+        1,
+        1,
+        -1,
+        1,
+        1,
+        2,
+        1,
+        -1,
+        2,
+        -1,
+        1,
+        -1,
+        0
+      ],
+      "parents": [
+        3,
+        7,
+        51,
+        3,
+        51,
+        23,
+        51,
+        51,
+        5,
+        1,
+        7,
+        51,
+        23,
+        9,
+        null,
+        4,
+        4,
+        23,
+        23,
+        3,
+        null,
+        43,
+        51,
+        51,
+        7,
+        3,
+        null,
+        9,
+        23,
+        1,
+        51,
+        20,
+        9,
+        43,
+        23,
+        22,
+        null,
+        4,
+        51,
+        51,
+        null,
+        51,
+        51,
+        3,
+        51,
+        null,
+        3,
+        null,
+        51,
+        null,
+        null
+      ],
+      "shortest_path_counts": [
+        4,
+        2,
+        1,
+        4,
+        1,
+        1,
+        1,
+        1,
+        5,
+        17,
+        2,
+        1,
+        1,
+        7,
+        0,
+        12,
+        10,
+        1,
+        1,
+        3,
+        0,
+        1,
+        1,
+        1,
+        1,
+        4,
+        0,
+        7,
+        1,
+        17,
+        1,
+        6,
+        7,
+        1,
+        1,
+        2,
+        0,
+        10,
+        1,
+        1,
+        0,
+        1,
+        1,
+        3,
+        1,
+        0,
+        6,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    "rc_m": 28
+  },
+  "summary_scope": "seeded",
+  "summaries_at_selected_rc": {
+    "random": {
+      "geometric_pct": {
+        "n": 100,
+        "mean": 86.179,
+        "std": 3.922527014797755,
+        "min": 73.0525,
+        "max": 93.7925,
+        "p05": 79.3665,
+        "median": 86.11250000000001,
+        "p95": 91.77737499999999,
+        "mean_ci95": [
+          85.40068554041827,
+          86.95731445958174
+        ]
+      },
+      "effective_pct": {
+        "n": 100,
+        "mean": 85.855075,
+        "std": 4.565068765662492,
+        "min": 68.55250000000001,
+        "max": 93.7925,
+        "p05": 78.669125,
+        "median": 86.0875,
+        "p95": 91.77737499999999,
+        "mean_ci95": [
+          84.94926631700147,
+          86.76088368299853
+        ]
+      },
+      "reachable_pct": {
+        "n": 100,
+        "mean": 99.62,
+        "std": 2.023997444802156,
+        "min": 84,
+        "max": 100,
+        "p05": 98,
+        "median": 100,
+        "p95": 100,
+        "mean_ci95": [
+          99.2183949960056,
+          100.02160500399441
+        ]
+      },
+      "gap_pp": {
+        "n": 100,
+        "mean": 0.32392499999999996,
+        "std": 1.5538725351293439,
+        "min": 0,
+        "max": 12.8325,
+        "p05": 0,
+        "median": 0,
+        "p95": 2.179375,
+        "mean_ci95": [
+          0.015602977519179495,
+          0.6322470224808204
+        ]
+      },
+      "edge_count": {
+        "n": 100,
+        "mean": 245.75,
+        "std": 23.78666760089684,
+        "min": 185,
+        "max": 312,
+        "p05": 211.85,
+        "median": 242,
+        "p95": 289.1,
+        "mean_ci95": [
+          241.0302090924549,
+          250.4697909075451
+        ]
+      },
+      "n": 100,
+      "fully_connected_count": 93,
+      "fully_connected_pct": 93
+    },
+    "square": {
+      "geometric_pct": {
+        "n": 100,
+        "mean": 88.519125,
+        "std": 2.0724960362026645,
+        "min": 85.715,
+        "max": 94.8425,
+        "p05": 85.981875,
+        "median": 87.98750000000001,
+        "p95": 92.482625,
+        "mean_ci95": [
+          88.1078968232871,
+          88.9303531767129
+        ]
+      },
+      "effective_pct": {
+        "n": 100,
+        "mean": 88.519125,
+        "std": 2.0724960362026645,
+        "min": 85.715,
+        "max": 94.8425,
+        "p05": 85.981875,
+        "median": 87.98750000000001,
+        "p95": 92.482625,
+        "mean_ci95": [
+          88.1078968232871,
+          88.9303531767129
+        ]
+      },
+      "reachable_pct": {
+        "n": 100,
+        "mean": 100,
+        "std": 0,
+        "min": 100,
+        "max": 100,
+        "p05": 100,
+        "median": 100,
+        "p95": 100,
+        "mean_ci95": [
+          100,
+          100
+        ]
+      },
+      "gap_pp": {
+        "n": 100,
+        "mean": 0,
+        "std": 0,
+        "min": 0,
+        "max": 0,
+        "p05": 0,
+        "median": 0,
+        "p95": 0,
+        "mean_ci95": [
+          0,
+          0
+        ]
+      },
+      "edge_count": {
+        "n": 100,
+        "mean": 348.03,
+        "std": 1.0488570017409475,
+        "min": 346,
+        "max": 352,
+        "p05": 346,
+        "median": 348,
+        "p95": 349,
+        "mean_ci95": [
+          347.8218840157355,
+          348.2381159842644
+        ]
+      },
+      "n": 100,
+      "fully_connected_count": 100,
+      "fully_connected_pct": 100
+    },
+    "triangular": {
+      "geometric_pct": {
+        "n": 100,
+        "mean": 81.09364999999998,
+        "std": 1.5857518777150375,
+        "min": 77.2275,
+        "max": 84.675,
+        "p05": 79.234125,
+        "median": 80.87125,
+        "p95": 84.13825,
+        "mean_ci95": [
+          80.77900242432277,
+          81.4082975756772
+        ]
+      },
+      "effective_pct": {
+        "n": 100,
+        "mean": 81.09364999999998,
+        "std": 1.5857518777150375,
+        "min": 77.2275,
+        "max": 84.675,
+        "p05": 79.234125,
+        "median": 80.87125,
+        "p95": 84.13825,
+        "mean_ci95": [
+          80.77900242432277,
+          81.4082975756772
+        ]
+      },
+      "reachable_pct": {
+        "n": 100,
+        "mean": 100,
+        "std": 0,
+        "min": 100,
+        "max": 100,
+        "p05": 100,
+        "median": 100,
+        "p95": 100,
+        "mean_ci95": [
+          100,
+          100
+        ]
+      },
+      "gap_pp": {
+        "n": 100,
+        "mean": 0,
+        "std": 0,
+        "min": 0,
+        "max": 0,
+        "p05": 0,
+        "median": 0,
+        "p95": 0,
+        "mean_ci95": [
+          0,
+          0
+        ]
+      },
+      "edge_count": {
+        "n": 100,
+        "mean": 340.09,
+        "std": 0.8052228501376736,
+        "min": 338,
+        "max": 342,
+        "p05": 339,
+        "median": 340,
+        "p95": 341,
+        "mean_ci95": [
+          339.93022631709516,
+          340.2497736829048
+        ]
+      },
+      "n": 100,
+      "fully_connected_count": 100,
+      "fully_connected_pct": 100
+    },
+    "vogel": {
+      "geometric_pct": {
+        "n": 100,
+        "mean": 89.36070000000001,
+        "std": 0.9062894073633371,
+        "min": 87.325,
+        "max": 91.1225,
+        "p05": 87.83574999999999,
+        "median": 89.43375,
+        "p95": 90.862625,
+        "mean_ci95": [
+          89.18087251948666,
+          89.54052748051336
+        ]
+      },
+      "effective_pct": {
+        "n": 100,
+        "mean": 89.36070000000001,
+        "std": 0.9062894073633371,
+        "min": 87.325,
+        "max": 91.1225,
+        "p05": 87.83574999999999,
+        "median": 89.43375,
+        "p95": 90.862625,
+        "mean_ci95": [
+          89.18087251948666,
+          89.54052748051336
+        ]
+      },
+      "reachable_pct": {
+        "n": 100,
+        "mean": 100,
+        "std": 0,
+        "min": 100,
+        "max": 100,
+        "p05": 100,
+        "median": 100,
+        "p95": 100,
+        "mean_ci95": [
+          100,
+          100
+        ]
+      },
+      "gap_pp": {
+        "n": 100,
+        "mean": 0,
+        "std": 0,
+        "min": 0,
+        "max": 0,
+        "p05": 0,
+        "median": 0,
+        "p95": 0,
+        "mean_ci95": [
+          0,
+          0
+        ]
+      },
+      "edge_count": {
+        "n": 100,
+        "mean": 303.69,
+        "std": 0.6620293258480535,
+        "min": 302,
+        "max": 305,
+        "p05": 303,
+        "median": 304,
+        "p95": 305,
+        "mean_ci95": [
+          303.5586390189205,
+          303.8213609810795
+        ]
+      },
+      "n": 100,
+      "fully_connected_count": 100,
+      "fully_connected_pct": 100
+    }
+  }
+}

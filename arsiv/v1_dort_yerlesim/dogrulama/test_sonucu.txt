@@ -1,0 +1,11 @@
+test_all_exported_states_with_networkx (test_yerlesimler.LayoutTests.test_all_exported_states_with_networkx) ... ok
+test_count_bounds_unique (test_yerlesimler.LayoutTests.test_count_bounds_unique) ... ok
+test_original_regression (test_yerlesimler.LayoutTests.test_original_regression) ... ok
+test_square_rows (test_yerlesimler.LayoutTests.test_square_rows) ... ok
+test_triangular_lattice (test_yerlesimler.LayoutTests.test_triangular_lattice) ... ok
+test_vogel_polar_contract (test_yerlesimler.LayoutTests.test_vogel_polar_contract) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.258s
+
+OK

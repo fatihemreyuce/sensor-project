@@ -1,0 +1,364 @@
+- generic [ref=f2e2]:
+  - banner [ref=f2e3]:
+    - generic [ref=f2e4]:
+      - generic [aria-hidden] [ref=f2e5]: S
+      - text: Sensör Atlası
+      - generic [ref=f2e6]: İstatistiksel deneyler
+    - link "Güncel raporu aç ↗" [ref=f2e7] [cursor=pointer]:
+      - /url: rapor/istatistiksel_rapor.pdf
+  - generic [ref=f2e8]:
+    - generic [ref=f2e9]:
+      - heading "Tek bir örnekten, deneyler bütününe." [level=1] [ref=f2e10]: Tek bir örnekten,deneyler bütününe.
+      - paragraph [ref=f2e11]: Her yöntemde 100 seed; ek yönelim ve faz taramaları. Kapsama ve sink erişimini aynı fiziksel koşullarda karşılaştır.
+    - generic [ref=f2e12]: 100 × 100 m · 50 sensörAlgılama 12 m · Sink (50, 50)
+  - paragraph [ref=f2e14]:
+    - strong [ref=f2e15]: "Her yöntemde 100 seed:"
+    - text: Rastgelede seed koordinatları üretir. Kare, üçgen ve Vogel’de seed, düzeni koruyarak yönelim ve öteleme fazını seçer. Ek sabit parametre taramaları ayrı menüdedir; aynı istatistiksel örneklem gibi yorumlanmaz.
+  - region "İstatistiksel karşılaştırma" [ref=f2e16]:
+    - generic [ref=f2e17]:
+      - heading "Deneylerin istatistiksel özeti" [level=2] [ref=f2e18]
+      - generic [ref=f2e19]: rc=28 m · Ortak analiz ızgarası 0,5 m
+    - generic [ref=f2e20]:
+      - generic [ref=f2e21]:
+        - text: İletişim yarıçapı
+        - combobox "İletişim yarıçapı" [ref=f2e22]:
+          - option "8 m"
+          - option "12 m"
+          - option "16 m"
+          - option "20 m"
+          - option "24 m"
+          - option "28 m · referans" [selected]
+          - option "32 m"
+          - option "35 m"
+          - option "40 m"
+      - generic [ref=f2e23]:
+        - text: İstatistik özeti
+        - combobox "İstatistik özeti" [ref=f2e24]:
+          - option "Dört yöntemde 100 seed · birincil deney" [selected]
+          - option "Tüm benzersiz duyarlılık durumları"
+          - option "Yalnız yönelim"
+          - option "Faz ve yönelim"
+    - table [ref=f2e26]:
+      - rowgroup [ref=f2e27]:
+        - row [ref=f2e28]:
+          - columnheader "Yerleşim / deney türü" [ref=f2e29]
+          - columnheader "n" [ref=f2e30]
+          - columnheader "Geometrik ort. ± SS (%)" [ref=f2e31]
+          - columnheader "Geometrik min–maks. (%)" [ref=f2e32]
+          - columnheader "Etkin ort. ± SS (%)" [ref=f2e33]
+          - columnheader "Etkin min–maks. (%)" [ref=f2e34]
+          - columnheader "Ort. sink erişimi (%)" [ref=f2e35]
+          - columnheader "Tam erişim sayısı" [ref=f2e36]
+      - rowgroup [ref=f2e37]:
+        - row [ref=f2e38]:
+          - cell "Rastgele 100 koordinat seedi" [ref=f2e39]:
+            - strong [ref=f2e40]: Rastgele
+            - generic [ref=f2e41]: 100 koordinat seedi
+          - cell "100" [ref=f2e42]
+          - cell "%86,18 ± 3,92" [ref=f2e43]
+          - cell "73,05–93,79" [ref=f2e44]
+          - cell "%85,86 ± 4,57" [ref=f2e45]
+          - cell "68,55–93,79" [ref=f2e46]
+          - cell "%99,62" [ref=f2e47]
+          - cell "93/100 %93,00" [ref=f2e48]:
+            - text: 93/100
+            - generic [ref=f2e49]: "%93,00"
+        - row [ref=f2e50]:
+          - cell "Yaklaşık kare 100 faz/yönelim seedi" [ref=f2e51]:
+            - strong [ref=f2e52]: Yaklaşık kare
+            - generic [ref=f2e53]: 100 faz/yönelim seedi
+          - cell "100" [ref=f2e54]
+          - cell "%88,52 ± 2,07" [ref=f2e55]
+          - cell "85,72–94,84" [ref=f2e56]
+          - cell "%88,52 ± 2,07" [ref=f2e57]
+          - cell "85,72–94,84" [ref=f2e58]
+          - cell "%100,00" [ref=f2e59]
+          - cell "100/100 %100,00" [ref=f2e60]:
+            - text: 100/100
+            - generic [ref=f2e61]: "%100,00"
+        - row [ref=f2e62]:
+          - cell "Üçgen kafes 100 faz/yönelim seedi" [ref=f2e63]:
+            - strong [ref=f2e64]: Üçgen kafes
+            - generic [ref=f2e65]: 100 faz/yönelim seedi
+          - cell "100" [ref=f2e66]
+          - cell "%81,09 ± 1,59" [ref=f2e67]
+          - cell "77,23–84,68" [ref=f2e68]
+          - cell "%81,09 ± 1,59" [ref=f2e69]
+          - cell "77,23–84,68" [ref=f2e70]
+          - cell "%100,00" [ref=f2e71]
+          - cell "100/100 %100,00" [ref=f2e72]:
+            - text: 100/100
+            - generic [ref=f2e73]: "%100,00"
+        - row [ref=f2e74]:
+          - cell "Vogel 100 faz/yönelim seedi" [ref=f2e75]:
+            - strong [ref=f2e76]: Vogel
+            - generic [ref=f2e77]: 100 faz/yönelim seedi
+          - cell "100" [ref=f2e78]
+          - cell "%89,36 ± 0,91" [ref=f2e79]
+          - cell "87,33–91,12" [ref=f2e80]
+          - cell "%89,36 ± 0,91" [ref=f2e81]
+          - cell "87,33–91,12" [ref=f2e82]
+          - cell "%100,00" [ref=f2e83]
+          - cell "100/100 %100,00" [ref=f2e84]:
+            - text: 100/100
+            - generic [ref=f2e85]: "%100,00"
+    - paragraph [ref=f2e86]: "SS yüzde puandır; n−1 paydasıyla hesaplandı. Min–maks. gözlenen aralıktır. Birincil deneyde her yöntemde seed 0–99 kullanılır; düzenli yöntemlerde seed yönelim ve fazı belirler. Ek sabit taramalarda yalnız geçerli ve benzersiz durumlar özetlenir. Sonuçlar seçilen üretim modeline koşulludur. Tam erişim: bir yerleşimde 50 sensörün tamamının sink’e erişmesi."
+    - paragraph [ref=f2e87]: "Rastgele etkin kapsama ortalaması için yaklaşık %95 t aralığı: %84,95–%86,76. Bu aralık grid ve fiziksel radyo modelinin hatalarını kapsamaz."
+    - group [ref=f2e88]:
+      - generic "Dağılımları, faz duyarlılığını ve menzil eğrilerini göster" [ref=f2e89] [cursor=pointer]
+    - group [ref=f2e90]:
+      - generic "Özetlerin nasıl hesaplandığını oku" [ref=f2e91] [cursor=pointer]
+  - generic [ref=f2e92]:
+    - heading "Seçili tek deneyi incele" [level=2] [ref=f2e93]
+    - paragraph [ref=f2e94]: Bu bölümdeki sayılar tek bir koordinat kümesine aittir. Yukarıdaki toplu istatistiklerle karıştırılmamalıdır.
+  - navigation "Seçili deneyin yerleşim yöntemi" [ref=f2e95]:
+    - button "Rastgele" [pressed] [ref=f2e96] [cursor=pointer]
+    - button "Yaklaşık kare" [ref=f2e97] [cursor=pointer]
+    - button "Üçgen kafes" [ref=f2e98] [cursor=pointer]
+    - button "Vogel" [ref=f2e99] [cursor=pointer]
+  - generic "Seçili tek deneyin 0,5 m sonuçları" [ref=f2e100]:
+    - generic [ref=f2e101]:
+      - generic [ref=f2e102]: Geometrik kapsama
+      - strong [ref=f2e103]: "%87,50"
+    - generic [ref=f2e104]:
+      - generic [ref=f2e105]: Etkin kapsama
+      - strong [ref=f2e106]: "%87,50"
+    - generic [ref=f2e107]:
+      - generic [ref=f2e108]: Sink’e erişen sensör
+      - strong [ref=f2e109]: "50"
+      - emphasis [ref=f2e110]: / 50
+    - generic [ref=f2e111]:
+      - generic [ref=f2e112]: İletişim kenarı
+      - strong [ref=f2e113]: "250"
+      - emphasis [ref=f2e114]: 1 bileşen
+  - main [ref=f2e115]:
+    - generic [ref=f2e116]:
+      - generic [ref=f2e117]:
+        - generic [ref=f2e118]:
+          - heading "Rastgele · seed 42" [level=2] [ref=f2e119]
+          - text: rc=28 m · 50 sensör + sink · random_0042
+        - generic "Harita görünümü" [ref=f2e120]:
+          - button "Yerleşim" [ref=f2e121] [cursor=pointer]
+          - button "İletişim" [pressed] [ref=f2e122] [cursor=pointer]
+          - button "Kapsama" [ref=f2e123] [cursor=pointer]
+      - img "Rastgele, Seed 42. Sink erişimi 50/50. Seçilen yol en az atlamalı yollardan biridir; bütün yollar gösterilmez." [ref=f2e125]
+      - generic [ref=f2e126]:
+        - generic [ref=f2e127]: Erişebilir
+        - generic [ref=f2e130]: Kopuk
+        - generic [ref=f2e132]: Sink
+      - generic [ref=f2e134]: "Graf kenarları bağlantı olanağını gösterir. Sensör seçildiğinde en az atlamalı yollardan biri vurgulanır; tüm yollar gösterilmez. Sink sabittir: (50,50)."
+    - complementary [ref=f2e135]:
+      - generic [ref=f2e136]:
+        - heading "Koordinat kümesini seç" [level=3] [ref=f2e137]
+        - generic [ref=f2e138]:
+          - text: Koordinat seedi (0–99)
+          - combobox "Koordinat seedi (0–99)" [ref=f2e139]:
+            - option "Seed 0"
+            - option "Seed 1"
+            - option "Seed 2"
+            - option "Seed 3"
+            - option "Seed 4"
+            - option "Seed 5"
+            - option "Seed 6"
+            - option "Seed 7"
+            - option "Seed 8"
+            - option "Seed 9"
+            - option "Seed 10"
+            - option "Seed 11"
+            - option "Seed 12"
+            - option "Seed 13"
+            - option "Seed 14 · kopuk örnek"
+            - option "Seed 15"
+            - option "Seed 16"
+            - option "Seed 17"
+            - option "Seed 18"
+            - option "Seed 19"
+            - option "Seed 20"
+            - option "Seed 21"
+            - option "Seed 22"
+            - option "Seed 23"
+            - option "Seed 24"
+            - option "Seed 25"
+            - option "Seed 26"
+            - option "Seed 27"
+            - option "Seed 28"
+            - option "Seed 29"
+            - option "Seed 30"
+            - option "Seed 31"
+            - option "Seed 32"
+            - option "Seed 33"
+            - option "Seed 34"
+            - option "Seed 35"
+            - option "Seed 36"
+            - option "Seed 37"
+            - option "Seed 38"
+            - option "Seed 39"
+            - option "Seed 40"
+            - option "Seed 41"
+            - option "Seed 42 · önceki örnek" [selected]
+            - option "Seed 43"
+            - option "Seed 44"
+            - option "Seed 45"
+            - option "Seed 46"
+            - option "Seed 47"
+            - option "Seed 48"
+            - option "Seed 49"
+            - option "Seed 50"
+            - option "Seed 51"
+            - option "Seed 52"
+            - option "Seed 53"
+            - option "Seed 54"
+            - option "Seed 55"
+            - option "Seed 56"
+            - option "Seed 57"
+            - option "Seed 58"
+            - option "Seed 59"
+            - option "Seed 60"
+            - option "Seed 61"
+            - option "Seed 62"
+            - option "Seed 63"
+            - option "Seed 64"
+            - option "Seed 65"
+            - option "Seed 66"
+            - option "Seed 67"
+            - option "Seed 68"
+            - option "Seed 69"
+            - option "Seed 70"
+            - option "Seed 71"
+            - option "Seed 72"
+            - option "Seed 73"
+            - option "Seed 74"
+            - option "Seed 75"
+            - option "Seed 76"
+            - option "Seed 77"
+            - option "Seed 78"
+            - option "Seed 79"
+            - option "Seed 80"
+            - option "Seed 81"
+            - option "Seed 82"
+            - option "Seed 83"
+            - option "Seed 84"
+            - option "Seed 85"
+            - option "Seed 86"
+            - option "Seed 87"
+            - option "Seed 88"
+            - option "Seed 89"
+            - option "Seed 90"
+            - option "Seed 91"
+            - option "Seed 92"
+            - option "Seed 93"
+            - option "Seed 94"
+            - option "Seed 95"
+            - option "Seed 96"
+            - option "Seed 97"
+            - option "Seed 98"
+            - option "Seed 99"
+        - generic [ref=f2e140]: Tek örnek; özet tablosu 100 seed’e dayanır
+        - paragraph [ref=f2e141]: NumPy PCG64; karede bağımsız düzgün dağılım.
+        - paragraph [ref=f2e142]: Seed 42 önceki örnektir; seed 14 kopuk ağ örneğidir.
+        - generic [ref=f2e143]:
+          - generic [ref=f2e144]:
+            - checkbox "Kimlikler" [checked] [ref=f2e145]
+            - text: Kimlikler
+          - generic [ref=f2e146]:
+            - checkbox "Algılama diskleri" [ref=f2e147]
+            - text: Algılama diskleri
+          - generic [ref=f2e148]:
+            - checkbox "BFS ağacı" [ref=f2e149]
+            - text: BFS ağacı
+          - generic [ref=f2e150]:
+            - checkbox "Graf kenarları" [checked] [ref=f2e151]
+            - text: Graf kenarları
+        - button "Seed 42 ve rc=28 m’ye dön" [ref=f2e152] [cursor=pointer]
+      - generic [ref=f2e153]:
+        - heading "BFS katmanlarını izle" [level=3] [ref=f2e154]
+        - paragraph [ref=f2e155]: Her adım bir atlama katmanıdır; paket akışı veya bütün yolların taranması değildir.
+        - generic [ref=f2e156]:
+          - button "BFS’yi oynat" [ref=f2e157] [cursor=pointer]
+          - button "Tek adım" [ref=f2e158] [cursor=pointer]
+          - button "Tamamını göster" [ref=f2e159] [cursor=pointer]
+        - generic [ref=f2e160]: BFS tamamlandı · 50/50 sensör · maks. 4 atlama
+        - paragraph [ref=f2e161]: Ölçütler ve kapsama haritası tamamlanmış BFS sonucuna aittir.
+      - generic [ref=f2e162]:
+        - heading "Seçilen tek en kısa yol" [level=3] [ref=f2e163]
+        - paragraph [ref=f2e164]: BFS, en az atlamalı yollardan birini seçer. Vurgulanan çizgi bütün olası yolları göstermez.
+        - text: Sensör kimliği
+        - combobox "Sensör kimliği" [ref=f2e165]:
+          - option "Sensör seç…" [selected]
+          - option "Sensör 1"
+          - option "Sensör 2"
+          - option "Sensör 3"
+          - option "Sensör 4"
+          - option "Sensör 5"
+          - option "Sensör 6"
+          - option "Sensör 7"
+          - option "Sensör 8"
+          - option "Sensör 9"
+          - option "Sensör 10"
+          - option "Sensör 11"
+          - option "Sensör 12"
+          - option "Sensör 13"
+          - option "Sensör 14"
+          - option "Sensör 15"
+          - option "Sensör 16"
+          - option "Sensör 17"
+          - option "Sensör 18"
+          - option "Sensör 19"
+          - option "Sensör 20"
+          - option "Sensör 21"
+          - option "Sensör 22"
+          - option "Sensör 23"
+          - option "Sensör 24"
+          - option "Sensör 25"
+          - option "Sensör 26"
+          - option "Sensör 27"
+          - option "Sensör 28"
+          - option "Sensör 29"
+          - option "Sensör 30"
+          - option "Sensör 31"
+          - option "Sensör 32"
+          - option "Sensör 33"
+          - option "Sensör 34"
+          - option "Sensör 35"
+          - option "Sensör 36"
+          - option "Sensör 37"
+          - option "Sensör 38"
+          - option "Sensör 39"
+          - option "Sensör 40"
+          - option "Sensör 41"
+          - option "Sensör 42"
+          - option "Sensör 43"
+          - option "Sensör 44"
+          - option "Sensör 45"
+          - option "Sensör 46"
+          - option "Sensör 47"
+          - option "Sensör 48"
+          - option "Sensör 49"
+          - option "Sensör 50"
+        - generic [ref=f2e166]: Haritaya tıkla veya kimlik seç.
+        - paragraph [ref=f2e167]: BFS ağacı her erişilebilir düğüm için tek bir ebeveyn tutar. Eşit uzunluklu alternatifler olabilir.
+  - generic [ref=f2e168]:
+    - generic [ref=f2e169]:
+      - heading "Veriyi dışa aktar" [level=2] [ref=f2e170]
+      - generic [ref=f2e171]: "Tek deney: random_0042 · rc=28 m · Özet kümesi: Dört yöntemde 100 seed · birincil deney"
+    - generic [ref=f2e172]:
+      - button "Seçili koordinatlar · CSV" [ref=f2e173] [cursor=pointer]
+      - button "Seçim ve istatistik özeti · JSON" [ref=f2e174] [cursor=pointer]
+      - button "Harita · PNG" [ref=f2e175] [cursor=pointer]
+    - status [ref=f2e176]
+  - generic [ref=f2e177]:
+    - generic [ref=f2e178]:
+      - heading "Öteleme fazı ne demek?" [level=3] [ref=f2e179]
+      - paragraph [ref=f2e180]: Döndürülmüş 50 noktanın alan içinde kalabildiği x ve y öteleme aralıkları bulunur. u=0 aralığın başlangıcını, u=1 sonunu, u=0,5 orta noktasını seçer. Noktaların kendi aralarındaki uzaklıklar değişmez; sabit sink’e ve alan sınırına göre konumları değişir.
+      - paragraph [ref=f2e181]: Aynı parametre fazı farklı yöntemlerde aynı metre ötelemesi anlamına gelmez. Sonuçlar bu açık tarama kuralına koşulludur.
+    - generic [ref=f2e182]:
+      - heading "Modelin bu aşamadaki sınırı" [level=3] [ref=f2e183]
+      - paragraph [ref=f2e184]: Bağlantı uzaklık ≤ rc birim disk kuralına dayanır. Paket kaybı, sinyal zayıflaması, enerji ve gerçek gecikme henüz eklenmedi. Bunlar hocanın belirttiği gibi sonraki aşamadır.
+      - paragraph [ref=f2e185]:
+        - text: "Seed 14 ile algılama/erişim farkını gör:"
+        - button "Kopuk örneği aç" [ref=f2e186] [cursor=pointer]
+  - group [ref=f2e187]:
+    - generic "Seçili deneyin koordinatları ve BFS kaydı" [ref=f2e188] [cursor=pointer]
+  - contentinfo [ref=f2e189]:
+    - generic [ref=f2e190]: Fatih Emre Yüce · Danışman geri bildirimi sonrası istatistiksel çalışma
+    - generic [ref=f2e191]: Deney protokolü v2.1.1 · 0,5 m analiz / 1 m harita · İnternetsiz çalışır

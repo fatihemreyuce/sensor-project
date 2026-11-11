@@ -1,0 +1,9 @@
+.inceleme-venv/
+.venv/
+**/.venv/
+**/__pycache__/
+*.py[cod]
+.playwright-mcp/
+.pytest_cache/
+
+.impeccable/

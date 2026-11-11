@@ -1,0 +1,119 @@
+{
+  "created": "2026-07-27T05:27:39.282768+00:00",
+  "modified": "2026-07-27T05:27:39.551974+00:00",
+  "id": 21617533,
+  "conceptrecid": "21617532",
+  "doi": "10.5281/zenodo.21617533",
+  "conceptdoi": "10.5281/zenodo.21617532",
+  "doi_url": "https://doi.org/10.5281/zenodo.21617533",
+  "metadata": {
+    "title": "Golden Angle and Fibonacci Spirals Optimize Sunflower Seed Packing Density — E8 Intelligence Research",
+    "doi": "10.5281/zenodo.21617533",
+    "publication_date": "2026-07-27",
+    "description": "<p>FINDING: Sunflower seed packing is governed by the golden angle (≈137.5°), derived from the golden ratio, producing Fibonacci spiral counts (13, 21, 34, 55, 89, 144) that maximize seed density and uniformity.\n\nMATH:  \n- Golden ratio: φ = (1 + √5)/2 ≈ 1.6180339887  \n- Golden angle: ψ = 360° × (1 – 1/φ) = 360° × (2 – φ) ≈ 137.507764°  \n- Equivalent radian form: ψ = 2π / φ² ≈ 2.399963 rad  \n- Fibonacci recurrence: Fₙ = Fₙ₋₁ + Fₙ₋₂, with F₁=1, F₂=1  \n- Spiral counts are consecutive Fibonacci numbers (e.g., 34 clockwise, 55 counterclockwise)  \n- Divergence angle approximates the irrational number 1/φ² = (3 – √5)/2 ≈ 0.381966  \n\nCONNECTION:  \n- The golden angle is directly linked to φ and its reciprocal 1/φ ≈ 0.618.  \n- The complementary angle 360° – ψ ≈ 222.492° relates to 1/φ² ≈ 0.382.  \n- This is a 2D quasi-crystalline pattern: the angle is irrational, preventing periodic repetition and creating aperiodic order analogous to Penrose tilings and quasicrystals.  \n- The packing exhibits 5-fol</p><p>Author: Andrew Stewart Caldin, Independent Researcher, UK. Part of the E8 Intelligence Research series. Platform: e8intelligence.com</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Caldin, Andrew Stewart",
+        "affiliation": "Independent Researcher, United Kingdom"
+      }
+    ],
+    "keywords": [
+      "E8 geometry",
+      "artificial intelligence",
+      "quantum computing",
+      "E8 lattice",
+      "independent research",
+      "breakthrough discovery",
+      "ASC"
+    ],
+    "language": "eng",
+    "resource_type": {
+      "title": "Preprint",
+      "type": "publication",
+      "subtype": "preprint"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "21617532"
+          }
+        }
+      ]
+    },
+    "notes": "ASC Watermark: ASC-589389 | Published via Hermes E8 Intelligence Platform | e8intelligence.com"
+  },
+  "title": "Golden Angle and Fibonacci Spirals Optimize Sunflower Seed Packing Density — E8 Intelligence Research",
+  "links": {
+    "self": "https://zenodo.org/api/records/21617533",
+    "self_html": "https://zenodo.org/records/21617533",
+    "preview_html": "https://zenodo.org/records/21617533?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.21617533",
+    "self_doi": "https://doi.org/10.5281/zenodo.21617533",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.21617533",
+    "reserve_doi": "https://zenodo.org/api/records/21617533/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/21617532",
+    "parent_html": "https://zenodo.org/records/21617532",
+    "parent_doi": "https://doi.org/10.5281/zenodo.21617532",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.21617532",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:21617533/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:21617533/sequence/default",
+    "files": "https://zenodo.org/api/records/21617533/files",
+    "media_files": "https://zenodo.org/api/records/21617533/media-files",
+    "latest": "https://zenodo.org/api/records/21617533/versions/latest",
+    "latest_html": "https://zenodo.org/records/21617533/latest",
+    "versions": "https://zenodo.org/api/records/21617533/versions",
+    "draft": "https://zenodo.org/api/records/21617533/draft",
+    "access_links": "https://zenodo.org/api/records/21617533/access/links",
+    "access_grants": "https://zenodo.org/api/records/21617533/access/grants",
+    "access_users": "https://zenodo.org/api/records/21617533/access/users",
+    "access_request": "https://zenodo.org/api/records/21617533/access/request",
+    "access": "https://zenodo.org/api/records/21617533/access",
+    "communities": "https://zenodo.org/api/records/21617533/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/21617533/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/21617533/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/21617533/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/21617533/quota-increase",
+    "requests": "https://zenodo.org/api/records/21617533/requests"
+  },
+  "updated": "2026-07-27T05:27:39.551974+00:00",
+  "recid": "21617533",
+  "revision": 3,
+  "files": [
+    {
+      "id": "4fbdc3cf-75df-47db-aca8-82a91d55b868",
+      "key": "ASC-589389_e8_breakthrough.txt",
+      "size": 3904,
+      "checksum": "md5:4396a94b661fb5caa8f90f2c50bb21b0",
+      "links": {
+        "self": "https://zenodo.org/api/records/21617533/files/ASC-589389_e8_breakthrough.txt/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "1606652"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 2,
+    "unique_downloads": 2,
+    "views": 14,
+    "unique_views": 14,
+    "version_downloads": 2,
+    "version_unique_downloads": 2,
+    "version_unique_views": 14,
+    "version_views": 14
+  },
+  "state": "done",
+  "submitted": true
+}

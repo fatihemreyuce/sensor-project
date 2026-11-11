@@ -1,0 +1,18 @@
+Fontconfig error: No writable cache directories
+test_bfs_multihop_and_unreachable (test_analiz.ModelTests.test_bfs_multihop_and_unreachable) ... ok
+test_circle_integral (test_analiz.ModelTests.test_circle_integral) ... ok
+test_components_isolated (test_analiz.ModelTests.test_components_isolated) ... ok
+test_disconnected_seed14 (test_analiz.ModelTests.test_disconnected_seed14) ... ok
+test_duplicate_sensor (test_analiz.ModelTests.test_duplicate_sensor) ... ok
+test_effective_subset (test_analiz.ModelTests.test_effective_subset) ... ok
+test_empty_coverage (test_analiz.ModelTests.test_empty_coverage) ... ok
+test_graph_independent_union_find (test_analiz.ModelTests.test_graph_independent_union_find) ... ok
+test_monotonic_communication (test_analiz.ModelTests.test_monotonic_communication) ... ok
+test_original_seed42 (test_analiz.ModelTests.test_original_seed42) ... ok
+test_sink_not_sensing (test_analiz.ModelTests.test_sink_not_sensing) ... ok
+test_threshold (test_analiz.ModelTests.test_threshold) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.375s
+
+OK

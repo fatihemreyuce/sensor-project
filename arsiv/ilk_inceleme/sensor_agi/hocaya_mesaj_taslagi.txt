@@ -1,0 +1,14 @@
+Konu: Rastgele sensör yerleşiminde iletişim grafı, BFS ve etkin kapsama raporu
+
+Merhaba Hocam,
+
+Mevcut 50 sensörlü rastgele yerleşimde sink'i 51. düğüm olarak ekleyerek iletişim grafını oluşturdum. Uzaklığı 28 m veya daha az olan düğümleri bağladım ve sink'ten BFS ile erişilebilir sensörleri belirledim.
+
+Seed 42 yerleşiminde 250 kenar ve tek bağlı bileşen bulunuyor; 50 sensörün tamamı sink'e eriştiği için geometrik ve etkin kapsama 1 m örnekleme ızgarasında %87,55 olarak eşit çıktı. Ayrı bir kopuk yerleşim örneğinde ise 42 sensör sink'e erişiyor; geometrik kapsama %81,35, etkin kapsama %68,54 oluyor.
+
+Matematiksel modeli, Python uygulamasını, karşılaştırmalı sonuçları ve görselleri ekteki raporda sundum. Sonuçları daha ince örnekleme ve bağımsız alan hesabıyla da kontrol ettim.
+
+Sonraki aşamada belirttiğiniz dört yerleşimin koordinat üretim kurallarını ve yerleşim görsellerini hazırlayarak aynı parametrelerle karşılaştırmaya geçeceğim.
+
+İyi çalışmalar dilerim.
+Fatih Emre Yüce

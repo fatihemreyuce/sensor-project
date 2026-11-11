@@ -1,0 +1,842 @@
+[
+  {
+    "old_path": "istatistiksel_calisma\\manifest.json",
+    "sha256": "76d77aab661c5b4323c59cf83cd52cd42dc62e36d582d51a2dc4a1c1d97bf221"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\protokol_v2_ilk.json",
+    "sha256": "b9fe1546a006dd8a4bd79b20507719c7ebdbeab35032e02bdfceb2bee9090b6d"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\protokol.json",
+    "sha256": "188c64d9fa22001f68a178de615b5d1ae46c8a96e1bfd3eb95dcbc31c7851517"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\README.md",
+    "sha256": "477c46ae995e099157de1789240071d2a06e7175bb1fbefde33f6521077fef2b"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\requirements.txt",
+    "sha256": "8316c6825a785855255d96438724cfe8e56510e5a06bf5f4bf885a25d1f0042b"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\SIMULASYONU_AC.cmd",
+    "sha256": "a717e44bc03a3f5b313f3b9deb081743a2ae5397eec9b76966b26dc57831a8a0"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\simulasyon_sablon.html",
+    "sha256": "c844095f71fd69c6b8b029202f9096feabd5b32247b4e15c374ceb97ecb6a2c0"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\simulasyon.html",
+    "sha256": "5295150d200882865e5cb0f639e3d447fb3a390c1bf155ffbffab40f7cc80be4"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\ui_ek.css",
+    "sha256": "3e55582fc576832387ccf8515ef8a4fda5e236684d836ba98fe153cbddea0368"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\ui.css",
+    "sha256": "d01835e712119944c60008c3302fa31cddd4e47d1442245ea3a0ce99ab8a2c2e"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\ui.js",
+    "sha256": "26534e02d8c015b8dbb7036f245553815eb343a08c7b92b049eb6ff36602361d"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\dogrulama\\gorsel_maske_referansi.json",
+    "sha256": "3180502defb575a3181f503c1c9984e65c3d8c79ba72c3c614a8b788c518159c"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\dogrulama\\masaustu.png",
+    "sha256": "c20a198675a104999309f2bc9a11b538e044e6657743b410607fa01e0441c64e"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\dogrulama\\mobil.png",
+    "sha256": "150ed50480ee780152fda3e555e7b68ab20d5bc6eaaf249825ccd95877979706"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\dogrulama\\pdf_onizleme.png",
+    "sha256": "958e08595866437101e1902c4f864614e355f3cdd01e29f1f4419ab69201c266"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\dogrulama\\tarayici_sonucu.json",
+    "sha256": "ee20a817633d9298ed5a417e03e0f3656a105483e67daabad5f844404b3eaab6"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\dogrulama\\test_sonucu.txt",
+    "sha256": "c95123249954455971bffbd77ef526f19b1b362f8586a1bcefd89bc4f2e9474d"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\gorseller\\faz_haritasi.png",
+    "sha256": "aeb81cc42b516a9ea9c743eeab9cad4a68cc65450ef50d31896e7231b3b6980d"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\gorseller\\kapsama_dagilimlari.png",
+    "sha256": "7537d2c3b2fc18eb60fa135d746f504ef6890cfb6ba4665eb2bc90e859a9772f"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\gorseller\\menzil_karsilastirma.png",
+    "sha256": "c37c9fb87300157afc8b28bb62e621dd893ce6e09b77cf132b0cab3f491bf1cf"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\gorseller\\rastgele_dagilim.png",
+    "sha256": "db27804fa99ed92d25a96327d776f27495b33192cb6cdf1867de5e012288b9bb"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\gorseller\\seed_42_yerlesimleri.png",
+    "sha256": "0b3d7f7f04b8edb62824ace3843c4a4bbf8530eb9cb0d12e5b2b3dc49f0e7622"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\gorseller\\yonelim_faz.png",
+    "sha256": "02c0134a5b8ebd7b32159670ad38d9af5edaad4104e7f0b3ebf8ec3843eea17f"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\kod\\cekirdek.py",
+    "sha256": "b666f9b4f24aff28eafe4b611f0500880aff4d19c5571d644eeeb678639cb438"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\kod\\deney.py",
+    "sha256": "03381830624b8d1839303f4f324ce0ee16cde05012defa5d88788b16b88e3c9a"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\kod\\gorseller.py",
+    "sha256": "9011f03691bf7d137fe513ec08020650c6abece6fae8fd42f629d659fc75ff05"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\kod\\onceki_analiz.py",
+    "sha256": "afbac66c7118295965ddf1de128a17e78057211a60afd1a7f13abcca3393a81b"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\kod\\rapor.py",
+    "sha256": "8fa5ae047a846d14a1b06cf73ebccc53c496f09b20c95c0279e2aebb26b8e5a5"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\kod\\simulasyon_paketle.py",
+    "sha256": "01b66ddc655983ce8e908b92ce0acd718a1497fd3de871a114c013f47e5e3db0"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\kod\\teslim_kontrol.py",
+    "sha256": "642760971407e01dc227219ca58003ea7a4d266dea4bc51a51a8ae153256e68b"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\kod\\teslim_paketle.py",
+    "sha256": "fc0db0c980c68ddd6b1dbe91e1dc192031f557b38393e2075807d345b756ac78"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\kod\\test_deney.py",
+    "sha256": "1dadd12558cc9798495886a5dd7449b44d08f9334c77d1cccb7fb954f8a2b72c"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\kod\\__pycache__\\cekirdek.cpython-312.pyc",
+    "sha256": "ed42eb7290b4539afbafb45aa225c3c7931a7c17889ca3e3a04aaffc46b40a47"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\kod\\__pycache__\\deney.cpython-312.pyc",
+    "sha256": "af0d329616bf8512412f07c0794ff47d8629b9f376bec8db93d712ddd1066a73"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\kod\\__pycache__\\onceki_analiz.cpython-312.pyc",
+    "sha256": "c745592a3ce874105fd00cc739888bbfb6cc957a1c3e25c4f6eb499ed5108b41"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\kod\\__pycache__\\test_deney.cpython-312.pyc",
+    "sha256": "dc2af9883928eaeac5010d77e815c36d33482d98269a142d00642f7b4d25ebb3"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\rapor\\istatistiksel_rapor.md",
+    "sha256": "b09871a91ef6bf618a98ff50f0489d30ab7f1c6c862cd06e6b24a4a50ff1cc58"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\rapor\\istatistiksel_rapor.pdf",
+    "sha256": "20a9b4ccd245ed8668b909d051eab33d72fb74aa37fd299536bd72e2e28cff39"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\cozunurluk_kontrolu.csv",
+    "sha256": "14575acf8f3346094c34284c77e45c8d368a0b3062cd6467fcb7c7156f6dc119"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\deneyler.json",
+    "sha256": "b0f2a65a4b4500c2ae3fa84e1bae3d1913ceb6d76563af5dff16bc2a2f653e29"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\gecerlilik.csv",
+    "sha256": "1f8fdb1e98aa7ff232b68671d7c2eb384d9519e697a1b4b4a26deaccee29976c"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\ham_sonuclar.csv",
+    "sha256": "296e61160b037071b8767b0299bf63511cd79763e3be33819a7352f76a800560"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\istatistik_ozeti.csv",
+    "sha256": "f23be5df506abc0de1258d2d601f2828ef05294a93b6d2d6e38169af85a7e230"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\seed_ornekleri.csv",
+    "sha256": "3edf2402440a01b6212c27de4cbce53d8393c563c9af782957dc8271577c8fda"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\tum_koordinatlar.csv",
+    "sha256": "06e70690b1555f718788d64a8f681545acf18b330ab8db37a4a29bc448fa37f6"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\seed_ornekleri\\random_seed_0_koordinatlar.csv",
+    "sha256": "55e6e1e79db748f8a427a98c3b887df5a7ede1427abc7d8fff2fdc33fac84d24"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\seed_ornekleri\\random_seed_14_koordinatlar.csv",
+    "sha256": "917fc81e1df07e382493d76bbaaf1418b8dcf806f9db5ce3fd80397bdb535c03"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\seed_ornekleri\\random_seed_42_koordinatlar.csv",
+    "sha256": "5a23d86bc12257a26098d16fa7c546859e0877a012fed6e1faa5dbad22fcc55d"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\seed_ornekleri\\random_seed_99_koordinatlar.csv",
+    "sha256": "5a490b2861be5b51f35f661fa89cc088f99ee8be9907d92b1c72ac1c9116ecb8"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\seed_ornekleri\\square_seed_0_koordinatlar.csv",
+    "sha256": "9252b047413649414ce042081ad7a7a369e32ea4b1e0f742cec4eaf61ef0948b"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\seed_ornekleri\\square_seed_14_koordinatlar.csv",
+    "sha256": "04d550935dc898932216d2a1b688f53b29a6c753fc7fdc85b1f52c26c3bc55f2"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\seed_ornekleri\\square_seed_42_koordinatlar.csv",
+    "sha256": "efbb82d46436c384ed61273e825d8eb7c5957a3a48f49e366c9bc37284950ff0"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\seed_ornekleri\\square_seed_99_koordinatlar.csv",
+    "sha256": "5cc06f0e1db1c35db8285dec1c12654c852b3f2ee8d320e49aecdd1f06762bd9"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\seed_ornekleri\\triangular_seed_0_koordinatlar.csv",
+    "sha256": "0aaa24469068a96535cf016e01c8ccb8038d3e9c6474bb37516fa070b1a149c1"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\seed_ornekleri\\triangular_seed_14_koordinatlar.csv",
+    "sha256": "04c49517f4d3727637a4e430cf4b813fe7202596ff4528cfc13721ee45f6f4dd"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\seed_ornekleri\\triangular_seed_42_koordinatlar.csv",
+    "sha256": "07b88b4310392b2f1e9909c7fbe051637742b6863fdf63b68dc1cd5b95a56fcf"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\seed_ornekleri\\triangular_seed_99_koordinatlar.csv",
+    "sha256": "4375324d5967b0b86aa76d0d0a7e718c8696968901e817e3e11137a17e84ee84"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\seed_ornekleri\\vogel_seed_0_koordinatlar.csv",
+    "sha256": "713c35be19bd78b052be53d1efacae21357e5da666f89d9182bc377a763f2e85"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\seed_ornekleri\\vogel_seed_14_koordinatlar.csv",
+    "sha256": "c33b2e7f3760975c7103080667c178f86d50eb0f32e3558b5a22ca95d26f8145"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\seed_ornekleri\\vogel_seed_42_koordinatlar.csv",
+    "sha256": "248c19af4fa4dfbf64385219a9f37844c4399df4fcf7a308f2151a23fde489cc"
+  },
+  {
+    "old_path": "istatistiksel_calisma\\veri\\seed_ornekleri\\vogel_seed_99_koordinatlar.csv",
+    "sha256": "8e7ba2dca7e8678eada4ad701ab2b8cf980cf033301a5492f488637b2c32c83b"
+  },
+  {
+    "old_path": "dort_yerlesim\\manifest.json",
+    "sha256": "bae6f0b2edd838aeca98c271c6d51c5f88e50fff07d31fb72dd54b4646738687"
+  },
+  {
+    "old_path": "dort_yerlesim\\README.md",
+    "sha256": "4bb087ebe46b0a87afff8291bdeb93168504011be43007844e0db653b32fde66"
+  },
+  {
+    "old_path": "dort_yerlesim\\requirements.txt",
+    "sha256": "8316c6825a785855255d96438724cfe8e56510e5a06bf5f4bf885a25d1f0042b"
+  },
+  {
+    "old_path": "dort_yerlesim\\SIMULASYONU_AC.cmd",
+    "sha256": "a717e44bc03a3f5b313f3b9deb081743a2ae5397eec9b76966b26dc57831a8a0"
+  },
+  {
+    "old_path": "dort_yerlesim\\simulasyon_sablon.html",
+    "sha256": "add0068a8f46d03ee1481cf7d96be83ebf8d46bb75ce29531cbe1276cb117fed"
+  },
+  {
+    "old_path": "dort_yerlesim\\simulasyon.html",
+    "sha256": "d3b9955ec4456bd57508e36ee9114b0648fcc70ef6661307fc3e464ce2a1f8f2"
+  },
+  {
+    "old_path": "dort_yerlesim\\dogrulama\\masaustu.png",
+    "sha256": "05fa96b9f63d6406f05037f2cb29a76f66e3d88744797375401d644f4bb72ce0"
+  },
+  {
+    "old_path": "dort_yerlesim\\dogrulama\\mobil.png",
+    "sha256": "873c8fa1c0e6804639adbe1a385424c4079388f0700989d872fb7f4b2777a164"
+  },
+  {
+    "old_path": "dort_yerlesim\\dogrulama\\tarayici_sonucu.json",
+    "sha256": "0581bbbde3e9ffe3b8fef037a9b01f4e9fb047418e6529252b8722d73648c387"
+  },
+  {
+    "old_path": "dort_yerlesim\\dogrulama\\test_sonucu.txt",
+    "sha256": "492db8a22890a625c896a23c207f2bbb167a7c7ecb923717f204f4e750ed0096"
+  },
+  {
+    "old_path": "dort_yerlesim\\gorseller\\dort_etkin_kapsama.png",
+    "sha256": "46a309ebe9748d4718699ae2416e1d9dfd1308928162e7884d38afaa7785d551"
+  },
+  {
+    "old_path": "dort_yerlesim\\gorseller\\dort_yerlesim.png",
+    "sha256": "19f27234705eb6b68347b6e9b7b22e3cd7e0013be97e68b98114d8c0167c6df1"
+  },
+  {
+    "old_path": "dort_yerlesim\\gorseller\\karsilastirma.png",
+    "sha256": "470e8a245874f291e2c706c4ca483fd3107d9b041dd8cffdd4f87a5c567351e1"
+  },
+  {
+    "old_path": "dort_yerlesim\\gorseller\\random14.png",
+    "sha256": "22ec747695dcb02a0eb714cc68aba5a8d084078d5530f074a9fc010ee84ce69d"
+  },
+  {
+    "old_path": "dort_yerlesim\\gorseller\\random42.png",
+    "sha256": "0d1da3c8e5e280f3d17720ca3544d1da8723bb132f7e881b3d93c0f19389d182"
+  },
+  {
+    "old_path": "dort_yerlesim\\gorseller\\square.png",
+    "sha256": "3445c8bdf5222bb8ae322019508073c924be065fc1830ab6b32ca431044200cb"
+  },
+  {
+    "old_path": "dort_yerlesim\\gorseller\\triangular.png",
+    "sha256": "b774167d3162b4101781b798c2df9326010bf49b44b435f269195b809004e5f3"
+  },
+  {
+    "old_path": "dort_yerlesim\\gorseller\\vogel.png",
+    "sha256": "4889f9042da3a5ad10fa56f8b178eec843a8f0341918b5386b14bc8a626c04e5"
+  },
+  {
+    "old_path": "dort_yerlesim\\kaynaklar\\caldin_ilgili_metin.txt",
+    "sha256": "18d11667449e6394c300162bbbfa6af8994744b45f25e01f23a02f266d9eb6d3"
+  },
+  {
+    "old_path": "dort_yerlesim\\kaynaklar\\caldin_metadata.json",
+    "sha256": "70a2ca3e4ecc69fe8f5cec486f5fc01217d4eff602cdc7a64d2efc14c662ceee"
+  },
+  {
+    "old_path": "dort_yerlesim\\kaynaklar\\KAYNAK_NOTU.md",
+    "sha256": "4156546186ae93b09e6746fe21f8ac8e2aa0100091d2393fb78d9ef4a369518c"
+  },
+  {
+    "old_path": "dort_yerlesim\\kod\\cekirdek.py",
+    "sha256": "b666f9b4f24aff28eafe4b611f0500880aff4d19c5571d644eeeb678639cb438"
+  },
+  {
+    "old_path": "dort_yerlesim\\kod\\manifest_uret.py",
+    "sha256": "502c6e118d6b82a32a119acfe9c9d0c9a9a4c6707a0d4c857a0241a801136a63"
+  },
+  {
+    "old_path": "dort_yerlesim\\kod\\onceki_analiz.py",
+    "sha256": "afbac66c7118295965ddf1de128a17e78057211a60afd1a7f13abcca3393a81b"
+  },
+  {
+    "old_path": "dort_yerlesim\\kod\\rapor_uret.py",
+    "sha256": "46a96a1c99cf8d86112174a16d379a159c0a8961bf54a1bcf461f314cb652e1a"
+  },
+  {
+    "old_path": "dort_yerlesim\\kod\\simulasyon_paketle.py",
+    "sha256": "c5b75d3bdfbe21b06ed8a0812186a41b9ed89c203148ee4f70a659a57f2ac605"
+  },
+  {
+    "old_path": "dort_yerlesim\\kod\\teslim_paketle.py",
+    "sha256": "b3b86d3501f5d8ac869c5780d9da51b365a42ce6b27ed9932e66356f9f07444d"
+  },
+  {
+    "old_path": "dort_yerlesim\\kod\\test_yerlesimler.py",
+    "sha256": "78e5ede3ddde2cd668799874648016f6bc70af89ad5012ffcfbaa16252ead3ff"
+  },
+  {
+    "old_path": "dort_yerlesim\\kod\\uret.py",
+    "sha256": "f5690a26a7cf1f14c392e4a5e54012e02b7e294126bc5ae030e63f4ecedf41ee"
+  },
+  {
+    "old_path": "dort_yerlesim\\kod\\__pycache__\\cekirdek.cpython-312.pyc",
+    "sha256": "f251ae14c55b7b491aae85ecbae2c6bf7bcbf5aaffe7aed596af4c7c92af8b46"
+  },
+  {
+    "old_path": "dort_yerlesim\\kod\\__pycache__\\onceki_analiz.cpython-312.pyc",
+    "sha256": "5de5c80fd1989589abc9989d0eb7146289764e53b679a4fcb3ea6f0603494ff1"
+  },
+  {
+    "old_path": "dort_yerlesim\\kod\\__pycache__\\test_yerlesimler.cpython-312.pyc",
+    "sha256": "dc23fb63d14d9bc35242cc42a525ed472e41ff8eecd5576162382d9e80cdb598"
+  },
+  {
+    "old_path": "dort_yerlesim\\rapor\\dort_yerlesim_raporu.md",
+    "sha256": "cc26056c4fee7b568cf253fa21512ba55fce10ce270ebf469bc02fa512cca7b1"
+  },
+  {
+    "old_path": "dort_yerlesim\\rapor\\dort_yerlesim_raporu.pdf",
+    "sha256": "822763e5f279f0da5c50c113c7c27bf0ae4f2fabdb8499670fca2b2ae8cba44f"
+  },
+  {
+    "old_path": "dort_yerlesim\\veri\\karsilastirma.csv",
+    "sha256": "b714875badc842147cfbef2bb7bfc79978974c14f45d727628bfd38df54a221a"
+  },
+  {
+    "old_path": "dort_yerlesim\\veri\\random14_kenarlar.csv",
+    "sha256": "fe39ec1f7850f375e219ab25c03a57139a0b790d724eac0b4bdf6a0343914be5"
+  },
+  {
+    "old_path": "dort_yerlesim\\veri\\random14_koordinatlar.csv",
+    "sha256": "4ddad47fe609796cb72a62645005438171453af2c1b6a1550b5ad3d9e7e46cca"
+  },
+  {
+    "old_path": "dort_yerlesim\\veri\\random42_kenarlar.csv",
+    "sha256": "b3de593f6874eccd0e428fad097f42163b14fd2825799d0dee3810d86025a3b1"
+  },
+  {
+    "old_path": "dort_yerlesim\\veri\\random42_koordinatlar.csv",
+    "sha256": "5a7478c2c5e13c58e425f9d163db90960dc202a22e8b84100ac8a5cc986431b5"
+  },
+  {
+    "old_path": "dort_yerlesim\\veri\\simulasyon_verisi.json",
+    "sha256": "9d3e6593392b7d5e97bb7f1339ab9f5080a337a36062c5fdbac60e3eda389219"
+  },
+  {
+    "old_path": "dort_yerlesim\\veri\\sonuclar.json",
+    "sha256": "dee5f328539324ba38a0bacc50b49d1d6ddde5b0b178f948e1e1a80dd9105bee"
+  },
+  {
+    "old_path": "dort_yerlesim\\veri\\square_kenarlar.csv",
+    "sha256": "faaa0599dc02594c5aa7634fab39c8d47f4ddbfd9a00faa5c2beb9ab6e6d1a7f"
+  },
+  {
+    "old_path": "dort_yerlesim\\veri\\square_koordinatlar.csv",
+    "sha256": "0c3ff0727be04bd7fe98a1b2a711dd4b329bbd61eed744b9399345ef22011a7e"
+  },
+  {
+    "old_path": "dort_yerlesim\\veri\\triangular_kenarlar.csv",
+    "sha256": "d53307e3e2306c63bdb1154e382cd95218917feabc51fecfb44af09be74fb390"
+  },
+  {
+    "old_path": "dort_yerlesim\\veri\\triangular_koordinatlar.csv",
+    "sha256": "d09a8696572485ca2929bf49eff2abc612073e3a7d17b2a77acfe392671b9d1d"
+  },
+  {
+    "old_path": "dort_yerlesim\\veri\\vogel_kenarlar.csv",
+    "sha256": "b7b8878d1af58509a9f3f25806463d2c0980082e859afcb9c941bdd1029ce80c"
+  },
+  {
+    "old_path": "dort_yerlesim\\veri\\vogel_koordinatlar.csv",
+    "sha256": "4592502de5559cee90d743e1c13c8be65211067144ee24bb13154c7f002bcb8f"
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\.gitattributes",
+    "sha256": "518f96e324f99c7f5f297849213eb2f20c0af7a4a5a21c0263f4a0eb5584f4dd"
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\.gitignore",
+    "sha256": "23a2c3c02b184e6ce4aa5ba65acced7a84a0359c9ccdd18db0e4c81e4a941b91"
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\01_hocaya_rapor.md",
+    "sha256": "beb1f4495107aa5174bacdef4f111781fcfd86c5ac213bdfca00dcd66d169e83"
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\01_hocaya_rapor.pdf",
+    "sha256": "592ec7250d3ed53aa8faef31167682b49db023fbedd557712cc43dbf7274d8df"
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\02_literatur_incelemesi.md",
+    "sha256": "243c5d7dfc7ea12728da2deff21925f644686a5da989b8579bf0fce9cfa8fba4"
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\02_literatur_incelemesi.pdf",
+    "sha256": "43352b2e4b3837e2f274f529884f303d64e58a279443d25af25de9dcf3c3d2e4"
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\03_mimari_plan.md",
+    "sha256": "aed254ffee99013532731431fc166d17a0e012e38eb66846954facacb8ac06b6"
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\03_mimari_plan.pdf",
+    "sha256": "780f9dd270fbde7f73297cdae25b7b5e92524d270b6b7d9dd396f00e766cf086"
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\hocaya_mesaj_taslagi.txt",
+    "sha256": "ae9058619989edb2d39b93d8d0ffbe59b6d71e3f3ae74db4c3808dcf876e7c9c"
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\README.md",
+    "sha256": "e1d5e289b1a88aa1895ab7928889e268d8e8a71c9a5bec2988a4a33419643a4d"
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\requirements.txt",
+    "sha256": "815360a00e0e1d7a128cade3de11b66d3fe997cbd6e2c69f8081eb9bc8b88197"
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\gorseller\\seed_14.png",
+    "sha256": "b789ef1be42ecd9f9858a7df31033870c3e94d96f4efa152e540494036320941"
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\gorseller\\seed_42.png",
+    "sha256": "a63e98d81e78d751a32d7d1ec54f4e7938f5859fb2a1593b6725497d5074ee40"
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\kod\\analiz.py",
+    "sha256": "afbac66c7118295965ddf1de128a17e78057211a60afd1a7f13abcca3393a81b"
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\kod\\ek_dogrulama.py",
+    "sha256": "492abc30df2f00897dffc5828e42d2b749c4ffae50fdee3cdf92b370a29ee156"
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\kod\\test_analiz.py",
+    "sha256": "7becdc43ffae1b4f3f70d1c5956988713127466ff522e52f1044ba55565c2626"
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\kod\\__pycache__\\analiz.cpython-312.pyc",
+    "sha256": "15544f90322332488ffdb2ef1782249318352f131840bb19330da8c0f91daddb"
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\kod\\__pycache__\\test_analiz.cpython-312.pyc",
+    "sha256": "a1a80292a0436abdb8df83804f254ddba37a52f023dcc0305cedf0b0858a798e"
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\veri\\bin_seed_ozeti.json",
+    "sha256": "222f2ba04add6c3d3f724a64a24057c27049bf1bc33506c3e489d92e377b0175"
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\veri\\eski_html_kontrolu.json",
+    "sha256": "864b3fd09f41beeb4f239dd1deb879016541c56feeabb1cac932dfc48b17b531"
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\veri\\kaynak_dosya_envanteri.json",
+    "sha256": "32e806a55486e801eb2e760b455e41865a2b36b51aa43b977c50f7e766e891ea"
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\veri\\seed_14_dugumler.csv",
+    "sha256": "8491af4343fc3f68ec18a77e6ccf76bdcccdd21425ecae63e0bcce6150e88c91"
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\veri\\seed_14_kenarlar.csv",
+    "sha256": "9a0a1a796540db2bb318e3b8ebe04f74179e0466b7e8d9bc4e3bf24fcf664fd5"
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\veri\\seed_42_dugumler.csv",
+    "sha256": "c9baa6ecacc44e7944ba82de3c4f82a229e3be594a032ae6c9dba03985aab5a7"
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\veri\\seed_42_kenarlar.csv",
+    "sha256": "1967be725de865dab44a59b04afa01cd9525be3dc3585445c6176a59931b23bd"
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\veri\\sonuclar.json",
+    "sha256": "a8e6b497aa38492fb2180693f832fd527d67f57443d7f56b0b8d88de328cb86b"
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\veri\\teslim_sha256.json",
+    "sha256": "5d8101f4e06a3b5f75bb22f1c207ae4e2f90faf3f92e71bedc3a738631782624"
+  },
+  {
+    "old_path": "arsiv_inceleme\\sensor_agi\\veri\\test_sonucu.txt",
+    "sha256": "eb4b38dfe81ec0a7724e20e1750ca0018b941c94a5de1a2fd8fa36b82fa88421"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\01_hocaya_rapor.png",
+    "sha256": "4bac992f5af4aed50a5343de0a5e36ba2e60130da50796729046a925a9664cdb"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\01_hocaya_rapor.txt",
+    "sha256": "5d5e93adda719bce7003df64e0f1ee220e4ff02d90d927a5feb2868bb933177a"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\02_literatur_incelemesi.png",
+    "sha256": "7e19e50a71bfc7e6fb9f2e87afbc301625cfca5c92729bbf43cf363c052c06b7"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\02_literatur_incelemesi.txt",
+    "sha256": "ade38c9922bec3aa36fde981565fbc409dc761fba271093c67db4351b396f894"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\03_mimari_plan.png",
+    "sha256": "b37e7162a045928d1956c80b819708b637262a1caf9a400b0d0931cb4ea14502"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\03_mimari_plan.txt",
+    "sha256": "7168404e92041b51f149787943b29a35748615affaff7e8307b8234be1093cf2"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\caldin_ilgili_metin.txt",
+    "sha256": "18d11667449e6394c300162bbbfa6af8994744b45f25e01f23a02f266d9eb6d3"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\caldin_metadata.json",
+    "sha256": "70a2ca3e4ecc69fe8f5cec486f5fc01217d4eff602cdc7a64d2efc14c662ceee"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\istatistik_hesaplama.log",
+    "sha256": "104ba60ceea458ca9ad8bb8f45d75a7c445f76b5ffa6b974976f4f290639f06b"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\ptychography.txt",
+    "sha256": "039952da9d3ac56ee3b3c39f1b0418a38366fa98502e0fb6282439bddd714846"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\rapor_kontrol.png",
+    "sha256": "947ceab4d9a7aafdd6733e0e734c7df26e8fa8e55464384c63511a0bd1f45ce2"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\istatistik_pdf\\sayfa_1.png",
+    "sha256": "d974e8621d2fbef6afcf4af8f732e4ac7b7a39482d3de032ceae1345bc87a54e"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\istatistik_pdf\\sayfa_10.png",
+    "sha256": "67e2a453131e0c85e0ccf6899807def276218986f7e4bb3ade8ba2401b4b093a"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\istatistik_pdf\\sayfa_11.png",
+    "sha256": "7ad3a18caaaf884b465450d6947590af6340be518bbc3f16d5e9c912695fccdf"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\istatistik_pdf\\sayfa_12.png",
+    "sha256": "2d2e72bcb0a6a34b5f75da341516ef4a7c95076b22e3de6560e16c8d1ecc1d6f"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\istatistik_pdf\\sayfa_13.png",
+    "sha256": "c21161ab922d320f9ae89d4276e975221501b1a390cbe75daa91f73bcc405fc6"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\istatistik_pdf\\sayfa_2.png",
+    "sha256": "e456507b8e867e55a791e2c85a2f6b91e6a347191944bebe0d9fd52b1560ce70"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\istatistik_pdf\\sayfa_3.png",
+    "sha256": "3e0080b4c708cdbd4f34477427e0bb7f8b388f92407ce8f25a8ea173a56802de"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\istatistik_pdf\\sayfa_4.png",
+    "sha256": "7f5066b62fa562233a3baca140f10d9bf420ec273ce3e4e5062a8aea8f6df6c9"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\istatistik_pdf\\sayfa_5.png",
+    "sha256": "066812da79e30b1a97af62861151bc06199cb7e295cc23ed673e2ab7287dacaa"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\istatistik_pdf\\sayfa_6.png",
+    "sha256": "0263f8e4e035defa4006bd726e23ec5281515164a3e71500c233676c9635e14e"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\istatistik_pdf\\sayfa_7.png",
+    "sha256": "1731902f88f6e2e93ab21b673675fd91b0c8be29ab16c0a2d8996ca5f200733f"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\istatistik_pdf\\sayfa_8.png",
+    "sha256": "a6160420dd61c66c43c11bd0e9cfc790026118390e07d4672045a5187ce67fb8"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\istatistik_pdf\\sayfa_9.png",
+    "sha256": "64bcaa4ede6731673c3fb00176a6d6d7d6d20237f395eeb3a89afc71b03c6fb3"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\istatistik_pdf\\tum_sayfalar.png",
+    "sha256": "958e08595866437101e1902c4f864614e355f3cdd01e29f1f4419ab69201c266"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\rapor_kontrol\\sayfa_1.png",
+    "sha256": "3f692b0e14b40c9500452c347695a3d6cf47e42f17af07181678d02b20066a0d"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\rapor_kontrol\\sayfa_10.png",
+    "sha256": "09bdd29f2a89cc825ba604f321d91d7159aa77d84f62c04969a3ad2fe86ebda6"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\rapor_kontrol\\sayfa_11.png",
+    "sha256": "e1ad208bb7f157e0f5a317e8b70995234bf7ac069a8fed7247db99f5ea8278eb"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\rapor_kontrol\\sayfa_12.png",
+    "sha256": "6390cea1b85515adb7f520b911e0a030b2d7d05e33087016d6a5c312e08192f9"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\rapor_kontrol\\sayfa_13.png",
+    "sha256": "d9a8c2a2c0e44125750f98f1a481dce41c00e797638fb60329a4f80acdacf00c"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\rapor_kontrol\\sayfa_14.png",
+    "sha256": "59fa63795d2cbf4c1dd6031c2ea0b040648dc549e95c3bb240bccfd7a9b19a7e"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\rapor_kontrol\\sayfa_2.png",
+    "sha256": "a920442fe9f95c71a5b7bb2cb80f5d92704f7e273559a37133bc189a8f51d668"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\rapor_kontrol\\sayfa_3.png",
+    "sha256": "8c1739eb928d66290680c48716f5a829a9ce35050de3f34e47083fa0fd7b88bb"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\rapor_kontrol\\sayfa_4.png",
+    "sha256": "6cdecd3eeb48b12357dcfe0e1d207576fdbc15da52ac4625058ad718a8913617"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\rapor_kontrol\\sayfa_5.png",
+    "sha256": "0ea5d829d7dde9a7f0e58bbf2ad2620ada532a692eb087f1300242d7bc2d21be"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\rapor_kontrol\\sayfa_6.png",
+    "sha256": "be123148cf8d88964ca46a5c7b386d2a56417abd372949e6ae1a4bbb9d5af416"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\rapor_kontrol\\sayfa_7.png",
+    "sha256": "963a78b93c85179df920f18b80559af4f7a8abb136b76387755c9c2f7a3c6100"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\rapor_kontrol\\sayfa_8.png",
+    "sha256": "109b73aeb1c40f96d45a43c40f643d1dee34bcd98ff139a9f527d349007ebdb9"
+  },
+  {
+    "old_path": "inceleme_ciktilari\\rapor_kontrol\\sayfa_9.png",
+    "sha256": "a6e3fea144a6b198781e208d8a9c02561df03832d454b13f103b592b52d88ae3"
+  },
+  {
+    "old_path": "makaleler\\alablani2019.pdf",
+    "sha256": "776505ce4da0ad68a587f126a735d93eacdfdb2e6b1c2b3667de0349bb33a828"
+  },
+  {
+    "old_path": "makaleler\\bai2008.pdf",
+    "sha256": "0219f43983811eab83bf9b78811b82f72b003590ccbd3f0fa9bc9190043b9cd4"
+  },
+  {
+    "old_path": "makaleler\\biagioni2003.pdf",
+    "sha256": "9e40f3ec9f90312d20b6f551f5419921ef50876f9fbe8e9143ce0b49c4d92f7e"
+  },
+  {
+    "old_path": "makaleler\\elloumi2018.pdf",
+    "sha256": "a33fb073a65eb8282fc19eb75b1a8a45eb09f76f2b9ca130ed726d76bcde7116"
+  },
+  {
+    "old_path": "makaleler\\farsi2019.pdf",
+    "sha256": "dd61bb2fc9462e8a778e309c1a6df4f57f6728a62cc5d34cb3ff5d0e75c91ba1"
+  },
+  {
+    "old_path": "makaleler\\fellah2017.pdf",
+    "sha256": "9bc2d2cc20fb5285771dbacbadb8bf91c51d4e641dc8ce196fec28ee10918a2a"
+  },
+  {
+    "old_path": "makaleler\\hoyingcharoen2019.pdf",
+    "sha256": "8733fc12679047d12b66ac7a1e02abc01676c4d141839ca6c2879ce688b1fef7"
+  },
+  {
+    "old_path": "makaleler\\hung2009.pdf",
+    "sha256": "a40c2e23172a458c58ea007bff98dd0478765c2f180f41e4ec2e97db07e76679"
+  },
+  {
+    "old_path": "makaleler\\kim2012.pdf",
+    "sha256": "69042d19eb97ccf1971105450949fb490ca003b1224af2fb4bcab6c2db8c27ab"
+  },
+  {
+    "old_path": "makaleler\\ziqiuyun2010.pdf",
+    "sha256": "b99da4cfb012c007e0b427baacb9f5e90b95f7acbd6e9026b19ab8be09c91a85"
+  },
+  {
+    "old_path": ".playwright-mcp\\console-2026-11-10T12-19-15-948Z.log",
+    "sha256": "e4783a0a823002ecf645814f21f84a5a16fcb173d5d6b98d1f8c4bb024d4b725"
+  },
+  {
+    "old_path": ".playwright-mcp\\istatistik-rc28.json",
+    "sha256": "f69521d06cc461e8eeeba65a3a409894e202328055eaa89630d3ed5a931b0288"
+  },
+  {
+    "old_path": ".playwright-mcp\\karsilastirma-rc28.json",
+    "sha256": "e784d8ba12bc12a2de19d6e2aa7f45dad825e7f80c610f5392bb7fbb8176bd7e"
+  },
+  {
+    "old_path": ".playwright-mcp\\page-2026-11-10T12-19-16-427Z.yml",
+    "sha256": "785f5cdf7fa6444a210eb3c7b2cd2c713db11e2547efe06b78d5e1d8bee89491"
+  },
+  {
+    "old_path": ".playwright-mcp\\page-2026-11-10T12-22-11-265Z.yml",
+    "sha256": "1bc7557c4a9a15feae5131b751c8a603e50e632c54da7e68aa6bab421a7ac3be"
+  },
+  {
+    "old_path": ".playwright-mcp\\page-2026-11-10T13-28-13-943Z.yml",
+    "sha256": "fad7b9be31286fd038a049c943259f1c96d284afa5e0a36bba830dfb8a298696"
+  },
+  {
+    "old_path": ".playwright-mcp\\page-2026-11-10T13-39-53-130Z.yml",
+    "sha256": "344b45e37485bba268002a6932d14bdb08fb5c4ce48d21097204ed7cde6e71ca"
+  },
+  {
+    "old_path": ".playwright-mcp\\page-2026-11-10T13-41-57-997Z.yml",
+    "sha256": "344b45e37485bba268002a6932d14bdb08fb5c4ce48d21097204ed7cde6e71ca"
+  },
+  {
+    "old_path": ".playwright-mcp\\page-2026-11-10T13-43-23-133Z.yml",
+    "sha256": "04e0ef3c6f0a33a35e316af53f8ce4f46d0cab440c2bbda9dbcf842fef34b331"
+  },
+  {
+    "old_path": ".playwright-mcp\\page-2026-11-10T13-45-40-786Z.yml",
+    "sha256": "f41f06238ae4c1545d7c5cc5cccfda7ed8ca529a609a46585e86c335d7bb8a28"
+  },
+  {
+    "old_path": ".playwright-mcp\\random-0014-rc28-coverage.png",
+    "sha256": "65661e70bd2858ccf3cc2c4feb7c6ecbd81ba046de433da78827dbc4d9c947e3"
+  },
+  {
+    "old_path": ".playwright-mcp\\random-0014-rc28-koordinatlar.csv",
+    "sha256": "ce1fffde1a006ff4d13fa584b2667954ee91772f60f95e2f4f951c8ad65cc04d"
+  },
+  {
+    "old_path": ".playwright-mcp\\random42-rc28-koordinatlar.csv",
+    "sha256": "b6a341b73e31a003947907cb22b9168b9bf3a7a88de8367f41bca9264437778b"
+  },
+  {
+    "old_path": ".playwright-mcp\\random42-rc28-network.png",
+    "sha256": "f3f2c57defba9f515e109f85da14443d49546887fdfeea78570e4d342888b13d"
+  },
+  {
+    "old_path": "INCELEME_NOTLARI.md",
+    "sha256": "cd5955d3f035092d594e7a2c6b71ce079b285b1c47c2cdc5f6ba222511893124"
+  },
+  {
+    "old_path": "Sensor_Agi_Dort_Yerlesim_Calisma_Raporu.pdf",
+    "sha256": "822763e5f279f0da5c50c113c7c27bf0ae4f2fabdb8499670fca2b2ae8cba44f"
+  },
+  {
+    "old_path": "dort_yerlesim_teslim.zip",
+    "sha256": "16526945ad1cc4232bb3bc7ddb6c98406da2321a4c1fae916a4a38144203d907"
+  },
+  {
+    "old_path": "Sensor_Agi_Istatistiksel_Teslim_v2_1.zip",
+    "sha256": "1b5b790d2f63ae0a60c9f747648b3a78677b580a518a83b7835bc3de03fc1f03"
+  },
+  {
+    "old_path": "Sensor_Agi_Istatistiksel_Rapor_v2_1.pdf",
+    "sha256": "20a9b4ccd245ed8668b909d051eab33d72fb74aa37fd299536bd72e2e28cff39"
+  },
+  {
+    "old_path": "inceleme_dogrulama.py",
+    "sha256": "1830fa5160ab80a10b2a9dd73c0421cfc3ee1bc1b014526475e7589b05a3fc39"
+  },
+  {
+    "old_path": "rapor_gorsel_kontrol.py",
+    "sha256": "fa990a6d8abf8f17385af2a7ec3c17224d70bc72a008da75462da287aa85de08"
+  },
+  {
+    "old_path": "istatistik_pdf_kontrol.py",
+    "sha256": "c55fccd639b9d80d0580364d53a17cfd55fe03e5748309173623fe5492f1e71f"
+  },
+  {
+    "old_path": "istatistik-masaustu.png",
+    "sha256": "6bc6e551963626d46d513b5c12b660ab3663cfd600fbea1d9f73d9f350af1fba"
+  },
+  {
+    "old_path": "istatistik-masaustu-son.png",
+    "sha256": "22324316cfa4ed42b2a60711605ba3273a31612502b6035277ae9813d9e610c8"
+  },
+  {
+    "old_path": "istatistik-mobil-son.png",
+    "sha256": "933066932aeebdf91b61dfc5e1ffb9f0714cd8f456652db35cc2cb6909094d8f"
+  }
+]

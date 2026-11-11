@@ -1,0 +1,27 @@
+test_all_dead_and_sink_survives (test_ariza.FailureModelTests.test_all_dead_and_sink_survives) ... ok
+test_articulation_disconnected_graph_and_isolated_sink (test_ariza.FailureModelTests.test_articulation_disconnected_graph_and_isolated_sink) ... ok
+test_cluster_bootstrap_preserves_replication (test_ariza.FailureModelTests.test_cluster_bootstrap_preserves_replication) ... ok
+test_holm_known_example (test_ariza.FailureModelTests.test_holm_known_example) ... ok
+test_remove_from_coverage_and_graph (test_ariza.FailureModelTests.test_remove_from_coverage_and_graph) ... ok
+test_all_failure_masks_reproducible (test_ariza.FailureOutputTests.test_all_failure_masks_reproducible) ... ok
+test_baseline_tests_and_cluster_summaries (test_ariza.FailureOutputTests.test_baseline_tests_and_cluster_summaries) ... ok
+test_coverage_against_old_function_and_ratio_definitions (test_ariza.FailureOutputTests.test_coverage_against_old_function_and_ratio_definitions) ... ok
+test_every_active_graph_with_networkx (test_ariza.FailureOutputTests.test_every_active_graph_with_networkx) ... ok
+test_nested_damage_monotonic_metrics (test_ariza.FailureOutputTests.test_nested_damage_monotonic_metrics) ... ok
+test_reference_unchanged_and_cardinality (test_ariza.FailureOutputTests.test_reference_unchanged_and_cardinality) ... ok
+test_all_coordinates_and_rigid_geometry (test_deney.ExperimentTests.test_all_coordinates_and_rigid_geometry) ... ok
+test_coverage_against_previous_reference (test_deney.ExperimentTests.test_coverage_against_previous_reference) ... ok
+test_descriptive_statistics_independently (test_deney.ExperimentTests.test_descriptive_statistics_independently) ... ok
+test_every_unique_graph_with_networkx (test_deney.ExperimentTests.test_every_unique_graph_with_networkx) ... ok
+test_frozen_protocol_and_seed_set (test_deney.ExperimentTests.test_frozen_protocol_and_seed_set) ... ok
+test_one_bfs_path_is_not_all_paths (test_deney.ExperimentTests.test_one_bfs_path_is_not_all_paths) ... ok
+test_phase_rule_and_exclusions (test_deney.ExperimentTests.test_phase_rule_and_exclusions) ... ok
+test_quarter_turn_grid_symmetry (test_deney.ExperimentTests.test_quarter_turn_grid_symmetry) ... ok
+test_seeded_ensembles_and_sampling (test_deney.ExperimentTests.test_seeded_ensembles_and_sampling) ... ok
+test_sensor_edges_unchanged_by_rigid_transform (test_deney.ExperimentTests.test_sensor_edges_unchanged_by_rigid_transform) ... ok
+test_unique_counts_and_duplicate_links (test_deney.ExperimentTests.test_unique_counts_and_duplicate_links) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 19.661s
+
+OK

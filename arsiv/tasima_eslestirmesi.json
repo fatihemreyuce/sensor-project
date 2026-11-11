@@ -1,0 +1,70 @@
+[
+  {
+    "from": "istatistiksel_calisma",
+    "to": "proje"
+  },
+  {
+    "from": "dort_yerlesim",
+    "to": "arsiv\\v1_dort_yerlesim"
+  },
+  {
+    "from": "arsiv_inceleme",
+    "to": "arsiv\\ilk_inceleme"
+  },
+  {
+    "from": "inceleme_ciktilari",
+    "to": "arsiv\\gelistirme\\inceleme_ciktilari"
+  },
+  {
+    "from": "makaleler",
+    "to": "kaynaklar\\makaleler"
+  },
+  {
+    "from": ".playwright-mcp",
+    "to": "arsiv\\gelistirme\\tarayici"
+  },
+  {
+    "from": "INCELEME_NOTLARI.md",
+    "to": "arsiv\\ilk_inceleme\\INCELEME_NOTLARI.md"
+  },
+  {
+    "from": "Sensor_Agi_Dort_Yerlesim_Calisma_Raporu.pdf",
+    "to": "arsiv\\teslimler\\v1\\Sensor_Agi_Dort_Yerlesim_Calisma_Raporu.pdf"
+  },
+  {
+    "from": "dort_yerlesim_teslim.zip",
+    "to": "arsiv\\teslimler\\v1\\dort_yerlesim_teslim.zip"
+  },
+  {
+    "from": "Sensor_Agi_Istatistiksel_Teslim_v2_1.zip",
+    "to": "arsiv\\teslimler\\v2_1_onceki_yapi\\Sensor_Agi_Istatistiksel_Teslim_v2_1.zip"
+  },
+  {
+    "from": "Sensor_Agi_Istatistiksel_Rapor_v2_1.pdf",
+    "to": "teslim\\Sensor_Agi_Istatistiksel_Rapor_v2_1.pdf"
+  },
+  {
+    "from": "inceleme_dogrulama.py",
+    "to": "araclar\\inceleme_dogrulama.py"
+  },
+  {
+    "from": "rapor_gorsel_kontrol.py",
+    "to": "araclar\\rapor_gorsel_kontrol.py"
+  },
+  {
+    "from": "istatistik_pdf_kontrol.py",
+    "to": "araclar\\istatistik_pdf_kontrol.py"
+  },
+  {
+    "from": "istatistik-masaustu.png",
+    "to": "arsiv\\gelistirme\\ekran_goruntuleri\\istatistik-masaustu.png"
+  },
+  {
+    "from": "istatistik-masaustu-son.png",
+    "to": "arsiv\\gelistirme\\ekran_goruntuleri\\istatistik-masaustu-son.png"
+  },
+  {
+    "from": "istatistik-mobil-son.png",
+    "to": "arsiv\\gelistirme\\ekran_goruntuleri\\istatistik-mobil-son.png"
+  }
+]

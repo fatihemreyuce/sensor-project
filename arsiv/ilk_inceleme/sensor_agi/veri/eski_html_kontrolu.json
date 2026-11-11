@@ -1,0 +1,12 @@
+[
+  {
+    "seed": 42,
+    "max_html_coordinate_rounding_difference_m": 0.0004988848601783502,
+    "html_coordinates_match_3_decimal_rounding": true
+  },
+  {
+    "seed": 14,
+    "max_html_coordinate_rounding_difference_m": 0.0004942910274792212,
+    "html_coordinates_match_3_decimal_rounding": true
+  }
+]

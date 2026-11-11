@@ -1,0 +1,225 @@
+- generic [ref=f1e2]:
+  - banner [ref=f1e3]:
+    - generic [ref=f1e4]:
+      - generic [aria-hidden] [ref=f1e5]: S
+      - text: Sensör Atlası
+    - link "Raporu aç ↗" [ref=f1e6] [cursor=pointer]:
+      - /url: rapor/dort_yerlesim_raporu.pdf
+  - generic [ref=f1e8]:
+    - heading "Yerleşim değişir. Ağın davranışı nasıl değişir?" [level=1] [ref=f1e9]: Yerleşim değişir.Ağın davranışı nasıl değişir?
+    - paragraph [ref=f1e10]: Aynı 50 sensörü dört farklı düzende incele. Algılanan alanı, iletişim yollarını ve merkeze gerçekten erişen kapsamayı birlikte gör.
+  - navigation "Yerleşim stratejisi" [ref=f1e11]:
+    - button "01Rastgele" [pressed] [ref=f1e12] [cursor=pointer]
+    - button "02Yaklaşık kare" [ref=f1e13] [cursor=pointer]
+    - button "03Üçgen kafes" [ref=f1e14] [cursor=pointer]
+    - button "04Vogel spirali" [ref=f1e15] [cursor=pointer]
+  - generic "Tamamlanmış analizin sonuçları" [ref=f1e16]:
+    - generic [ref=f1e17]:
+      - generic [ref=f1e18]: Geometrik kapsama
+      - strong [ref=f1e19]: "%87,55"
+      - emphasis [ref=f1e20]: alan
+    - generic [ref=f1e21]:
+      - generic [ref=f1e22]: Etkin kapsama
+      - strong [ref=f1e23]: "%87,55"
+      - emphasis [ref=f1e24]: alan
+    - generic [ref=f1e25]:
+      - generic [ref=f1e26]: Sink’e erişen sensör
+      - strong [ref=f1e27]: "50"
+      - emphasis [ref=f1e28]: / 50
+    - generic [ref=f1e29]:
+      - generic [ref=f1e30]: İletişim kenarı
+      - strong [ref=f1e31]: "250"
+      - emphasis [ref=f1e32]: 1 bileşen
+  - main [ref=f1e33]:
+    - region "Sensör ağı haritası" [ref=f1e34]:
+      - generic [ref=f1e35]:
+        - generic [ref=f1e36]:
+          - heading "Rastgele · seed 42" [level=2] [ref=f1e37]
+          - text: 50 sensör + sink · rc = 28 m
+        - generic "Harita görünümü" [ref=f1e38]:
+          - button "Yerleşim" [ref=f1e39] [cursor=pointer]
+          - button "İletişim" [pressed] [ref=f1e40] [cursor=pointer]
+          - button "Kapsama" [ref=f1e41] [cursor=pointer]
+      - img "Rastgele · seed 42. 50 sensör sink’e erişiyor. Geometrik kapsama 87,55, etkin kapsama 87,55 yüzde." [ref=f1e43]
+      - generic [ref=f1e44]:
+        - generic [ref=f1e45]: Erişebilir
+        - generic [ref=f1e47]: Kopuk
+        - generic [ref=f1e49]: Sink
+        - generic [ref=f1e51]: Etkin alan
+        - generic [ref=f1e53]: Kapsama dışı
+      - generic [ref=f1e55]: Çizgiler uzaklık ≤ rc bağlantılarıdır. Bir sensör seçerek sink’e BFS yolunu vurgula.
+    - complementary "Deney kontrolleri" [ref=f1e56]:
+      - generic [ref=f1e57]:
+        - heading "Deney koşulları" [level=3] [ref=f1e58]
+        - generic [ref=f1e59]:
+          - generic [ref=f1e60]: İletişim yarıçapı
+          - status [ref=f1e61]: 28 m
+        - slider "İletişim yarıçapı" [ref=f1e62]: "28"
+        - generic [ref=f1e63]:
+          - generic [ref=f1e64]: 0 m
+          - generic [ref=f1e65]: "Ana deney: 28 m"
+          - generic [ref=f1e66]: 50 m
+        - generic [ref=f1e67]: Ana deney · rc = 28 m
+        - generic [ref=f1e68]: Rastgele örnek
+        - combobox "Rastgele örnek" [ref=f1e69]:
+          - option "Seed 42 · ana karşılaştırma" [selected]
+          - option "Seed 14 · kopuk ağ örneği"
+        - generic [ref=f1e70]:
+          - generic [ref=f1e71]:
+            - checkbox "Kimlikler" [checked] [ref=f1e72]
+            - text: Kimlikler
+          - generic [ref=f1e73]:
+            - checkbox "Algılama diskleri" [ref=f1e74]
+            - text: Algılama diskleri
+          - generic [ref=f1e75]:
+            - checkbox "BFS ağacı" [ref=f1e76]
+            - text: BFS ağacı
+          - generic [ref=f1e77]:
+            - checkbox "Bağlantılar" [checked] [ref=f1e78]
+            - text: Bağlantılar
+        - button "Ana karşılaştırmaya dön" [ref=f1e79] [cursor=pointer]
+      - generic [ref=f1e80]:
+        - heading "BFS’yi adım adım izle" [level=3] [ref=f1e81]
+        - paragraph [ref=f1e82]: Arama sink’ten başlar; her adımda bir sonraki atlama katmanı keşfedilir.
+        - generic [ref=f1e83]:
+          - button "BFS’yi oynat" [ref=f1e84] [cursor=pointer]
+          - button "Tek adım" [ref=f1e85] [cursor=pointer]
+          - button "Tamamını göster" [ref=f1e86] [cursor=pointer]
+        - generic [ref=f1e87]: BFS tamamlandı · 50/50 sensör · en fazla 4 atlama
+        - paragraph [ref=f1e88]: Üstteki ölçütler ve kapsama haritası tamamlanmış analize aittir. Animasyon yalnız arama sırasını gösterir.
+      - generic [ref=f1e89]:
+        - heading "Bir sensörün yolunu incele" [level=3] [ref=f1e90]
+        - text: Haritaya tıkla veya kimlik seç.
+        - combobox "Haritaya tıkla veya kimlik seç." [ref=f1e91]:
+          - option "Sensör seç…" [selected]
+          - option "Sensör 1"
+          - option "Sensör 2"
+          - option "Sensör 3"
+          - option "Sensör 4"
+          - option "Sensör 5"
+          - option "Sensör 6"
+          - option "Sensör 7"
+          - option "Sensör 8"
+          - option "Sensör 9"
+          - option "Sensör 10"
+          - option "Sensör 11"
+          - option "Sensör 12"
+          - option "Sensör 13"
+          - option "Sensör 14"
+          - option "Sensör 15"
+          - option "Sensör 16"
+          - option "Sensör 17"
+          - option "Sensör 18"
+          - option "Sensör 19"
+          - option "Sensör 20"
+          - option "Sensör 21"
+          - option "Sensör 22"
+          - option "Sensör 23"
+          - option "Sensör 24"
+          - option "Sensör 25"
+          - option "Sensör 26"
+          - option "Sensör 27"
+          - option "Sensör 28"
+          - option "Sensör 29"
+          - option "Sensör 30"
+          - option "Sensör 31"
+          - option "Sensör 32"
+          - option "Sensör 33"
+          - option "Sensör 34"
+          - option "Sensör 35"
+          - option "Sensör 36"
+          - option "Sensör 37"
+          - option "Sensör 38"
+          - option "Sensör 39"
+          - option "Sensör 40"
+          - option "Sensör 41"
+          - option "Sensör 42"
+          - option "Sensör 43"
+          - option "Sensör 44"
+          - option "Sensör 45"
+          - option "Sensör 46"
+          - option "Sensör 47"
+          - option "Sensör 48"
+          - option "Sensör 49"
+          - option "Sensör 50"
+        - generic [ref=f1e92]: Sensör seçtiğinde koordinatı ve sink’e en kısa atlama yolu burada görünür.
+  - generic [ref=f1e93]:
+    - generic [ref=f1e94]:
+      - heading "Dört strateji, ortak ölçütler" [level=2] [ref=f1e95]
+      - text: rs = 12 m · rc = 28 m · 1 m ızgara
+    - table [ref=f1e97]:
+      - rowgroup [ref=f1e98]:
+        - row [ref=f1e99]:
+          - columnheader "Yerleşim" [ref=f1e100]
+          - columnheader "Geometrik" [ref=f1e101]
+          - columnheader "Etkin" [ref=f1e102]
+          - columnheader "Fark (puan)" [ref=f1e103]
+          - columnheader "Erişim" [ref=f1e104]
+          - columnheader "Kenar" [ref=f1e105]
+          - columnheader "Bileşen" [ref=f1e106]
+          - columnheader "Maks. atlama" [ref=f1e107]
+      - rowgroup [ref=f1e108]:
+        - row [ref=f1e109]:
+          - cell [ref=f1e110]:
+            - button "Rastgele · seed 42" [ref=f1e111] [cursor=pointer]
+          - cell "%87,55" [ref=f1e112]
+          - cell "%87,55" [ref=f1e113]
+          - cell "0,00" [ref=f1e114]
+          - cell "50/50" [ref=f1e115]
+          - cell "250" [ref=f1e116]
+          - cell "1" [ref=f1e117]
+          - cell "4" [ref=f1e118]
+        - row [ref=f1e119]:
+          - cell [ref=f1e120]:
+            - button "Yaklaşık kare ızgara" [ref=f1e121] [cursor=pointer]
+          - cell "%95,12" [ref=f1e122]
+          - cell "%95,12" [ref=f1e123]
+          - cell "0,00" [ref=f1e124]
+          - cell "50/50" [ref=f1e125]
+          - cell "352" [ref=f1e126]
+          - cell "1" [ref=f1e127]
+          - cell "2" [ref=f1e128]
+        - row [ref=f1e129]:
+          - cell [ref=f1e130]:
+            - button "Üçgen kafes" [ref=f1e131] [cursor=pointer]
+          - cell "%82,56" [ref=f1e132]
+          - cell "%82,56" [ref=f1e133]
+          - cell "0,00" [ref=f1e134]
+          - cell "50/50" [ref=f1e135]
+          - cell "340" [ref=f1e136]
+          - cell "1" [ref=f1e137]
+          - cell "3" [ref=f1e138]
+        - row [ref=f1e139]:
+          - cell [ref=f1e140]:
+            - button "Vogel ayçiçeği" [ref=f1e141] [cursor=pointer]
+          - cell "%88,98" [ref=f1e142]
+          - cell "%88,98" [ref=f1e143]
+          - cell "0,00" [ref=f1e144]
+          - cell "50/50" [ref=f1e145]
+          - cell "304" [ref=f1e146]
+          - cell "1" [ref=f1e147]
+          - cell "2" [ref=f1e148]
+    - paragraph [ref=f1e149]: Ana karşılaştırma. Rastgele satır yalnız seed 42 örneğidir; yöntem ortalaması değildir. Bileşenler sink dahil sayılır.
+    - generic [ref=f1e150]:
+      - button "Seçili koordinatları indir · CSV" [ref=f1e151] [cursor=pointer]
+      - button "Karşılaştırmayı indir · JSON" [ref=f1e152] [cursor=pointer]
+      - button "Haritayı indir · PNG" [ref=f1e153] [cursor=pointer]
+    - status [ref=f1e154]
+  - generic [ref=f1e155]:
+    - generic [ref=f1e156]:
+      - heading "Rastgele · seed 42 nasıl üretiliyor?" [level=3] [ref=f1e157]
+      - paragraph [ref=f1e158]: x ve y bağımsız U(0,100). NumPy PCG64, seed 42, tek (50,2) çağrısı.
+      - generic [ref=f1e159]: xᵢ, yᵢ ∼ U(0, 100)
+      - paragraph [ref=f1e160]: "Merkezlerin sınır kutusu: x 2,27–97,07 m; y 0,74–97,56 m. Ortalama en yakın komşu: 7,596 m."
+    - generic [ref=f1e161]:
+      - heading "Algılamak, merkeze ulaşmak demek değildir." [level=3] [ref=f1e162]
+      - paragraph [ref=f1e163]: Geometrik kapsama bütün sensörlerin gördüğü alanı sayar. Etkin kapsama ise yalnız sink’e bir iletişim yolu olan sensörlerin gördüğü alanı sayar. Örtüşen bölgeler bir kez sayılır; sink algılama yapmaz.
+      - paragraph [ref=f1e164]:
+        - text: Farkı görmek için
+        - button "Seed 14 örneğini aç" [ref=f1e165] [cursor=pointer]
+      - paragraph [ref=f1e166]: Model engelsiz ve hatasız disk iletişimini varsayar. Atlama sayısı gerçek gecikme değildir. Renkli hücreler 1 m grid yaklaşımıdır; sınır çemberleri sürekli geometriyi gösterir.
+  - group [ref=f1e167]:
+    - generic "Seçili yerleşimin koordinatlarını göster" [ref=f1e168] [cursor=pointer]
+  - contentinfo [ref=f1e169]:
+    - generic [ref=f1e170]: Fatih Emre Yüce · Dört yerleşim araştırması · 10 Kasım 2026
+    - generic [ref=f1e171]: Python ile hesaplandı · İnternetsiz çalışır · Deney sözleşmesi v1

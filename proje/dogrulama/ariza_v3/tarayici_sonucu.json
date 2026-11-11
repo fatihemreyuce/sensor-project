@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-11",
+  "graph_edge_comparisons": 32000,
+  "visual_mask_comparisons": 96,
+  "all_equal": true,
+  "desktop_horizontal_overflow": false,
+  "mobile_390px_horizontal_overflow": false,
+  "sink_alive_inside_damage": true,
+  "failure_rc_locked_28": true,
+  "all_images_loaded": true,
+  "pdf_pages": 22
+}

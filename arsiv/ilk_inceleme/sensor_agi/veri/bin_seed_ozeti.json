@@ -1,0 +1,15 @@
+{
+  "seed_range": [
+    0,
+    999
+  ],
+  "fully_reachable": 939,
+  "disconnected": 61,
+  "first_disconnected_seed": 14,
+  "mean_reachable": 49.895,
+  "mean_edges": 245.345,
+  "mean_geometric_pct": 86.44561999999999,
+  "mean_effective_pct": 86.23137,
+  "mean_gap_pp": 0.21425,
+  "max_gap_pp": 14.62
+}

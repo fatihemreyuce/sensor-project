@@ -1,0 +1,87 @@
+[
+  {
+    "file": "kim2012.pdf",
+    "sha256": "69042d19eb97ccf1971105450949fb490ca003b1224af2fb4bcab6c2db8c27ab",
+    "bytes": 777048
+  },
+  {
+    "file": "ziqiuyun2010.pdf",
+    "sha256": "b99da4cfb012c007e0b427baacb9f5e90b95f7acbd6e9026b19ab8be09c91a85",
+    "bytes": 1193470
+  },
+  {
+    "file": "elloumi2018.pdf",
+    "sha256": "a33fb073a65eb8282fc19eb75b1a8a45eb09f76f2b9ca130ed726d76bcde7116",
+    "bytes": 703042
+  },
+  {
+    "file": "Optimization of overlap uniformness for ptychography.pdf",
+    "sha256": "96d4bd09c1507cf5ea054398dc10cc5193aaba9e41ecfb9f1971aa5633dab1b0",
+    "bytes": 1742440
+  },
+  {
+    "file": "biagioni2003.pdf",
+    "sha256": "9e40f3ec9f90312d20b6f551f5419921ef50876f9fbe8e9143ce0b49c4d92f7e",
+    "bytes": 455262
+  },
+  {
+    "file": "kapsama_raporu.pdf",
+    "sha256": "9fb9dd8b2ff41546a77c697ecc0b9d4d8bc4d431f47f4b937496f35eb3c8176d",
+    "bytes": 512877
+  },
+  {
+    "file": "fellah2017.pdf",
+    "sha256": "9bc2d2cc20fb5285771dbacbadb8bf91c51d4e641dc8ce196fec28ee10918a2a",
+    "bytes": 962480
+  },
+  {
+    "file": "farsi2019.pdf",
+    "sha256": "dd61bb2fc9462e8a778e309c1a6df4f57f6728a62cc5d34cb3ff5d0e75c91ba1",
+    "bytes": 10059542
+  },
+  {
+    "file": "alablani2019.pdf",
+    "sha256": "776505ce4da0ad68a587f126a735d93eacdfdb2e6b1c2b3667de0349bb33a828",
+    "bytes": 4649702
+  },
+  {
+    "file": "Yapıştırılan metin.txt",
+    "sha256": "750bcbc9d3757c856cd8604d371b724baa1062610054070b57bf067e649e5c5b",
+    "bytes": 17149
+  },
+  {
+    "file": "graf_raporu.pdf",
+    "sha256": "7194a8587b7b1d59d39a56cf2b2c90b5d4819c87b17d978ddd165a5ae0c52922",
+    "bytes": 912962
+  },
+  {
+    "file": "simulasyon.html",
+    "sha256": "61fe488cb5f9ef27f9e275f1cf063771917d9cd789c5a3241217a62620440838",
+    "bytes": 82727
+  },
+  {
+    "file": "hoyingcharoen2019.pdf",
+    "sha256": "8733fc12679047d12b66ac7a1e02abc01676c4d141839ca6c2879ce688b1fef7",
+    "bytes": 1978910
+  },
+  {
+    "file": "hung2009.pdf",
+    "sha256": "a40c2e23172a458c58ea007bff98dd0478765c2f180f41e4ec2e97db07e76679",
+    "bytes": 1343206
+  },
+  {
+    "file": "graf_simulasyonu.html",
+    "sha256": "add62ca334534d38b83dbbe902ed26e0d675d6d80a38fe2434fca2fff79a5fb5",
+    "bytes": 71455
+  },
+  {
+    "file": "Optimization of overlap uniformness for ptychography.pdf",
+    "sha256": "96d4bd09c1507cf5ea054398dc10cc5193aaba9e41ecfb9f1971aa5633dab1b0",
+    "bytes": 1742440
+  },
+  {
+    "file": "bai2008.pdf",
+    "sha256": "0219f43983811eab83bf9b78811b82f72b003590ccbd3f0fa9bc9190043b9cd4",
+    "bytes": 2061324
+  }
+]
