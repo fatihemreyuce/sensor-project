@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="tr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Sensör Ağı v5 · İletişim yarıçapı simülasyonu</title>
+<style>
+:root{font:16px system-ui,sans-serif;color:#122b34;background:#edf2f1;--paper:#fff;--line:#cedcda;--ink:#112f39;--muted:#50686c;--teal:#006d63}
+*{box-sizing:border-box}body{margin:0}header{background:#112f39;color:#fff}header>div,main{width:min(1160px,94vw);margin:auto}header>div{display:flex;justify-content:space-between;align-items:end;gap:1rem;padding:2.1rem 0}header a{color:white;white-space:nowrap}h1,h2,p{margin:0}h1{font-size:clamp(1.65rem,4vw,2.5rem);letter-spacing:-.035em}h2{font-size:1.3rem}header p{margin-top:.5rem;color:#c8dddc}main{padding:1.3rem 0 2rem;display:grid;gap:1rem}.panel{background:var(--paper);border:1px solid var(--line);border-radius:.85rem;padding:1.25rem}.controls,.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:.75rem;margin-top:1rem}.controls label{font-size:.83rem;font-weight:650;display:grid;gap:.4rem}select,button{font:inherit;padding:.55rem;border:1px solid #a4bab7;border-radius:.4rem;background:#fff;color:var(--ink);max-width:100%}select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #25a797;outline-offset:3px}.workspace{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:1rem;margin-top:1rem;align-items:start}.map{width:100%;height:auto;display:block;border-radius:.45rem;background:#f3f7f6}.metrics{margin-top:0;grid-template-columns:repeat(2,minmax(0,1fr))}.metric{background:#f2f7f6;padding:.8rem;border-radius:.4rem;display:grid;gap:.35rem}.metric strong{font-size:1.25rem}.metric span,.detail,.legend{font-size:.82rem;color:var(--muted)}.detail,.legend{margin-top:.75rem;line-height:1.55}.legend{display:flex;flex-wrap:wrap;gap:.5rem 1rem}.key{display:inline-block;width:.68rem;height:.68rem;border-radius:50%;margin-right:.3rem}.row{display:flex;align-items:center;justify-content:space-between;gap:.8rem;flex-wrap:wrap}.chart{width:100%;display:block;max-height:360px}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;margin-top:.75rem;font-size:.9rem}td,th{text-align:right;padding:.65rem .45rem;border-bottom:1px solid var(--line);white-space:nowrap}td:first-child,th:first-child{text-align:left}summary{cursor:pointer;font-weight:650}a{color:var(--teal)}[hidden]{display:none!important}
+@media(max-width:740px){.workspace{grid-template-columns:1fr}header>div{align-items:start;flex-direction:column}.panel{padding:1rem}}
+:root{color:#202d37;background:#f5f4ef;--line:#dddcd3;--ink:#202d37;--muted:#58666b;--teal:#175f55}
+header{background:#f5f4ef;color:var(--ink);border-bottom:1px solid var(--line)}
+header>div,main{width:min(1320px,94vw)}
+main{grid-template-columns:minmax(0,1fr)}
+header>div{align-items:center;padding:2.1rem 0 1.65rem}header p{color:var(--muted)}
+header a{color:var(--teal);border:1px solid #b8ccc4;border-radius:.4rem;padding:.65rem .95rem;text-decoration:none;font-size:.87rem;font-weight:650;background:#fafcf9}
+h1,h2{font-family:Georgia,"Times New Roman",serif;letter-spacing:-.03em;font-weight:600}h1{font-size:clamp(2rem,4.2vw,3.1rem)}h2{font-size:1.55rem}
+.panel{min-width:0;border-radius:.55rem;padding:1.3rem;background:#fffefa}
+.experiment{display:grid;grid-template-columns:218px minmax(0,1fr);gap:1rem 1.35rem}
+.experiment>h2{grid-column:1/-1;padding-bottom:.8rem;border-bottom:1px solid var(--line)}
+.controls{display:grid;grid-template-columns:1fr;gap:.82rem;margin:0;padding:1rem;background:#f2f4ee;border:1px solid #e1e7df;border-radius:.4rem}
+.controls label{min-width:0;color:#334844;font-size:.8rem;gap:.32rem}
+select{width:100%;font-size:.88rem;background:#fffefa;border-color:#bac8c0;padding:.52rem .55rem}
+.workspace{margin:0;grid-template-columns:minmax(0,1.55fr) minmax(224px,1fr);gap:1.1rem}
+.map{border:1px solid #dce4de;background:#f4f7f3}
+.metrics{border:1px solid #e0e8df;border-radius:.4rem;gap:0;overflow:hidden}
+.metric{background:#f5f7f1;border-bottom:1px solid #e1e7df;border-radius:0;padding:.62rem .68rem}
+.metric:nth-child(odd){border-right:1px solid #e1e7df}.metric strong{font-size:1.13rem;font-variant-numeric:tabular-nums}.metric span{font-size:.73rem}
+.legend{font-size:.78rem}.chart-panel .row label{display:flex;align-items:center;gap:.65rem;font-size:.88rem}.chart-panel select{width:auto}
+table{font-variant-numeric:tabular-nums}th{color:#415955;background:#f1f4ee}
+@media(max-width:1060px){.experiment{grid-template-columns:1fr}.controls{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:740px){.workspace{grid-template-columns:1fr}.controls{grid-template-columns:repeat(2,minmax(0,1fr))}header>div{align-items:start}.chart-panel .row label{display:block}}
+</style>
+<header><div><div><h1>İletişim yarıçapı ve arıza dayanıklılığı</h1><p>Sensör ağı v5 · 100 × 100 m çalışma alanı · 50 sensör · 12 m algılama yarıçapı</p></div><a href="rapor.pdf">PDF raporu ↗</a></div></header>
+<main>
+<div class="panel" id="startup" role="status"><h2>Simülasyonu tarayıcıda açın</h2><p class="detail">Bu görünüm etkileşimli içeriği çalıştırmıyorsa <strong>simulasyon.html</strong> dosyasını indirip doğrudan tarayıcınızda açın. ZIP paketini kullanıyorsanız önce arşivi çıkarın.</p></div>
+<section class="panel experiment" data-simulation hidden>
+<h2>Deney haritası</h2>
+<fieldset id="controls" disabled style="border:0;margin:0;padding:0;min-width:0"><div class="controls">
+<label>Yerleşim<select id="method"></select></label>
+<label id="seed-label">Yerleşim seed’i<select id="seed"></select></label>
+<label id="kind-label">Arıza türü<select id="kind"><option value="random">Rastgele</option><option value="regional">Bölgesel</option><option value="none">Arızasız referans</option></select></label>
+<label id="condition-label"><span id="condition-title">Arıza koşulu</span><select id="condition"></select></label>
+<label id="trial-label"><span id="trial-title">Kayıt</span><select id="trial"></select></label>
+<label id="radius-label">İletişim yarıçapı<select id="radius"></select></label>
+</div></fieldset>
+<div class="workspace">
+<div><canvas class="map" id="map" width="620" height="620" role="img" aria-label="Sensör konumları, kapsama ve iletişim grafı"></canvas><div class="legend"><span><i class="key" style="background:#087e72"></i>Sink’e erişiyor</span><span><i class="key" style="background:#ad540a"></i>Kopuk</span><span><i class="key" style="background:#a23a60"></i>Arızalı</span><span><i class="key" style="background:#233e78"></i>Sink</span></div>
+<p class="detail"><label><input type="checkbox" id="links" checked> İletişim kenarları</label> · <label><input type="checkbox" id="coverage" checked> Kapsama katmanı</label><br><span id="coverage-note">Yeşil alan etkin kapsama, bej alan yalnızca geometrik kapsamadır.</span></p></div>
+<div><div class="metrics" id="metrics" aria-live="polite"></div><p class="detail" id="scenario"></p><p class="detail" id="failed"></p></div>
+</div>
+</section>
+<section class="panel chart-panel" data-simulation hidden>
+<div class="row"><h2>Yerleşimleri karşılaştır</h2><label>Ölçüt <select id="metric"></select></label></div>
+<p class="detail" id="chart-context"></p>
+<svg class="chart" id="chart" viewBox="0 0 760 310" role="img" aria-label="İletişim yarıçapına göre yerleşim karşılaştırması"></svg>
+<div class="legend" id="chart-legend"></div><details><summary>Seçili yarıçaptaki değerler</summary><div class="tablewrap"><table><thead><tr><th>Yerleşim</th><th>Ortalama</th><th>%95 güven aralığı</th></tr></thead><tbody id="chart-values"></tbody></table></div></details>
+</section>
+<section class="panel" data-simulation hidden><h2>Arızasız kritik iletişim yarıçapı</h2><p class="detail">Her yöntem için 100 temel yerleşim. Kritik eşik, sink dahil minimum kapsayan ağacın en uzun kenarıdır.</p>
+<div class="tablewrap"><table><thead><tr><th>Yerleşim</th><th>Ort. (m)</th><th>SS (m)</th><th>Min (m)</th><th>Maks (m)</th><th>16 m tam erişim</th><th>20 m</th><th>28 m</th></tr></thead><tbody id="critical"></tbody></table></div></section>
+</main>
+<script id="data" type="application/json">__DATA__</script><script>__APP__</script>
+</html>

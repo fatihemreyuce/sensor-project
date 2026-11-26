@@ -1,0 +1,14 @@
+{
+  "raw_rows": 352000,
+  "rc28_rows_verified": 32000,
+  "baseline_mst_graph_matches": 1200,
+  "coverage_rows_verified": 352000,
+  "unchanged_sha256": {
+    "veri/ariza_v3/referans.json": "cae0728d449e4562de1940b78a84dcd9dc5998e66c1133cf0bdd39fac4ffadcb",
+    "veri/ariza_v3/ham_ariza_sonuclari.csv": "cc7cc2fbd39865accf94481525fabc270d4be44ab0966c48967cfec7df888609",
+    "veri/ariza_v3/bootstrap_agirliklari.npy": "7224f32a7e448ca8971bef18f96fba08b03a3bf9333aec43466d7f0d157294f8",
+    "veri/ham_sonuclar.csv": "296e61160b037071b8767b0299bf63511cd79763e3be33819a7352f76a800560",
+    "veri/deneyler.json": "b0f2a65a4b4500c2ae3fa84e1bae3d1913ceb6d76563af5dff16bc2a2f653e29",
+    "rapor/yerlesim_karsilastirmasi_ve_ariza_dayanikliligi_v4.pdf": "f36b1465cf158b12968bc0e05a601c11f94f9db858b351bf1537fe64f45786db"
+  }
+}

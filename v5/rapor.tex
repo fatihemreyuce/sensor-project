@@ -1,0 +1,140 @@
+% !TeX program = pdflatex
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=23mm]{geometry}
+\usepackage{amsmath,graphicx,booktabs}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\figurename}{Şekil}
+\renewcommand{\tablename}{Tablo}
+\renewcommand{\topfraction}{.90}
+\renewcommand{\bottomfraction}{.90}
+\renewcommand{\textfraction}{.05}
+\renewcommand{\floatpagefraction}{.75}
+\title{Sensör ağlarında iletişim yarıçapı ve arıza dayanıklılığı\\[3pt]\large v5 duyarlılık analizi}
+\author{Fatih Emre}
+\date{26 Kasım 2026}
+\newcommand{\plot}[3]{%
+  \begin{figure}[!htbp]\centering
+  \includegraphics[width=#1\linewidth]{grafikler/#2.pdf}
+  \caption{#3}
+  \end{figure}}
+\begin{document}
+\maketitle
+
+\section{Amaç ve deney protokolü}
+v4'te temel iletişim yarıçapı \(r_c=28\) m idi. Bu yarıçapta düzenli yerleşimlerin çoğunda tüm çalışan sensörler sink'e eriştiği için arıza etkisi ağırlıklı olarak fiziksel kapsama kaybı şeklinde görülüyordu. v5, aynı arıza kayıtlarında çalışan sensörlerin kapsadığı alan ile sink'e erişebilen sensörlerin kapsadığı alanı ayrı ölçerek yarıçapın etkisini inceler.
+
+Alan \(100\times100\) m, sink \((50,50)\), sensör sayısı 50 ve algılama yarıçapı 12 m'dir. Kapsama, 0,5 m adımlı \(200\times200\) ızgarada hücre merkezleri üzerinden hesaplandı. Sink algılama alanı üretmez ve bu deneylerde çalışır.
+
+Her yöntem için seed 0--99 arasındaki 100 temel yerleşim kullanıldı. Rastgele arızada \(p\in\{0{,}05;0{,}10;0{,}20\}\) başına 10 kayıtlı tekrar korundu. Bölgesel arızada \(R_f\in\{15,25\}\) m ve \(\{25;37{,}5;50;62{,}5;75\}^2\) üzerindeki 25 kayıtlı merkez korundu. Her arıza kaydı için aynı sensör kimlikleri çıkarıldı ve
+\[
+ r_c\in\{12;12{,}5;13;13{,}5;14;16;18;20;22;24;28\}\ \mathrm{m}
+\]
+değerlerinde çalışan sensörler ve sink üzerinde \(\lVert x_i-x_j\rVert_2\le r_c\) kuralıyla graf oluşturuldu. Eşit uzaklıklarda kayan nokta yuvarlamasını dengelemek için \(10^{-9}\) m tolerans uygulandı. 32\,000 arıza kaydı için 352\,000 değerlendirme yapıldı. \(28\) m temel koşul, diğer değerler duyarlılık koşullarıdır. v4'teki ayrı sink arızası deneyi bu analizin kapsamı dışındadır.
+
+\subsection{Yerleşim tanımları}
+\textbf{Yaklaşık kare.} Kanonik düzende altı satır yedi sensörlü, orta satır sekiz sensörlüdür. Yatay ve düşey adım 12,5 m'dir. Yedi sensörlü satırlar \(x=12{,}5\) m'den, sekiz sensörlü orta satır 6,25 m sola kaydırılarak \(x=6{,}25\) m'den başlar. Önceki \(5\times10\) önerisinde beş satırda onar sensör vardı.
+
+\textbf{Üçgensel kafes (triangular lattice).} Önceki altıgen ızgara adı aynı nokta düzenine gönderme yapıyordu. Kanonik düzen, \(d=12{,}5\) m yatay ve \(\sqrt{3}d/2\) düşey aralıklı yedi satırdan oluşur. Tek indeksli satırlar \(d/2=6{,}25\) m şaşırtılır. Nokta kümesi bir bütün olarak merkezlenir.
+
+\textbf{Vogel.} \(i=0,\ldots,49\) için \(r_i=c\sqrt{i+\tfrac12}\), \(c=\sqrt{50}\approx7{,}071\ \mathrm{m}\) ve \(\theta_i=i\pi(3-\sqrt{5})\). Koordinatlar \((50+r_i\cos\theta_i,50+r_i\sin\theta_i)\) ve en büyük kanonik yarıçap \(\sqrt{50\cdot49{,}5}\approx49{,}75\) m'dir. Duyarlılık deneyleri kayıtlı temel konfigürasyonları kullanır.
+
+\clearpage
+\section{Kritik iletişim yarıçapı}
+Her temel konfigürasyon için 51 düğümlü tam Öklid grafı kuruldu. Minimum kapsayan ağacın (MST) en uzun kenarı \(r_c^\star\) olarak kaydedildi. Bu eşikte graf MST'nin tüm kenarlarını içerir. Daha küçük bir yarıçapta graf bağlı olsaydı, MST'nin en uzun kenarı kaldırıldığında oluşan kesitten geçen daha kısa bir kenar bulunur ve MST ağırlığı düşürülebilirdi.
+\begin{table}[htbp]\centering
+\small
+\begin{tabular}{lrrrrrrr}
+\toprule
+& \multicolumn{4}{c}{Kritik yarıçap (m)} & \multicolumn{3}{c}{Tam erişim (100'de)}\\
+Yöntem & Ort. & SS & Min & Maks & 16 m & 20 m & 28 m\\
+\midrule
+\input{grafikler/kritik_tablo.tex}
+\end{tabular}
+\caption{100 temel yerleşim üzerinden ortalama, örneklem standart sapması (SS), uç değerler ve tam erişim sayıları.}
+\end{table}
+
+Dört ortalama e-postadaki kontrol değerlerine iki ondalık düzeyinde uyar. Her düzenli yöntemin 100 yerleşimi 16 m'de tam erişime ulaşır. Rastgele yerleşimin geçiş bölgesi daha geniştir. MST eşiği, doğrudan graf değerlendirmesi ve saklanan tam erişim bilgisi 1\,200 karşılaştırmanın tamamında eşleşmiştir.
+\plot{.91}{kritik_rc}{Ampirik birikimli kritik yarıçap dağılımı. Kesikli çizgiler 16, 20 ve 28 m'yi gösterir.}
+
+\clearpage
+\enlargethispage{2\baselineskip}
+\section{Arıza ölçütleri ve güven aralıkları}
+\(N_a\) çalışan, \(N_s\) sink'e erişebilen sensör sayısıdır. \(A(X)\), \(X\) kümesindeki sensör disklerinin çalışma alanı içindeki birleşim alanıdır. \(L\) çalışan ve \(S\subseteq L\) sink'e erişebilen sensör kümesidir.
+\[
+\begin{aligned}
+C_{\mathrm{area}}&=100\,A(L)/10000,& C_{\mathrm{eff}}&=100\,A(S)/10000,\\
+R_{\mathrm{sink}}&=100\,N_s/50,& R_{\mathrm{alive}}&=100\,N_s/N_a,\\
+\Delta C&=C_{\mathrm{area}}-C_{\mathrm{eff}}. &&
+\end{aligned}
+\]
+\(\Delta C\) yüzde puandır. Tam sink erişimi olayı \(N_s=N_a>0\) ile tanımlandı. En büyük bileşenin boyutu ve bileşen sayısı sink dahil düğümler üzerinden hesaplandı. Kesme düğümü (articulation point), çıkarılması bileşen sayısını artıran düğümdür. Toplam ve sensör alt kümesi ayrı verildi. Sink için kritik sensör, çıkarıldığında en az bir başka sensörün mevcut sink erişimini yitirdiği sensördür. Ortalama minimum hop, erişebilen çalışan sensörlerin sink'e en kısa yollarındaki kenar sayılarının ortalamasıdır. \(N_s=0\) ise hop ortalaması ve \(N_a=0\) ise \(R_{\mathrm{alive}}\) tanımsızdır.
+
+Her nokta için saklanan 10\,000 bootstrap örneklemesindeki 100 yerleşim bloğu kullanıldı. Tekrarlar ve hasar merkezleri kendi temel yerleşimiyle birlikte örneklendi. Her çekimde ağırlıklı geçerli ölçüm toplamı ağırlıklı geçerli deneme sayısına bölündü. Gölgeli bantlar noktasal yüzde 95 persentil aralıklarıdır. Bölgesel çıkarım sabit merkez ızgarasına koşulludur.
+
+\section{Arıza sonuçları ve v4 karşılaştırması}
+Ortak ölçütlerde 28 m'deki 32\,000 kayıt, v4'ün kullandığı sensör arızası sonuçlarıyla eşleşti. Her denemede \(C_{\mathrm{area}}\) 11 yarıçap boyunca sabit kaldı. Yarıçap düşürülürken \(C_{\mathrm{eff}}\)'de görülen ilave azalma sink erişimindeki değişimden gelir. Tam erişim oranı bir tek erişilemeyen sensörde bile düşebilir. Bu sensörün kapsaması diğer erişilebilir disklerle büyük ölçüde örtüşüyorsa \(\Delta C\) küçük kalabilir.
+\begin{table}[htbp]\centering
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrrrrr}
+\toprule
+& & \multicolumn{2}{c}{\(\Delta C\) (yp)} & \multicolumn{2}{c}{\(C_{\mathrm{eff}}\) (\%)} & \multicolumn{2}{c}{Tam erişim (\%)}\\
+Yöntem & Arıza & 16 m & 28 m & 16 m & 28 m & 16 m & 28 m\\
+\midrule
+\input{grafikler/ariza_tablo.tex}
+\end{tabular}
+\caption{Rastgele arızada \(p=0{,}20\), bölgesel arızada \(R_f=25\) m için ortalamalar. yp, yüzde puandır.}
+\end{table}
+
+\input{grafikler/bulgular.tex}
+\clearpage
+\plot{1}{delta_C_pp}{Geometrik kapsama ile etkin kapsama arasındaki fark.}
+\plot{1}{C_eff_pct}{Sink'e erişen sensörlerin etkin kapsaması.}
+\clearpage
+\plot{1}{fully_connected_alive}{Tüm çalışan sensörlerin sink'e eriştiği denemelerin oranı.}
+\plot{1}{R_sink_pct}{Sink'e erişen sensörlerin başlangıçtaki 50 sensöre oranı.}
+\clearpage
+
+\section{Sınırları dolduran üçgensel kafes kontrolü}
+Sekiz satırda sırasıyla \(6,6,7,6,6,6,7,6\) sensör kullanıldı. \(d=16\) m ve \(h=\sqrt{3}d/2\approx13{,}86\) m için
+\[
+(x_{i,j},y_j)=\bigl(2+d(i+(j\bmod2)/2),\ 50+(j-3{,}5)h\bigr),
+\qquad 0\le j\le7,\quad 0\le i<n_j.
+\]
+Satırlar belirtilen sayıda soldan sağa dolduruldu. Tüm noktalar \([0,100]^2\) içinde doğrulandı ve kırpma veya eksen ölçeklemesi uygulanmadı. Nokta aralıkları eşkenar üçgen geometrisini korur. Mevcut kanonik kafes ve yeni kontrol, aynı sink ve algılama kuralıyla değerlendirildi.
+\begin{table}[htbp]\centering
+\begin{tabular}{lrrr}
+\toprule
+Düzen & \(C_{\mathrm{area}}\) (\%) & \(r_c^\star\) (m) & Düşey yayılım (m)\\
+\midrule
+\input{grafikler/kontrol_tablo.tex}
+\end{tabular}
+\caption{Tekil konfigürasyon karşılaştırması. İki kafes için 50'şer koordinat CSV dosyasındadır.}
+\end{table}
+
+Kontrolün düşey yayılımı yaklaşık 65 m'den 97 m'ye, geometrik kapsaması 82,87\%'den 99,13\%'e çıktı. 16,26 yüzde puanlık kazanımla birlikte kritik yarıçap 12,50 m'den 16,00 m'ye yükseldi. Satır sayısı ve düğüm aralığı da birlikte değiştiği için 16,26 puan, geometri değişikliklerinin ortak etkisidir. Bu tekil kontrolün arıza dayanıklılığı ayrı değerlendirme gerektirir.
+\plot{.97}{kontrol}{İki üçgensel kafesin koordinatları ve 12 m algılama diskleri. Yıldız sink'i gösterir.}
+
+\section{Yeniden üretim ve model sınırları}
+Deney ayarları \texttt{protokol.json}, sıkıştırılmış ham arıza ölçümleri \texttt{ham\_ariza.csv.gz}, küme-bootstrap özetleri \texttt{ariza\_ozet.csv} ve giriş SHA-256 değerleri \texttt{dogrulama.json} dosyasındadır. Sentetik graf ikili uzaklık eşiği kullanır. Paket kaybı, enerji, sinyal zayıflaması ve fiziksel gecikme bu modelin kapsamı dışındadır.
+
+\clearpage
+\section{Ek ölçüt eğrileri}
+\plot{1}{R_alive_pct}{Sink'e erişenlerin çalışan sensörlere oranı.}
+\plot{1}{C_area_pct}{Çalışan sensörlerin geometrik kapsaması.}
+\clearpage
+\plot{1}{component_count}{Bağlı bileşen sayısı.}
+\plot{1}{largest_component}{En büyük bağlı bileşendeki düğüm sayısı.}
+\clearpage
+\plot{1}{articulation_count}{Sensörler ve sink dahil kesme düğümü sayısı.}
+\plot{1}{articulation_sensor_count}{Kesme düğümü olan sensör sayısı.}
+\clearpage
+\plot{1}{sink_critical_sensor_count}{Sink erişimi için kritik sensör sayısı.}
+\plot{1}{mean_hops}{Erişebilen sensörlerde ortalama minimum hop. Düşük yarıçapta bu ortalamanın örneklemi daralabilir.}
+\end{document}

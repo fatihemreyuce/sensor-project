@@ -1,0 +1,7 @@
+__pycache__/
+*.aux
+*.log
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.pdfsync
