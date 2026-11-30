@@ -1,0 +1,18 @@
+{
+  "kaynak": "https://db.csail.mit.edu/labdata/",
+  "esikler": [0.01, 0.05, 0.1, 0.2, 0.3, 0.5, 0.7, 0.9, 1.0],
+  "disk_yaricaplari_m": [2, 4, 6, 8, 10, 12, 15, 20, 25, 28, 35, 50],
+  "dugumler": "1–54; kayıtlı öz döngüler matriste korunur, tüm graf ölçümlerinde dışarıda",
+  "esik_kurali": "Sonlu ve kayıtlı P_ij >= tau; IEEE-754 binary64, mutlak ve bağıl tolerans 0. Tam 0.20 denetimi kaynak metninin Decimal değeriyle yapılır. Nihai eşik seçilmez.",
+  "esik_mutlak_tolerans": 0,
+  "esik_bagil_tolerans": 0,
+  "sink_grafi": "54 sensörün yönlü grafına yalnızca ölçülmüş i -> 0 kayıtları eklenir. Eksik 0 -> 31 kaydı ayrı tutulur.",
+  "ana_grafa_dahil_sink": null,
+  "kaynakta_dogrulanan_toplayici": {
+    "id": 0,
+    "koordinat_m": null,
+    "kanit": "https://db.csail.mit.edu/madden/html/task-ewsn05.pdf",
+    "bolum": "IV-A, The Lab Deployment"
+  },
+  "algilama_yaricapi_m": null
+}

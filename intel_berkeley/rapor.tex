@@ -1,0 +1,171 @@
+% !TeX program = pdflatex
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,booktabs,graphicx}
+\usepackage[a4paper,margin=23mm]{geometry}
+\newcommand{\href}[2]{\leavevmode
+  \pdfstartlink attr{/Border [0 0 0]} user{/Subtype /Link /A << /S /URI /URI (#1) >>}%
+  \mbox{\underline{#2}}\pdfendlink}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\renewcommand{\figurename}{Şekil}
+\renewcommand{\tablename}{Tablo}
+\renewcommand{\refname}{Kaynaklar}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\topfraction}{.90}
+\renewcommand{\bottomfraction}{.85}
+\renewcommand{\textfraction}{.06}
+\title{Intel Berkeley sensör ağı\\\large İlk aşama veri denetimi ve yönlü bağlantısallık}
+\author{Fatih Emre Yüce}
+\date{30 Kasım 2026}
+\begin{document}
+\maketitle
+\enlargethispage{3\baselineskip}
+
+\section{Araştırma sorusu ve kapsam}
+Mesafeye dayalı birim disk grafı, gerçek bir kablosuz sensör ağının iletişim topolojisini ne ölçüde temsil eder? Bu ilk aşamada Intel Berkeley Research Lab'in ölçülmüş, yönlü iletişim olasılıkları ile aynı sensör koordinatlarına kurulan simetrik birim disk grafı karşılaştırıldı. Öncelik ham veri denetimi, yönlü graf ve eşik duyarlılığıdır. Bu revizyonda sink'e topolojik erişim de incelendi. Arıza ve kapsama deneyleri sonraki aşamaya bırakıldı.
+
+\textbf{Başlıca bulgu.} Ölçülmüş olasılık uzaklıkla genellikle azalır (Spearman \(\rho=-0{,}711\)), ancak aynı uzaklıktaki iki yön farklı olasılık taşıyabilir. \(\tau=0{,}20\) eşiğinde gerçek grafın 626 kenarı vardır. Bu eşikte 12 m'lik geometrik disk 422 ölçülmüş kenarı yakalarken 148 ek kenar öngörür ve 204 ölçülmüş kenarı kaçırır.
+
+\section{Kaynaklar ve veri denetimi}
+Resmî Intel Lab Data sayfasından sensör konumları, sıkıştırılmış okuma günlüğü, zaman üzerinden ortalanmış bağlantı kayıtları ve laboratuvar planı indirildi \cite{intel}. Ham dosyalar olduğu gibi saklandı. Kaynak adresi, bayt uzunluğu ve SHA-256 özeti her dosya için denetim JSON'unda kayıtlıdır.
+
+\begin{table}[htbp]\centering
+\begin{tabular}{lr}
+\toprule
+Denetim & Sayı\\
+\midrule
+Konum kimliği ve benzersiz konum & 54\\
+Ölçüm dosyası satırları & 2\,313\,682\\
+Sekiz alanı ve sayısal ölçümleri ayrıştırılabilen satırlar & 2\,219\,803\\
+İndeks alanı eksik veya ayrıştırılamayan satırlar & 526\\
+Tekrarlanan mote--epoch kaydı & 113\,610\\
+Geçerli, benzersiz yönlü olasılık kaydı (tüm kimlikler) & 2\,970\\
+1--54 arası farklı sensörlerin yönlü çiftleri & 2\,862\\
+\bottomrule
+\end{tabular}
+\caption{Ham kaynakların satır ve kimlik denetimi.}
+\end{table}
+
+İlk ve son ayrıştırılabilir zaman damgaları 28 Şubat 2004 00:58:46.002832 ve 5 Nisan 2004 11:02:32.715337'dir. Kaynak zaman dilimi bildirmiyor. 1--54 aralığındaki her kimlik için ayrıştırılabilir okuma vardır. 55, 56, 57, 58, 6485, 33117 ve 65407 gibi indeksler de günlükte görülür. Ana grafın düğüm listesi konum dosyasından belirlenir.
+
+Tam biçimli sınıfa girmeyen 93\,879 satır iki ayrık gruptur. 526 satır yalnızca üç alan içerir. Şemanın dördüncü indeks alanı olan mote kimliği ayrıştırılamaz. Diğer 93\,353 satırda dört indeks alanı ayrıştırılabilir, ancak 373 satır beş, 4 satır altı ve 92\,976 satır yedi alanlıdır. Bu satırlar sekiz alanlı ölçüm kaydı sınıfına girmez. Boşluk ayrımlı biçim, özgün satırda hangi ölçüm alanının eksildiğini güvenle belirlemeye yetmez. 299\,084 nem değeri yüzde 0--100 aralığı dışındadır.
+
+\clearpage
+\subsection{Yinelenen ölçüm anahtarları}
+Ayrıştırılabilen satırlar tarih ve saat anahtara katılmadan \((\mathrm{mote\ ID},\mathrm{epoch})\) ile gruplandı. Tekrar içeren \textbf{113\,557 benzersiz anahtarda 227\,167 satır} vardır. Her grubun ilk satırı sayım dışı bırakıldığında \(\sum_g(n_g-1)=113\,610\) fazla satır elde edilir. Bu kapsam, ham ölçüm dosyasındaki ayrıştırılabilir tüm kimlikleri içerir. Bayt düzeyinde eşit satır bulunmadı.
+
+Tekrarlı anahtarların tamamında zaman damgası farklıdır. Sayısal ölçüm dizisi 5 grupta aynı, 113\,552 grupta farklıdır. Farklı grupların 107\,908'inde en az iki eksiksiz dört ölçüm dizisi çelişir. Kalan 5\,644 grupta diziler farklıdır, ancak en az iki eksiksiz dizinin çeliştiği gösterilemez. Grup başına sayılar \texttt{tekrar\_gruplari.csv} dosyasındadır.
+
+İlk satırı ayırma, fazla satır sayımının tanımıdır. Hiçbir kayıt silinmedi veya tekilleştirilmedi. Ölçüm günlüğü yönlü iletişim grafına girdi oluşturmaz. İletişim dosyasının ayrı (gönderici, alıcı) anahtarıyla denetiminde 2\,970 geçerli benzersiz kayıt ve sıfır tekrar bulundu. Olasılığı eksik \(0\to31\) satırı ölçülmemiş olarak ayrı saklandı.
+
+\clearpage
+\section{Yerleşim ve olasılık matrisi}
+Konumlar metre cinsindendir. Resmî sayfaya göre başlangıç planın üst sağ köşesidir. Örneğin 2 numaralı sensör, planda 1'in solunda ve üstündedir. Koordinatları sırasıyla \((24{,}5,20)\) ve \((21{,}5,23)\) olduğundan çizimde \(+x\) sola ve \(+y\) aşağı gösterildi. Aralıklar \(x=0{,}5\)--\(40{,}5\) m ve \(y=1\)--\(31\) m'dir. Başlangıca hizalı 10 m kutularda en yüksek sayı, \(20\le x<30\), \(0\le y<10\) bölgesinde beştir. Bu kutu sayımları laboratuvar duvarlarının kapladığı alanı düzeltmez.
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=.72\linewidth]{sonuclar/yerlesim.pdf}
+\caption{54 sensörün gerçek konumu. \((0,0)\) koordinat başlangıcıdır. Sink 0'ın koordinatı bilinmediğinden haritada gösterilmez.}
+\end{figure}
+
+Satırlar gönderici, sütunlar alıcı olan \(54\times54\) matriste 2\,862 farklı sensör çifti yönü de kayıtlıdır. Bunların 457'si açıkça sıfırdır. 54 öz döngü kaydı matriste saklandı ve graf hesaplarında dışarıda bırakıldı. \(1\,431\) sırasız çiftin \(1\,289\)'unda iki yönün ölçülen olasılığı farklıdır. Medyan \(0{,}0432\), üçüncü çeyrek \(0{,}1686\) ve en yüksek sensörler arası olasılık \(0{,}8327\)'dir. Boş matris hücresi kuralı, olası eksiklikleri kayıtlı sıfırdan ayırır.
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=.43\linewidth]{sonuclar/matris.pdf}\hfill
+\includegraphics[width=.52\linewidth]{sonuclar/olasilik_dagilimi.pdf}
+\caption{Yönlü olasılık matrisi ve öz döngüsüz olasılıkların dağılımı. Kesikli çizgi \(\tau=0{,}20\).}
+\end{figure}
+
+\clearpage
+\section{Yönlü graf ve eşik duyarlılığı}
+Graf \(G_\tau=(V,E_\tau)\) için \(V=\{1,\ldots,54\}\), \((i,j)\in E_\tau\) koşulu ise \(i\ne j\), kaydın mevcut olması ve \(P_{ij}\geq\tau\)'dur. Yönlü en kısa yollar atlama sayısıyla ölçülür. Erişilebilirlik paydasında \(54\cdot53=2\,862\) sıralı, farklı sensör çifti bulunur. Zayıf bileşenler yönler göz ardı edilerek, güçlü bileşenler karşılıklı yönlü yollarla bulunur. Giriş ve çıkış dereceleri ile bileşen üyeliği sensör bazında CSV olarak sunulur.
+
+Wang ve arkadaşları \cite{wang} Intel Lab verisinde 52 sensör ve yüzde 20'nin \emph{üzerinde} bir bağlantı kuralı kullanır. Ham ondalık değer denetiminde tam \(0{,}20\) değerinde 0 kayıt bulundu. Eşit değerde dahil edilen kayıt sayısı her iki kural için de 0'dır. 54 sensörlü öz döngüsüz grafta \(P\geq0{,}20\) ve \(P>0{,}20\) kurallarının ikisi de 626 kenar üretir. İşlem binary64 aritmetiğinde, sıfır mutlak ve bağıl toleransla yapılır. Yüzde 20 literatürle kıyas için bir gösterim noktasıdır. Eşik dizisi düşük ve yüksek güvenilirlik koşullarını ve bileşenlerin ayrışmasını gösterecek biçimde seçildi. Tek bir nihai eşik belirlenmedi.
+
+\begin{table}[htbp]\centering
+\begin{tabular}{rrrrrrr}
+\toprule
+\(\tau\) & Kenar & Zayıf sayı & Güçlü sayı & En büyük zayıf & En büyük güçlü & Erişim (\%)\\
+\midrule
+0,01 & 1\,973 & 2 & 2 & 53 & 53 & 96,30\\
+0,05 & 1\,337 & 2 & 2 & 53 & 53 & 96,30\\
+0,10 & 969 & 2 & 2 & 53 & 53 & 96,30\\
+0,20 & 626 & 2 & 2 & 53 & 53 & 96,30\\
+0,30 & 429 & 2 & 2 & 53 & 53 & 96,30\\
+0,50 & 187 & 2 & 8 & 53 & 34 & 69,11\\
+0,70 & 47 & 24 & 43 & 10 & 4 & 3,11\\
+0,90 & 0 & 54 & 54 & 1 & 1 & 0,00\\
+1,00 & 0 & 54 & 54 & 1 & 1 & 0,00\\
+\bottomrule
+\end{tabular}
+\caption{Bütün eşiklerde 54 düğüm korunur. Erişim, yönlü yol bulunan sıralı sensör çiftlerinin oranıdır.}
+\end{table}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{sonuclar/esik_egri.pdf}
+\caption{Eşikle değişen kenar sayısı ve bileşen yapısı.}
+\end{figure}
+
+\(\tau=0{,}20\)'de sensör 5 yalıtılmıştır. Diğer 53 sensöre giden kayıtların tamamı mevcuttur ve açıkça sıfırdır. Gelen 53 kaydın 5'i sıfır, 48'i pozitif ancak eşik altıdır (en çok yüzde 0,3231). Her iki yönde eksik kayıt yoktur. Sensör 5'in \(5\to0\) olasılığı da kayıtlı sıfırdır. Yalıtılmışlık sonucu Wang ve arkadaşlarının gözlemiyle örtüşür \cite{wang}. Diğer 53 sensör tek güçlü bileşen oluşturur. 626 kenarın 122'sinin karşı yönü eşikten geçmez. Bu eşikte zayıf projeksiyonda kesme düğümü yoktur, fakat 16 çıkarıldığında güçlü bileşen sayısı artar. Bu sonuç, yönlü kritik düğüm ile yönsüz kesme düğümü arasındaki farkı gösterir. Çıkarma burada yalnızca graf teorisindeki kesme düğümünü tanımlamak için kullanıldı. \(\tau=0{,}50\)'de en büyük zayıf bileşen 53 sensörde kalırken en büyük güçlü bileşen 34'e ve yönlü erişim yüzde 69,11'e düşer.
+
+\clearpage
+\section{Sink kimliğine ilişkin kanıt}
+Resmî veri sayfası sink kimliğini ve koordinatını belirtmez \cite{intel}. Veri toplama ekibinin \emph{TASK: Sensor Network in a Box} yayınındaki IV-A bölümü, 54 düğümlü laboratuvar dağıtımının veriyi düğüm 0'a yönlendirdiğini bildirir. Şekil 3 ve bölümün rota örneği, anlatımın laboratuvar dağıtımına ait olduğunu destekler \cite{task}.
+
+Ham \texttt{connectivity.txt} dosyasında 1--54 kimliklerinden 0'a giden 54 kayıt bulunur, bunların 53'ü pozitiftir. Ayrıca 0'dan 31'e olasılığı eksik bir satır vardır. Düğüm 0 için konum kaydı veya sayısal çıkış olasılığı bulunmadı. Kimliği kaynakla desteklenen veri toplayıcının koordinatını tahmin etmedik. Wang ve arkadaşlarının 1 numaralı sensörü baz istasyonu kabulü kendi deney tasarımıdır \cite{wang}. Sensörler arası referans grafı 1--54 düğümlerini korur. Sink analizinde bu grafa yalnızca kaydedilmiş \(i\to0\) bağlantıları eklenir. \texttt{sink\_dahil\_ag.graphml} dosyasında düğüm 0'ın koordinatları bilinmiyor olarak işaretlidir. \(0\to31\) satırı olasılığı ölçülmemiş olarak kaydedildi ve grafa eklenmedi.
+
+\section{Sink'e topolojik erişim}
+Eşikli graf ters çevrilerek 0'dan en kısa yönlü hop uzaklıkları hesaplandı. Doğrudan erişenler bir atlamalıdır. Çok atlamalı sütun yalnızca en kısa yolu en az iki atlama olan sensörleri sayar. Yönlü çift erişiminin paydası \(54\cdot53\), sink erişiminin paydası 54'tür.
+
+\input{sonuclar/sink_tablo.tex}
+
+Her sensör \(i\) için maximin değer, \(i\to0\) yollarının en küçük kenar olasılığının alabileceği en büyük değerdir. Ters grafta öncelik kuyruğuyla hesaplandı. Değerler ve birer tanık yol \texttt{sink\_maximin.csv} dosyasındadır. Sensör 5'in maximin değeri sıfırdır. Sıfır ağırlıklı kayıt içeren matematiksel bir yol, pozitif eşikte iletişim olanağı sağlamaz. Yol varlığı aynı anda çalışmayı veya paket teslim garantisini göstermez.
+
+\begin{center}
+\begin{tabular}{lr}
+\toprule
+\(\tau=0{,}50\) örneğinde iki ayrı erişim ölçütü & Değer\\
+\midrule
+Sink'e topolojik erişimi olan sensör & \(53/54\)\\
+54 sensör arasında yönlü yolu olan çift & \(1\,978/2\,862\) (yüzde 69,11)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\clearpage
+
+\section{Geometrik grafla ilk karşılaştırma}
+İki sensör arasındaki Öklid uzaklığı \(d_{ij}\) hesaplandı. Birim disk kuralı \(d_{ij}\leq r_c\) sağlanınca iki yönü de öngörür. Referans sınıfı ölçülmüş \(P_{ij}\geq\tau\)'dur. Karşılaştırma ölçümü olan tüm sıralı çiftlerde yapıldı. \(TP,FP,FN,TN\) sayımları ve \(\mathrm{Jaccard}=TP/(TP+FP+FN)\) her eşik--yarıçap çifti için verildi. Yarıçaplar bu laboratuvar ölçeğini tarayan karşılaştırma noktalarıdır.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.48\linewidth]{sonuclar/mesafe_olasilik.pdf}\hfill
+\includegraphics[width=.48\linewidth]{sonuclar/disk_ortusme.pdf}
+\caption{Uzaklık ile ölçülmüş olasılık ve farklı eşiklerde geometrik grafın ölçülen grafa kenar örtüşmesi.}
+\end{figure}
+
+5'ten 4'e bağlantı 3,61 m mesafede ölçülmüş sıfırdır. Ters yönde ölçüm yaklaşık yüzde 0,32'dir. Buna karşılık 50'den 38'e, 31,05 m mesafede ulaşma olasılığı yüzde 21,84'tür. Bu örnekler uzaklık eğiliminin tek bir bağlantının gücünü belirlemediğini gösterir.
+
+\(\tau=0{,}20\)'de taranan yarıçaplardan 12 m, yüzde 54,52 Jaccard ile en yüksek örneklem içi örtüşmeyi verir. Bu koşulda kesinlik yüzde 74,04, duyarlılık yüzde 67,41'dir. 28 m'de duyarlılık yüzde 98,88'e çıkarken kesinlik yüzde 28,87'ye iner. 12 m'lik geometrik graf 54 sensörü tek bileşende gösterir. Ölçülen eşik grafında ise 5 numaralı sensör ayrıdır. Bu sonuç, kenar benzerliği ile bileşen yapısını birlikte değerlendirmenin önemini gösterir. 12 m burada seçilmiş bir iletişim veya algılama parametresi olarak kullanılmaz.
+
+\clearpage
+\section{Yorum ve yeniden üretim}
+Uzaklık ile olasılık ilişkisinin betimsel katsayısı, yönlü çiftlerin ortak düğümleri nedeniyle bağımsız gözlem testi olarak yorumlanmadı. TASK yayını bu laboratuvarda uzaklığa göre alım oranını daha önce göstermiştir \cite{task}. Birim disk ile ampirik modellerin farklılaşması Cerpa ve arkadaşlarının deneysel çalışmasında da tartışılmıştır \cite{cerpa}. Ghosh ve Das'ın çalışması ise kapsama ve bağlantısallık üzerine bir derlemedir \cite{ghosh}. Etkin kapsamanın \emph{connected coverage} karşılığı daha önce kullanılmıştır \cite{zhang}. Buradaki çalışma, belirli Intel Lab verisinde yön, eşik ve geometrik model farkını nicel olarak belgeleyen bir ilk aşamadır.
+
+Olasılıklar zaman boyunca ortalanmıştır. Eşikli grafta yönlü yol bulunması, paketlerin o yol boyunca aynı zaman diliminde başarıyla teslim edileceğini göstermez. Zamansal korelasyonlar için bu dosyadaki ortalamalar yeterli değildir. Gerçek ağda ölçülmüş algılama yarıçapı bulunmadığı için kapsama hesabı yapılmadı. Sentetik v4 sink arızası ve v5 yarıçap duyarlılığı ile üçgensel kontrol, makale veri paketinde ayrı deneyler olarak korunacaktır.
+
+\texttt{analiz.py} ham dosyaları okuyarak bütün graf ve denetim çıktılarını üretir. Eşikler ve yarıçaplar \texttt{protokol.json}'da, dosya ve sütun tanımları veri sözlüğündedir. Yönlü ağırlıklı GraphML, CSV matris ve senaryo tabloları teslim paketine dahildir.
+
+\textbf{Teşekkür.} Veriyi toplayıp paylaşan Peter Bodik, Wei Hong, Carlos Guestrin, Sam Madden, Mark Paskin ve Romain Thibaux'ya teşekkür ederiz.
+
+\begin{thebibliography}{9}
+\bibitem{intel} S. Madden ve diğerleri. \emph{Intel Lab Data}. 2004. \href{https://db.csail.mit.edu/labdata/labdata.html}{Resmî veri sayfası ve ham dosyalar}.
+\bibitem{task} P. Buonadonna, D. Gay, J. M. Hellerstein, W. Hong ve S. Madden. \emph{TASK: Sensor Network in a Box}. EWSN, 2005. \href{https://db.csail.mit.edu/madden/html/task-ewsn05.pdf}{Yazar nüshası, Bölüm IV-A}.
+\bibitem{wang} L. Wang, Y. Yang, X. Miao, D. Papadias ve Y. Liu. \emph{Algorithms for Local Sensor Synchronization}. ICDE, 2011. \href{https://cse.hkust.edu.hk/~dimitris/PAPERS/ICDE11-LS.pdf}{Yazar nüshası, Bölüm VI-A}.
+\bibitem{cerpa} A. Cerpa, J. L. Wong, L. Kuang, M. Potkonjak ve D. Estrin. \emph{Statistical Model of Lossy Links in Wireless Sensor Networks}. IPSN, 2005. \href{https://doi.org/10.1109/IPSN.2005.1440900}{DOI}.
+\bibitem{ghosh} A. Ghosh ve S. K. Das. \emph{Coverage and connectivity issues in wireless sensor networks: A survey}. Pervasive and Mobile Computing 4, 303--334, 2008. \href{https://doi.org/10.1016/j.pmcj.2008.02.001}{DOI}.
+\bibitem{zhang} C. Zhang, Y. Zhang ve Y. Fang. \emph{A Coverage Inference Protocol for Wireless Sensor Networks}. IEEE Transactions on Mobile Computing 9(6), 850--864, 2010. \href{https://doi.org/10.1109/TMC.2010.29}{DOI}.
+\end{thebibliography}
+\end{document}

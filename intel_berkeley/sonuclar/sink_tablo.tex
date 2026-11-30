@@ -1,0 +1,19 @@
+\begin{table}[!htbp]\centering\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{rrrrrrlp{3.0cm}}
+\toprule
+\(\tau\) & \shortstack{Doğrudan} & \shortstack{Çok\\atlamalı} & \shortstack{Erişe-\\meyen} & \shortstack{Sink\\erişimi} & \shortstack{Sensör\\çiftleri (\%)} & \shortstack{Hop:sensör\\sayısı} & Erişemeyen ID\\
+\midrule
+0,01 & 49 & 4 & 1 & 53/54 & 96,30 & 1:49 2:4 & 5 \\
+0,05 & 48 & 5 & 1 & 53/54 & 96,30 & 1:48 2:4 3:1 & 5 \\
+0,1 & 47 & 6 & 1 & 53/54 & 96,30 & 1:47 2:5 3:1 & 5 \\
+0,2 & 47 & 6 & 1 & 53/54 & 96,30 & 1:47 2:5 3:1 & 5 \\
+0,3 & 45 & 8 & 1 & 53/54 & 96,30 & 1:45 2:7 3:1 & 5 \\
+0,5 & 33 & 20 & 1 & 53/54 & 69,11 & 1:33 2:13 3:4 4:3 & 5 \\
+0,7 & 16 & 6 & 32 & 22/54 & 3,11 & 1:16 2:4 3:1 4:1 & 2, 4--17, 20, 38, 40--54 \\
+0,9 & 0 & 0 & 54 & 0/54 & 0,00 & --- & 1--54 \\
+1,0 & 0 & 0 & 54 & 0/54 & 0,00 & --- & 1--54 \\
+\bottomrule
+\end{tabular}
+\caption{Sink erişimi ve sensörler arası yönlü çift erişimi. Kimlik aralıkları uçları içerir.}
+\end{table}

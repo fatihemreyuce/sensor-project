@@ -1,0 +1,160 @@
+{
+  "source_files": {
+    "mote_locs.txt": {
+      "sha256": "3865c0263110c24c40e3377690cecaa552e0575cf56cdb9f5f8bd17130b6bf04",
+      "bytes": 552,
+      "url": "https://db.csail.mit.edu/labdata/mote_locs.txt"
+    },
+    "connectivity.txt": {
+      "sha256": "267a2bf3fcfb911df7e6746a9aee38bfbdd124caa566e05d2466d8a11666a6d8",
+      "bytes": 82677,
+      "url": "https://db.csail.mit.edu/labdata/connectivity.txt"
+    },
+    "data.txt.gz": {
+      "sha256": "d99288c8f406ca6604d359ceaa0d8adfffa79e7095061a1e27dc4399f48c7225",
+      "bytes": 34422518,
+      "url": "https://db.csail.mit.edu/labdata/data.txt.gz"
+    },
+    "lab.png": {
+      "sha256": "a3027a890af467ca9a5c529e2c61edbf52318aeea11747f2cc95a2e4d1e8baff",
+      "bytes": 76904,
+      "url": "https://db.csail.mit.edu/labdata/lab.png"
+    }
+  },
+  "connectivity": {
+    "valid_unique": 2970,
+    "malformed": [
+      [
+        2918,
+        "0 31"
+      ]
+    ],
+    "duplicates": [],
+    "threshold_020": {
+      "exact_all_measured": 0,
+      "exact_sensor_arcs": 0,
+      "exact_included_ge": 0,
+      "exact_included_gt": 0,
+      "sensor_arcs_ge": 626,
+      "sensor_arcs_gt": 626
+    },
+    "mote_5": {
+      "outgoing": {
+        "expected": 53,
+        "recorded": 53,
+        "missing": 0,
+        "zero": 53,
+        "positive_below_020": 0,
+        "at_least_020": 0,
+        "maximum": 0.0
+      },
+      "incoming": {
+        "expected": 53,
+        "recorded": 53,
+        "missing": 0,
+        "zero": 5,
+        "positive_below_020": 48,
+        "at_least_020": 0,
+        "maximum": 0.0032310177705977385
+      },
+      "to_sink": 0.0
+    },
+    "extra_count": 54,
+    "extra_ids": [
+      0
+    ],
+    "extra_to_0_positive": 53,
+    "known_offdiagonal": 2862,
+    "missing_offdiagonal": 0,
+    "observed_zero_offdiagonal": 457,
+    "measured_self": 54,
+    "asymmetric_unordered": 1289,
+    "spearman": -0.711194977954531,
+    "p_quantiles": [
+      0.0,
+      0.0024305235293032522,
+      0.043176512637096,
+      0.16859979507782183,
+      0.8326612903225806
+    ],
+    "xy_min": [
+      0.5,
+      1.0
+    ],
+    "xy_max": [
+      40.5,
+      31.0
+    ]
+  },
+  "readings": {
+    "counts": {
+      "duplicate_lines": 0,
+      "repeated_mote_epoch": 113610,
+      "invalid_or_missing_index": 526,
+      "complete_numeric_rows": 2219803,
+      "lines": 2313682
+    },
+    "rejection_reasons": {
+      "index_valid_incomplete_5_fields": 373,
+      "index_valid_incomplete_7_fields": 92976,
+      "index_valid_incomplete_6_fields": 4,
+      "fewer_than_four_index_fields": 526
+    },
+    "repeated_keys": {
+      "distinct_groups": 113557,
+      "rows_in_groups": 227167,
+      "excess_rows": 113610,
+      "timestamp_conflicts": 113557,
+      "identical_payload_groups": 5,
+      "differing_payload_groups": 113552,
+      "conflicting_complete_groups": 107908,
+      "differing_without_established_complete_conflict": 5644,
+      "collapsed": false
+    },
+    "column_histogram": {
+      "8": 2219803,
+      "5": 373,
+      "7": 92976,
+      "6": 4,
+      "3": 526
+    },
+    "anomalies": {
+      "humidity_outside_0_100": 299084,
+      "humidity_missing_or_invalid": 373,
+      "light_missing_or_invalid": 377,
+      "voltage_missing_or_invalid": 93353
+    },
+    "numeric_ranges": {
+      "temperature": [
+        -38.4,
+        385.568
+      ],
+      "humidity": [
+        -8983.13,
+        137.512
+      ],
+      "light": [
+        0.0,
+        1847.36
+      ],
+      "voltage": [
+        0.00910083,
+        3.15915
+      ]
+    },
+    "first": "2004-02-28 00:58:46.002832",
+    "last": "2004-04-05 11:02:32.715337",
+    "complete_first": "2004-02-28 00:58:46.002832",
+    "complete_last": "2004-04-05 11:02:32.715337",
+    "outside_mote_rows": {
+      "55": 2851,
+      "56": 2507,
+      "57": 3,
+      "58": 4502,
+      "6485": 1,
+      "33117": 1,
+      "65407": 1
+    },
+    "sensors_without_indexed_readings": []
+  }
+}

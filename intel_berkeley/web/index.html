@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Intel Berkeley · Gerçek ağ simülasyonu</title>
+<style>
+:root{font:16px system-ui,sans-serif;color:#20343a;background:#e6eef6;--line:#cad8e7;--muted:#52676a;--teal:#14685c;--copper:#9a5127}
+*{box-sizing:border-box}body,h1,h2,h3,p,figure,dl,dd{margin:0}header{border-bottom:1px solid var(--line)}
+header>div,main{width:min(1220px,94vw);margin:auto}header>div{padding:2rem 0 1.45rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+h1,h2{font-family:Georgia,serif;letter-spacing:-.025em}h1{font-size:clamp(2rem,4.2vw,3.5rem);line-height:1.06}h2{font-size:1.55rem}h3{font-size:1rem}
+header p,.note,figcaption{color:var(--muted);line-height:1.55}header p{margin-top:.6rem}a{color:var(--teal);text-underline-offset:.18em}.report{border:1px solid #a7bdce;border-radius:5px;padding:.65rem .9rem;background:#f7fbff;font-weight:650;text-decoration:none}
+main{display:grid;grid-template-columns:minmax(0,1fr);gap:1rem;padding:1.2rem 0 2rem}.panel{min-width:0;background:#ffffff;border:1px solid var(--line);border-radius:8px;padding:1.2rem}
+.toolbar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.75rem;margin:1rem 0;padding:.85rem;background:#e8eff7;border-radius:6px}
+label{display:grid;gap:.35rem;font-size:.85rem;font-weight:650}select{width:100%;font:inherit;color:inherit;background:#ffffff;padding:.55rem;border:1px solid #9fb4c8;border-radius:4px}select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #368d78;outline-offset:3px}
+.maps,.comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.maps figure,.comparison article{min-width:0;border:1px solid var(--line);border-radius:6px;padding:.8rem;background:#f4f8fc}
+canvas{display:block;width:100%;height:auto;margin:.6rem 0;background:#fff;border:1px solid #d8e4ee;border-radius:4px}figcaption,.note{font-size:.86rem}.note{margin-top:.65rem}
+dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem;margin:.7rem 0}dl div{padding:.55rem;background:#eaf1f7;border-radius:4px}dt{font-size:.79rem;color:var(--muted)}dd{font-weight:750;font-size:1.12rem;font-variant-numeric:tabular-nums}
+.comparison{margin-top:1rem}.table-wrap{overflow:auto;margin-top:.65rem}table{width:100%;border-collapse:collapse;font-size:.9rem;font-variant-numeric:tabular-nums}th,td{padding:.52rem .6rem;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}th{background:#e8eff7}th:first-child,td:first-child{text-align:left}tr[aria-current=true]{background:#dbeae9;font-weight:700}
+summary{font-weight:650;cursor:pointer}.traffic{display:flex;flex-wrap:wrap;gap:.25rem 1rem;margin:.6rem 0;font-size:.84rem}.traffic b{color:var(--teal)}[hidden]{display:none!important}
+@media(max-width:740px){.maps,.comparison{grid-template-columns:minmax(0,1fr)}.toolbar{grid-template-columns:repeat(2,minmax(0,1fr))}.panel{padding:.85rem}}
+</style>
+</head>
+<body>
+<header><div><div><h1>Intel Berkeley sensör ağı</h1><p>54 gerçek sensör · Ölçülmüş yönlü bağlantılar ve birim disk modeli</p></div><a class="report" href="rapor.pdf">İlk aşama raporu ↗</a></div></header>
+<main>
+<section id="startup" class="panel"><h2>Simülasyonu tarayıcıda açın</h2><p class="note">Arşivi çıkarıp bu HTML dosyasını doğrudan tarayıcınızda açın. Sayfa çevrimdışı çalışır.</p></section>
+<section id="experiment" class="panel" hidden>
+<h2>İki iletişim grafını karşılaştır</h2>
+<div class="toolbar">
+<label>Olasılık eşiği τ<select id="threshold"></select></label>
+<label><span>Disk yarıçapı r<sub>c</sub></span><select id="radius"></select></label>
+<label>Gönderici<select id="sender"></select></label>
+<label>Alıcı<select id="receiver"></select></label>
+</div>
+<div class="maps">
+<figure><h3>Ölçümlere dayalı graf</h3><canvas id="measured" width="600" height="440" role="img" aria-label="Ölçülen yönlü bağlantılar ve seçilen en kısa yol"></canvas><figcaption>Yeşil oklar seçilen göndericiden çıkan kenarları, koyu çizgi en kısa yönlü yolu gösterir.</figcaption></figure>
+<figure><h3>Geometrik birim disk grafı</h3><canvas id="geometric" width="600" height="440" role="img" aria-label="Mesafeye dayalı çift yönlü bağlantılar ve seçilen en kısa yol"></canvas><figcaption>Tek çizgi iki yönü temsil eder. Turuncu çizgiler seçilen göndericinin doğrudan bağlantılarıdır.</figcaption></figure>
+</div>
+<p class="note">(0,0), her iki haritanın üst sağındaki koordinat başlangıcıdır. x sola, y aşağı artar. Koyu halka göndericiyi, kesik halka alıcıyı gösterir.</p>
+<div class="comparison" aria-live="polite">
+<article><h3>Seçilen sensör çifti</h3><div id="pair" class="traffic"></div><p id="paths" class="note"></p></article>
+<article><h3>Kenarların örtüşmesi</h3><dl id="overlap"></dl></article>
+<article><h3>Ölçülen grafın bağlantısallığı</h3><dl id="real-summary"></dl><p id="cuts" class="note"></p></article>
+<article><h3>Geometrik grafın bağlantısallığı</h3><dl id="disk-summary"></dl></article>
+</div>
+</section>
+<section id="sink-panel" class="panel" hidden>
+<h2>Veri toplayıcıya erişim</h2>
+<p class="note">Yalnızca sensörlerden düğüm 0’a doğru ölçülmüş bağlantılar kullanılır. Sink’in koordinatı bilinmiyor. Erişim, eşik grafında yol bulunmasıdır.</p>
+<dl id="sink-summary" aria-live="polite"></dl>
+<p id="sink-hops" class="note"></p>
+<p id="sink-mote" class="note"></p>
+</section>
+<section id="sensitivity" class="panel" hidden><h2>Eşik duyarlılığı</h2><p class="note">Her satır aynı 54 sensörü içerir. Erişim oranı, yönlü yolu bulunan sıralı sensör çiftlerinin payıdır.</p>
+<div class="table-wrap"><table><thead><tr><th>Eşik</th><th>Yönlü kenar</th><th>Zayıf bileşen</th><th>Güçlü bileşen</th><th>En büyük güçlü</th><th>Erişim</th></tr></thead><tbody id="threshold-rows"></tbody></table></div>
+<p class="note">Başlangıçtaki %20 ve 12 m değerleri karşılaştırma örneğidir. Veri toplayıcı 0'ın koordinatı bilinmediği için haritada yalnızca 1–54 numaralı sensörler gösterilir.</p></section>
+</main>
+<script id="data" type="application/json">__DATA__</script>
+<script>__APP__</script>
+</body>
+</html>

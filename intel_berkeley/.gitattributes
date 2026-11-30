@@ -1,0 +1,2 @@
+# Preserve official raw bytes, including line endings and trailing whitespace.
+ham/* binary
