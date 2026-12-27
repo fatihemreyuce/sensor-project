@@ -1,7 +1,6 @@
 """Bölgesel arıza hazırlık paketini üret: CSV'ler, rapor (MD/PDF), görüntüleyici ve ZIP.
 
-Gereken araçlar: pandoc ve Chromium/Chrome (PDF için). Python tarafında yalnızca standart kütüphane
-ve bolgesel_hazirlik.py bağımlılıkları (networkx).
+Gereken araçlar: PdfLaTeX (tikz, booktabs, lmodern) ve networkx.
 """
 import csv
 import json
@@ -17,54 +16,11 @@ import bolgesel_hazirlik as H
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "bolgesel"
 PKG = ROOT.parent / "teslim" / "Intel_Berkeley_Bolgesel_Hazirlik"
-CHROME = next((p for p in (os.environ.get("CHROME"), "/opt/pw-browsers/chromium-1243/chrome-linux64/chrome",
-                           shutil.which("google-chrome"), shutil.which("chromium")) if p and Path(p).exists()), None)
 
 
 def rows(name, base=OUT):
     with (base / name).open(encoding="utf-8", newline="") as stream:
         return list(csv.DictReader(stream))
-
-
-def figures(data):
-    """Bağımlılıksız SVG şekilleri."""
-    X, Y = (lambda x: 552-12*x), (lambda y: 31+12*y)
-    colors = dict(zip(H.RF, ("#2a9d8f", "#5a8f29", "#e9a100", "#d9622b", "#b3261e")))
-    mid = min(data["centers"], key=lambda m: (m["x"]-20.5)**2 + (m["y"]-16)**2)
-    s = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 440" font-family="sans-serif" font-size="11">',
-         '<rect width="620" height="440" fill="#fff"/>']
-    for m in data["centers"]:
-        s.append(f'<circle cx="{X(m["x"]):.1f}" cy="{Y(m["y"]):.1f}" r="1.3" fill="#c0ccd8"/>')
-    for rf in H.RF:
-        s.append(f'<circle cx="{X(mid["x"]):.1f}" cy="{Y(mid["y"]):.1f}" r="{rf*12}" fill="none" stroke="{colors[rf]}" stroke-width="1.6"/>')
-        s.append(f'<text x="{X(mid["x"])+rf*12*0.707+3:.1f}" y="{Y(mid["y"])-rf*12*0.707:.1f}" fill="{colors[rf]}" font-weight="700">R_f={rf} m</text>')
-    for i, x, y in data["nodes"]:
-        s.append(f'<circle cx="{X(x):.1f}" cy="{Y(y):.1f}" r="4.5" fill="#14685c"/>')
-        s.append(f'<text x="{X(x):.1f}" y="{Y(y)-7:.1f}" text-anchor="middle" fill="#223a4b" font-size="9">{i}</text>')
-    s.append(f'<circle cx="{X(mid["x"]):.1f}" cy="{Y(mid["y"]):.1f}" r="4" fill="#b3261e"/>')
-    s.append('<text x="10" y="432" fill="#52676a">Gri noktalar: 588 merkez · yeşil: sensörler · kırmızı nokta: örnek merkez · (0,0) sağ üst, x sola, y aşağı artar</text></svg>')
-    (OUT / "sekil_yerlesim.svg").write_text("\n".join(s), encoding="utf-8")
-
-    summary = data["radius"]
-    w, h, left = 620, 270, 70
-    sx = lambda v: left + v*(w-left-30)/28
-    s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" font-family="sans-serif" font-size="11">',
-         f'<rect width="{w}" height="{h}" fill="#fff"/>']
-    for v in range(0, 29, 4):
-        s.append(f'<line x1="{sx(v):.1f}" y1="20" x2="{sx(v):.1f}" y2="215" stroke="#e1e8ef"/>')
-        s.append(f'<text x="{sx(v):.1f}" y="232" text-anchor="middle" fill="#52676a">{v}</text>')
-    s.append(f'<line x1="{sx(27):.1f}" y1="20" x2="{sx(27):.1f}" y2="215" stroke="#b3261e" stroke-dasharray="4 3"/>')
-    s.append(f'<text x="{sx(27)-4:.1f}" y="16" text-anchor="end" fill="#b3261e">sensörlerin yarısı (27)</text>')
-    for k, r in enumerate(summary):
-        y = 45 + k*36
-        lo, med, mean, hi = (float(r[c]) for c in ("min_failed", "median_failed", "mean_failed", "max_failed"))
-        s.append(f'<text x="{left-10}" y="{y+4}" text-anchor="end" fill="#223a4b" font-weight="700">R_f = {r["R_f_m"]} m</text>')
-        s.append(f'<line x1="{sx(lo):.1f}" y1="{y}" x2="{sx(hi):.1f}" y2="{y}" stroke="{colors[int(r["R_f_m"])]}" stroke-width="5" stroke-linecap="round" opacity=".55"/>')
-        s.append(f'<rect x="{sx(med)-4:.1f}" y="{y-8}" width="8" height="16" fill="#223a4b"/>')
-        s.append(f'<circle cx="{sx(mean):.1f}" cy="{y}" r="4" fill="#fff" stroke="#223a4b" stroke-width="1.6"/>')
-        s.append(f'<text x="{sx(hi)+8:.1f}" y="{y+4}" fill="#52676a">{int(lo)}–{int(hi)}</text>')
-    s.append(f'<text x="{(left+w-30)/2:.1f}" y="252" text-anchor="middle" fill="#52676a">Arıza bölgesinde kalan sensör sayısı (çizgi: en az–en çok, dolu kutu: ortanca, halka: ortalama)</text></svg>')
-    (OUT / "sekil_etki.svg").write_text("\n".join(s), encoding="utf-8")
 
 
 def viewer_data():
@@ -93,35 +49,21 @@ def viewer(data):
     (OUT / "simulasyon.html").write_text(html, encoding="utf-8")
 
 
-CSS = """@page{size:A4;margin:18mm 16mm}
-body{font:10.5pt/1.5 'DejaVu Sans',Arial,sans-serif;color:#1f2d33;max-width:none;margin:0}
-h1{font-size:19pt;line-height:1.2;margin:0 0 .6em;color:#14464a}h2{font-size:13pt;margin:1.4em 0 .4em;color:#14464a;border-bottom:1px solid #cad8e7;padding-bottom:.15em}
-table{border-collapse:collapse;width:100%;font-size:9pt;margin:.7em 0;break-inside:avoid}th,td{border-bottom:1px solid #d5dfe8;padding:.3em .45em;text-align:right}
-th{background:#eaf1f7}th:first-child,td:first-child{text-align:left}img{max-width:100%;break-inside:avoid;margin:.5em 0}
-figure{margin:.8em 0;break-inside:avoid}figcaption{font-size:9pt;color:#52676a}code{font-size:9pt}li{margin:.25em 0}
-"""
-
-
 def report_pdf():
-    css = Path(tempfile.mkdtemp()) / "rapor.css"
-    css.write_text(CSS, encoding="utf-8")
-    html = OUT / "rapor_hazirlik.html"
-    subprocess.run(["pandoc", str(OUT / "rapor_hazirlik.md"), "-f", "gfm", "-t", "html5", "-s", "--embed-resources",
-                    "--metadata", "pagetitle=Bölgesel arıza çalışması — hazırlık raporu", "--metadata", "lang=tr",
-                    "-c", str(css), "-o", str(html)], check=True, cwd=OUT)
-    if not CHROME:
-        raise SystemExit("PDF için Chrome/Chromium bulunamadı")
-    subprocess.run([CHROME, "--headless", "--no-sandbox", "--disable-gpu", "--no-pdf-header-footer",
-                    f"--print-to-pdf={OUT / 'rapor_hazirlik.pdf'}", html.as_uri()], check=True,
-                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    html.unlink()
+    import bolgesel_latex
+    bolgesel_latex.write_report()
+    for _ in range(2):
+        subprocess.run(["pdflatex", "--interaction=nonstopmode", "--halt-on-error", "rapor_hazirlik.tex"],
+                       cwd=OUT, check=True, stdout=subprocess.DEVNULL)
+    for ext in ("aux", "log", "out"):
+        (OUT / f"rapor_hazirlik.{ext}").unlink(missing_ok=True)
 
 
 README = """# Intel Berkeley · Bölgesel arıza hazırlığı
 
 Hocaya iletilecek ilk üç adımın çıktıları. Arıza sonrası dayanıklılık simülasyonu bu pakette yoktur.
 
-- `rapor_hazirlik.pdf` / `rapor_hazirlik.md`: kısa hazırlık raporu.
+- `rapor_hazirlik.pdf`: kısa hazırlık raporu. `rapor_hazirlik.tex` TeXstudio'da PdfLaTeX ile derlenir; `sekil_*.tex` dosyaları aynı klasörde kalmalıdır.
 - `simulasyon.html`: çevrimdışı görüntüleyici. Tarayıcıda açın. Merkezi ve yarıçapı seçerek etkilenen sensörleri, arıza öncesi referans ölçütleri ve yarıçap özetini görürsünüz.
 - `csv/`: tüm tablolar.
   - `referans_olculmus_graf.csv`, `referans_disk_graf.csv`: arıza öncesi bağlantısallık ölçütleri.
@@ -130,14 +72,13 @@ Hocaya iletilecek ilk üç adımın çıktıları. Arıza sonrası dayanıklıl�
   - `benzersiz_kumeler.csv`: 1375 farklı arızalı sensör kümesi ve hangi senaryolarca paylaşıldığı.
   - `yaricap_etki_ozeti.csv`, `sensor_maruziyet.csv`, `protokol.json`.
 - `kod/`: üretim betikleri. `python bolgesel_hazirlik.py` tabloları, `python bolgesel_paketle.py` bu paketi yeniden üretir
-  (`intel_berkeley/` klasöründen çalıştırın; ham veri `ham/` altında olmalı; networkx, pandoc ve Chrome gerekir).
+  (`intel_berkeley/` klasöründen çalıştırın; ham veri `ham/` altında olmalı; networkx ve PdfLaTeX gerekir).
 """
 
 
 def main():
     H.main()
     data = viewer_data()
-    figures(data)
     viewer(data)
     report_pdf()
     if PKG.exists():
@@ -147,7 +88,7 @@ def main():
     for p in OUT.glob("*.csv"):
         shutil.copy2(p, PKG / "csv" / p.name)
     shutil.copy2(OUT / "protokol.json", PKG / "csv" / "protokol.json")
-    for name in ("rapor_hazirlik.pdf", "rapor_hazirlik.md", "simulasyon.html", "sekil_yerlesim.svg", "sekil_etki.svg"):
+    for name in ("rapor_hazirlik.pdf", "rapor_hazirlik.tex", "sekil_yerlesim.tex", "sekil_etki.tex", "simulasyon.html"):
         shutil.copy2(OUT / name, PKG / name)
     for name in ("bolgesel_hazirlik.py", "bolgesel_paketle.py"):
         shutil.copy2(ROOT / name, PKG / "kod" / name)

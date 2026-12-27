@@ -1,0 +1,140 @@
+% !TeX program = pdflatex
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,booktabs,graphicx,tikz}
+\usepackage[a4paper,margin=23mm]{geometry}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\renewcommand{\figurename}{Şekil}
+\renewcommand{\tablename}{Tablo}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\topfraction}{.90}
+\renewcommand{\bottomfraction}{.85}
+\renewcommand{\textfraction}{.06}
+\newcommand{\dosya}[1]{\texttt{\detokenize{#1}}}
+\title{Intel Berkeley sensör ağı\\\large Bölgesel arıza çalışması: hazırlık aşaması}
+\author{Fatih Emre Yüce}
+\date{Aralık 2026}
+\begin{document}
+\maketitle
+
+\section{Kapsam}
+Bu rapor, bölgesel arızalar altında ağ dayanıklılığını incelemeden önce istenen üç hazırlık adımını özetler: iki başlangıç ağının kurulması ve arıza öncesi ölçütlerinin kaydı, arıza yarıçaplarının incelenmesi ve arıza merkezi ızgarası ile senaryoların üretilmesi. Arıza sonrası simülasyon bu aşamada çalıştırılmadı. Hesaplamalar tam aritmetikle yapıldı. Eşik karşılaştırmaları \texttt{Decimal}, geometrik karşılaştırmalar \texttt{Fraction} ile gerçekleştirildi. Referans ölçütler ilk aşama çıktılarıyla satır satır eşleşti.
+
+\section{Başlangıç ağları}
+İki modelde de aynı 54 sensör kullanıldı. \textbf{Ölçülmüş graf}, ölçülmüş yönlü iletişim olasılıklarından \(P_{ij}\ge\tau\) kuralıyla kurulur. \textbf{Birim disk grafı}, aynı sensörlerin gerçek koordinatlarında \(d(i,j)\le r_c\) kuralıyla kurulur ve simetriktir. Eşikler ve yarıçaplar ilk aşamadakilerle aynıdır.
+
+\begin{table}[htbp]\centering\small
+\caption{Ölçülmüş yönlü graf, arıza öncesi ölçütler. Erişim, yönlü yolu bulunan sıralı sensör çiftlerinin payıdır.}
+\begin{tabular}{rrrrrrrr}
+\toprule
+\(\tau\) & Yay & İzole & \shortstack{Zayıf\\bileşen} & \shortstack{Güçlü\\bileşen} & \shortstack{En büyük\\güçlü} & Erişim & \shortstack{Ort.\\hop}\\
+\midrule
+0,01 & 1973 & 1 & 2 & 2 & 53 & 96,3\,\% & 1,29 \\
+0,05 & 1337 & 1 & 2 & 2 & 53 & 96,3\,\% & 1,59 \\
+0,10 & 969 & 1 & 2 & 2 & 53 & 96,3\,\% & 1,84 \\
+0,20 & 626 & 1 & 2 & 2 & 53 & 96,3\,\% & 2,42 \\
+0,30 & 429 & 1 & 2 & 2 & 53 & 96,3\,\% & 3,11 \\
+0,50 & 187 & 1 & 2 & 8 & 34 & 69,1\,\% & 5,80 \\
+0,70 & 47 & 17 & 24 & 43 & 4 & 3,1\,\% & 1,75 \\
+0,90 & 0 & 54 & 54 & 54 & 1 & 0\,\% & --- \\
+1,00 & 0 & 54 & 54 & 54 & 1 & 0\,\% & --- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]\centering\small
+\caption{Birim disk grafı, arıza öncesi ölçütler. Yay sayısı iki yönü ayrı sayar.}
+\begin{tabular}{rrrrrrr}
+\toprule
+\(r_c\) (m) & Yay & İzole & Bileşen & \shortstack{En büyük\\bileşen} & Erişim & \shortstack{Ort.\\hop}\\
+\midrule
+2 & 0 & 54 & 54 & 1 & 0\,\% & --- \\
+4 & 52 & 22 & 29 & 10 & 6,4\,\% & 2,91 \\
+6 & 182 & 0 & 1 & 54 & 100\,\% & 6,14 \\
+8 & 306 & 0 & 1 & 54 & 100\,\% & 4,12 \\
+10 & 442 & 0 & 1 & 54 & 100\,\% & 3,08 \\
+12 & 570 & 0 & 1 & 54 & 100\,\% & 2,58 \\
+15 & 830 & 0 & 1 & 54 & 100\,\% & 2,05 \\
+20 & 1316 & 0 & 1 & 54 & 100\,\% & 1,59 \\
+25 & 1830 & 0 & 1 & 54 & 100\,\% & 1,36 \\
+28 & 2144 & 0 & 1 & 54 & 100\,\% & 1,25 \\
+35 & 2644 & 0 & 1 & 54 & 100\,\% & 1,08 \\
+50 & 2862 & 0 & 1 & 54 & 100\,\% & 1 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Dikkat çeken noktalar:
+\begin{itemize}
+\item \(\tau=0{,}90\) ve \(1{,}00\) grafında hiç kenar yoktur. Arıza öncesinde zaten tamamen dağınık olduğu için bu iki eşikte arıza karşılaştırması bilgi taşımaz.
+\item \(\tau=0{,}70\) grafı arıza öncesinde de çok parçalıdır (24 zayıf bileşen). Disk tarafında \(r_c=2\) m (kenarsız) ve \(r_c=4\) m (29 bileşen) için de aynısı geçerlidir.
+\item Düşük eşiklerde 5 numaralı sensör hiçbir sensöre bağlı değildir. Bu yüzden ölçülmüş graf \(\tau\le0{,}30\) için bile iki zayıf bileşenlidir.
+\item Disk grafı \(r_c\ge6\) m'de bağlantılıdır. Ölçülmüş graf, 5 numaralı sensör hariç, \(\tau\le0{,}30\) eşiğine kadar bağlantılıdır.
+\end{itemize}
+
+\section{Arıza yarıçapları}
+Arıza bölgesi, merkezi \((x_f,y_f)\) ve yarıçapı \(R_f\) olan bir daire olarak tanımlandı:
+\[
+F(x_f,y_f,R_f)=\Bigl\{\,i:\sqrt{(x_i-x_f)^2+(y_i-y_f)^2}\le R_f\Bigr\}.
+\]
+Arıza yarıçapı \(R_f\) ile iletişim yarıçapı \(r_c\) birbirinden bağımsız parametrelerdir. \(R_f\in\{3,6,9,12,15\}\) m için etkilenen sensör sayısı, aşağıda tanımlanan 588 merkez üzerinden incelendi.
+
+\begin{table}[htbp]\centering\small
+\caption{Arıza bölgesinde kalan sensör sayısı (54 sensör, 588 merkez).}
+\begin{tabular}{rrrrrrrr}
+\toprule
+\(R_f\) (m) & En az & Ortanca & Ortalama & En çok & \shortstack{Ort. etkilenen\\oran} & \shortstack{0 sensör etkilenen\\senaryo} & \shortstack{Farklı\\küme}\\
+\midrule
+3 & 0 & 1 & 1,03 & 3 & 1,9\,\% & 138 (23,5\,\%) & 123 \\
+6 & 0 & 4 & 3,72 & 7 & 6,9\,\% & 13 (2,2\,\%) & 255 \\
+9 & 3 & 7 & 7,54 & 12 & 14,0\,\% & 0 (0\,\%) & 326 \\
+12 & 5 & 12 & 12,24 & 19 & 22,7\,\% & 0 (0\,\%) & 390 \\
+15 & 8 & 18 & 17,64 & 27 & 32,7\,\% & 0 (0\,\%) & 404 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]\centering
+\input{sekil_etki.tex}
+\caption{Yarıçapa göre etkilenen sensör sayısı. Çizgi en az--en çok aralığını, dolu kutu ortancayı, halka ortalamayı gösterir.}
+\end{figure}
+
+Gerekçe:
+\begin{itemize}
+\item \(R_f=3\) m çok hafiftir. Merkezlerin \%23,5'inde hiçbir sensör etkilenmez ve en kötü durumda bile yalnızca 3 sensör düşer. Tek sensör arızasına yakın bir alt sınır olarak tutulması makuldür.
+\item \(R_f=15\) m ağın en fazla yarısını (27 sensör, 3 senaryo) etkiler. Neredeyse bütün sensörleri etkileyen bir yarıçap yoktur. Laboratuvar yaklaşık \(40\times30\) m olduğu için 15 m yarıçap (30 m çap) alanın büyük bölümünü kapsayabilecek en büyük değerdir.
+\item \(R_f=6\), 9 ve 12 m ara düzeyleri etkiyi düzgün biçimde artırır.
+\end{itemize}
+
+\section{Merkez ızgarası ve senaryolar}
+Sensör koordinatlarının kapsadığı dikdörtgen \(x\in[0{,}5;\,40{,}5]\) m, \(y\in[1;\,31]\) m aralığındadır. Izgara aralığı, en küçük arıza yarıçapının yarısını (\(3/2=1{,}5\) m) aşmayacak şekilde belirlendi. Dikdörtgenin kenarları ve köşeleri dahil olacak biçimde \(x\) ekseninde 27 aralık (yaklaşık 1,4815 m, 28 nokta), \(y\) ekseninde 20 aralık (1,5 m, 21 nokta) kullanıldı.
+
+\begin{itemize}
+\item \textbf{588 merkez} (\(28\times21\)), dört kenar ve köşeler dahil. Merkezler laboratuvarın ortasıyla sınırlı değildir.
+\item \textbf{5 yarıçap \(\times\) 588 merkez = 2940 senaryo.}
+\item Her senaryo için merkez, yarıçap, etkilenen sensör listesi, etkilenen sensör sayısı ve çalışır sensör sayısı (\(54-\)etkilenen) ayrı satırda kayıtlıdır (\dosya{senaryolar.csv}).
+\end{itemize}
+
+\begin{figure}[htbp]\centering
+\input{sekil_yerlesim.tex}
+\caption{Sensör yerleşimi, 588 merkez (gri noktalar) ve bir örnek merkez (kırmızı) çevresinde beş arıza yarıçapı. Koordinat başlangıcı sağ üsttedir, \(x\) sola, \(y\) aşağı artar.}
+\end{figure}
+
+\textbf{Hesaplama verimliliği.} 2940 senaryo yalnızca \textbf{1375 farklı arızalı sensör kümesi} üretir (\%46,8). Yarıçap bazında farklı küme sayıları \(R_f=3,6,9,12,15\) m için sırasıyla 123, 255, 326, 390 ve 404'tür. Simülasyonda her küme bir kez hesaplanıp sonuç aynı kümeyi veren tüm senaryolara dağıtılabilir. Senaryo ve merkez bilgisi korunur: \dosya{senaryolar.csv} içindeki \dosya{set_id}, \dosya{benzersiz_kumeler.csv} ile eşleşir. Boş küme de bir küme sayılır.
+
+\section{Netleştirilmesi gereken noktalar}
+\begin{enumerate}
+\item \(\tau=0{,}90\), \(\tau=1{,}00\) ve \(r_c=2\) m ağları arıza öncesinde kenarsızdır. Simülasyonda dışarıda mı bırakılsın, yoksa referans olarak tutulup yalnızca raporlansın mı?
+\item Merkezler yalnızca sensör dikdörtgeninin içinde seçildi. Dikdörtgenin dışında kalan ve yarıçapı kısmen içeri giren merkezler (ızgaranın \(R_f\) kadar genişletilmesi) istenirse eklenebilir.
+\item Bu aşamada yalnızca 54 sensör vardır. Veri toplayıcının (sink) arıza modeline girip girmeyeceği simülasyon aşamasında netleştirilmelidir.
+\end{enumerate}
+
+\section{Dosyalar}
+\dosya{csv/}: \dosya{referans_olculmus_graf.csv}, \dosya{referans_disk_graf.csv}, \dosya{merkezler.csv}, \dosya{senaryolar.csv}, \dosya{benzersiz_kumeler.csv}, \dosya{yaricap_etki_ozeti.csv}, \dosya{sensor_maruziyet.csv}, \dosya{protokol.json}. Rapor, \dosya{bolgesel_paketle.py} ile bu tablolardan yeniden üretilir.
+\end{document}

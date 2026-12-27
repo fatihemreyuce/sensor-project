@@ -199,7 +199,7 @@ def main():
     for rf in RF:
         counts = [len(h) for *_, r, h in scen if r == rf]
         c = Counter(counts)
-        summary.append((rf, len(counts), min(counts), statistics.median(counts), round(statistics.mean(counts), 3),
+        summary.append((rf, len(counts), min(counts), statistics.median(counts), round(statistics.mean(counts), 4),
                         max(counts), c[0], round(c[0]/len(counts), 4),
                         sum(v for k, v in c.items() if k >= 27), len(by_rf_sets[rf])))
     save("yaricap_etki_ozeti.csv", ["R_f_m", "scenarios", "min_failed", "median_failed", "mean_failed",
