@@ -1,0 +1,6 @@
+R_f_m,scenarios,min_failed,median_failed,mean_failed,max_failed,zero_failed_scenarios,zero_failed_share,at_least_half_failed_scenarios,unique_sets
+3,588,0,1.0,1.027,3,138,0.2347,0,123
+6,588,0,4.0,3.721,7,13,0.0221,0,255
+9,588,3,7.0,7.541,12,0,0.0,0,326
+12,588,5,12.0,12.245,19,0,0.0,0,390
+15,588,8,18.0,17.641,27,0,0.0,3,404
