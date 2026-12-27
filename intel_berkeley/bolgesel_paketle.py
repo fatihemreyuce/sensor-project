@@ -90,7 +90,7 @@ def main():
     shutil.copy2(OUT / "protokol.json", PKG / "csv" / "protokol.json")
     for name in ("rapor_hazirlik.pdf", "rapor_hazirlik.tex", "sekil_yerlesim.tex", "sekil_etki.tex", "simulasyon.html"):
         shutil.copy2(OUT / name, PKG / name)
-    for name in ("bolgesel_hazirlik.py", "bolgesel_paketle.py"):
+    for name in ("bolgesel_hazirlik.py", "bolgesel_latex.py", "bolgesel_paketle.py"):
         shutil.copy2(ROOT / name, PKG / "kod" / name)
     shutil.copytree(ROOT / "bolgesel_web", PKG / "kod" / "bolgesel_web")
     (PKG / "README.md").write_text(README, encoding="utf-8")
