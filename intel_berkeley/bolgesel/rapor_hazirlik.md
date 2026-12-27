@@ -62,6 +62,8 @@ Gerekçe:
 - **R_f = 15 m** ağın en fazla yarısını (27 sensör, 3 senaryo) etkiliyor. Hiçbir değer neredeyse tüm sensörleri etkilemiyor, yani aralık dışına taşan bir yarıçap yok. Laboratuvar yaklaşık 40 × 30 m olduğu için 15 m yarıçap (30 m çap) alanın büyük bir bölümünü kapsayabilecek en büyük değer.
 - R_f = 6, 9 ve 12 m ara düzeyleri düzgün bir artış sağlıyor.
 
+![Arıza bölgesinde kalan sensör sayısının yarıçapa göre dağılımı](sekil_etki.svg)
+
 Ayrıntı: `yaricap_etki_ozeti.csv`, `sensor_maruziyet.csv` (hangi sensör kaç merkezde düşüyor).
 
 ## 3. Merkez ızgarası ve senaryolar
@@ -70,6 +72,8 @@ Ayrıntı: `yaricap_etki_ozeti.csv`, `sensor_maruziyet.csv` (hangi sensör kaç 
 - Izgara aralığı üst sınırı = 3/2 = **1,5 m**. Kenarlar dahil olacak şekilde x ekseninde 27 aralık (≈1,4815 m, 28 nokta), y ekseninde 20 aralık (1,5 m, 21 nokta) kullanıldı.
 - **588 merkez** (28 × 21), dikdörtgenin dört kenarı ve köşeleri dahil.
 - **5 yarıçap × 588 merkez = 2940 senaryo.**
+![Sensör yerleşimi, 588 merkez ve bir örnek merkez çevresinde beş arıza yarıçapı](sekil_yerlesim.svg)
+
 - Her senaryo için merkez, yarıçap, etkilenen sensör listesi, etkilenen sayısı ve çalışan sayısı (54 − etkilenen) `senaryolar.csv` içinde ayrı satırda kayıtlı.
 
 Hesaplama verimliliği: 2940 senaryo yalnızca **1375 farklı arızalı sensör kümesi** üretiyor (%46,8). Yarıçap bazında farklı küme sayıları: R_f = 3 için 123, 6 için 255, 9 için 326, 12 için 390, 15 için 404. Yani simülasyonda her kümeyi bir kez hesaplayıp sonucu aynı kümeye sahip tüm senaryolara dağıtabiliriz. Senaryo ve merkez bilgisi korunuyor: `senaryolar.csv` içindeki `set_id`, `benzersiz_kumeler.csv` ile eşleşir. Boş küme de bir küme sayılıyor ve R_f = 3 ile 6 için ortaktır.

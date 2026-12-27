@@ -1,0 +1,68 @@
+{
+  "amac": "Bölgesel arıza öncesi hazırlık: referans ağlar, arıza yarıçapları, merkez ızgarası, senaryolar",
+  "olculmus_graf": {
+    "sensor_sayisi": 54,
+    "kural": "P_ij >= tau (Decimal, tolerans 0)",
+    "tau": [
+      0.01,
+      0.05,
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      0.7,
+      0.9,
+      1.0
+    ]
+  },
+  "disk_graf": {
+    "kural": "d(i,j) <= r_c (Fraction, tolerans 0)",
+    "rc_m": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      15,
+      20,
+      25,
+      28,
+      35,
+      50
+    ]
+  },
+  "arizalar": {
+    "model": "F = {i : sqrt((x_i-x_f)^2+(y_i-y_f)^2) <= R_f}",
+    "R_f_m": [
+      3,
+      6,
+      9,
+      12,
+      15
+    ],
+    "aciklama": "R_f ve r_c bağımsız parametrelerdir"
+  },
+  "izgara": {
+    "dikdortgen_m": {
+      "x_min": "0.5",
+      "x_max": "40.5",
+      "y_min": "1",
+      "y_max": "31"
+    },
+    "en_buyuk_aralik_m": "1.5",
+    "x_aralik_m": "1.481481",
+    "y_aralik_m": "1.5",
+    "x_nokta": 28,
+    "y_nokta": 21,
+    "merkez_sayisi": 588,
+    "sinirlar_dahil": true
+  },
+  "senaryo_sayisi": 2940,
+  "benzersiz_arizali_kume_sayisi": 1375,
+  "girdi_sha256": {
+    "mote_locs.txt": "3865c0263110c24c40e3377690cecaa552e0575cf56cdb9f5f8bd17130b6bf04",
+    "connectivity.txt": "267a2bf3fcfb911df7e6746a9aee38bfbdd124caa566e05d2466d8a11666a6d8"
+  },
+  "dogrulama": "Referans ölçütler ilk aşama çıktılarıyla (esik_ozeti.csv, disk_topoloji.csv) eşleşti."
+}
